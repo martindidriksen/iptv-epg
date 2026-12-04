@@ -3,27 +3,6 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261203172000 +0000" stop="20261203174500 +0000" channel="ruv2.is">
-    <title>KrakkaRÚV</title>
-  </programme>
-  <programme start="20261203172100 +0000" stop="20261203174500 +0000" channel="ruv2.is">
-    <title>Jóladagatalið: Jól í Snædal</title>
-    <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
-  </programme>
-  <programme start="20261203174500 +0000" stop="20261203174900 +0000" channel="ruv2.is">
-    <title>Landakort</title>
-    <desc>Valin myndskeið úr Landanum þar sem áhugaverðir staðir eru skoðaðir og merkilegir Íslendingar heimsóttir. Ritstjórn: Gísli Einarsson.</desc>
-  </programme>
-  <programme start="20261203175000 +0000" stop="20261203193500 +0000" channel="ruv2.is">
-    <title>Danmörk - Spánn</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Danmerkur og Spánar EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261203193500 +0000" stop="20261203200200 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
   <programme start="20261204165000 +0000" stop="20261204183500 +0000" channel="ruv2.is">
     <title>Svíþjóð - Þýskaland</title>
     <desc>Leikir á EM kvenna í handbolta.
@@ -121,6 +100,22 @@ Leikur Færeyja og Póllands á EM kvenna í handbolta.</desc>
 Leikur Úkraínu og Frakklands á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261209210500 +0000" stop="20261209213200 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261210162000 +0000" stop="20261210180500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261210185000 +0000" stop="20261210203500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261210203500 +0000" stop="20261210210200 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
