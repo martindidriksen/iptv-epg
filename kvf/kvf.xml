@@ -3,46 +3,6 @@
   <channel id="kvf.fo">
     <display-name>KVF</display-name>
   </channel>
-  <programme start="20261204170200 " stop="20261204170700 " channel="kvf.fo">
-    <title>Pjøppa og Goffi 4:24</title>
-    <sub-title>- føroysk barnasending</sub-title>
-  </programme>
-  <programme start="20261204170700 " stop="20261204173000 " channel="kvf.fo">
-    <title>Jólakongur 3</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Kevin hevur uppdagað ein fjaldan dal, har summar er mitt um veturin.  Har hittir hann Følva og Skæru. Tey hava aldri sæð kava, og hava heldur ongantíð hildið jól.</desc>
-  </programme>
-  <programme start="20261204173000 " stop="20261204180000 " channel="kvf.fo">
-    <title>Jólakongur 4</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Í hesum løgna nýggja heiminum, í Riddaradalinum, undrast tey yvir Kevin og kavan, hann hevði við sær. Tey eru spent at vita, hvar hann  man búgva. Tí ongantíð hevur kavi verið í dalinum, síðan drotningin hvarv!</desc>
-  </programme>
-  <programme start="20261204180000 " stop="20261204182500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-  </programme>
-  <programme start="20261204182500 " stop="20261204184000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261204184000 " stop="20261204192000 " channel="kvf.fo">
-    <title>Gekkur</title>
-  </programme>
-  <programme start="20261204192000 " stop="20261204203000 " channel="kvf.fo">
-    <title>100 knívar</title>
-    <sub-title>- donsk undirhaldsrøð frá 2026  (5)</sub-title>
-    <desc>Kokkarnir skulu megna altjóða køkar, tá ið teir kappast um vælvild frá dómarunum og gestapanelinum. Og tað verður ein avgerð, har tallerkarnir telja sum atkvøður og fara beinleiðis til brigaturnar. Men fyrst ræður um eina  einstaklinga kokkakapping í einari japanskari  grein, har neyvleiki í bæði teknikki og at smakka til, kann tryggja vinnaranum ein avgerandi fyrimun. Upprunaheiti: 100 knive Framl.ár: 2026 Programkategori: Reality</desc>
-  </programme>
-  <programme start="20261204203000 " stop="20261204220500 " channel="kvf.fo">
-    <title>Cellar Door</title>
-    <sub-title>- amr. ræðufilmur, óhóskandi fyri børn</sub-title>
-    <desc>Hjúnini Sera og John (Jordana Brewster, Scott Speedman) fáa dreymahúsini aftan á eina persónligan sorgarleik. Fyri at fáa húsið mugu tey lova ongantíð at lata kjallarahurðina upp. Men hvat goymur seg aftan fyri hurðina? Jagstranin eftir tí dulda fær vanlukkuligar avleiðingar í hesum gátuføra spenningsfilminum, sum er óhóskandi fyri børn. Upprunaheiti: Cellar Door Framl. ár: 2024 Aldursmark: 15</desc>
-  </programme>
-  <programme start="20261204220500 " stop="20261204223000 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-    <sub-title>- við teksti</sub-title>
-  </programme>
-  <programme start="20261204223000 " stop="20261205163000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
   <programme start="20261205163000 " stop="20261205163500 " channel="kvf.fo">
     <title>Pjøppa og Goffi 5:24</title>
     <sub-title>- føroysk barnasending</sub-title>
@@ -130,7 +90,7 @@
   </programme>
   <programme start="20261206161500 " stop="20261206170200 " channel="kvf.fo">
     <title>Klassiskar upplivingar 2:4</title>
-    <desc>Uppliv Mozart dupultkonsert við Kork og teimum báðum ungu, norsku stjørnupianistarnir Sebastian Egebakken Svenøy og Mikkel Berg-Eriksen.</desc>
+    <desc>Mozart konsert við Kork og teimum báðum ungu, norsku stjørnupianistunum Sebastian Egebakken Svenøy og Mikkel Berg-Eriksen.</desc>
   </programme>
   <programme start="20261206170200 " stop="20261206170500 " channel="kvf.fo">
     <title>Pjøppa og Goffi 6:24</title>
@@ -325,17 +285,22 @@
     <sub-title>- føroysk sending frá 2013</sub-title>
     <desc>Orðið pílagrímur merkir ein, sum ferðast um eingir. Alt okkara lív er sum ein ferð...onki er støðugt, alt er í støðugari broyting. Sagt verður, at tað er sjálv ferðin ? vegurin, sum hevur størsta týdning, tí har er lívið. Lívið er tað besta vit hava ? liva tað og skunda tær spakuliga. Samrøða við danska prestin Kristine Stricher Hestbech. Lagt til rættis: Armgarð Arge</desc>
   </programme>
-  <programme start="20261209192000 " stop="20261209195000 " channel="kvf.fo">
+  <programme start="20261209192000 " stop="20261209200500 " channel="kvf.fo">
+    <title>Tuberklarnir í Føroyum 1:3</title>
+    <sub-title>- føroysk røð frá 1990</sub-title>
+    <desc>Smittan. Tuberklasjúkan var ein stór plága í fyrru helvt av farnu øld. Flest allar familjur hava onkran, sum er deyður av hesu ringu sótt. Tuberklarnir smittaðu illa, og smittuvandin var stórur bæði á sjógvi og landi. Tíðirnar vóru ringar, og fólk livdu tætt saman. Lagt til rættis: Dagmar Joensen-Næs og Sigrun Samuelsen.</desc>
+  </programme>
+  <programme start="20261209200500 " stop="20261209203500 " channel="kvf.fo">
     <title>Frank og Kastanjugarðurin</title>
     <sub-title>- valsað jarn og nýggjur kálgarður</sub-title>
     <desc>Frank ætlar at valsa jarn til mylnuna, men áðrenn tað, má hann snara eitt nýtt handtak av kirsuberjatræ. Tað er eitt ár, síðani Frank legði plastikk á nýggja partin av kálgarðinum, og hann er spentur at vita, um tað hevur hjálpt upp á illgresi.</desc>
   </programme>
-  <programme start="20261209195000 " stop="20261209203000 " channel="kvf.fo">
+  <programme start="20261209203500 " stop="20261209211500 " channel="kvf.fo">
     <title>Linde á Langelandi - i jólahýri</title>
     <sub-title>- donsk lívsstílsrøð frá 2026 (1)</sub-title>
     <desc>Sofie og Joakim fara til Fraklands at halda jól hjá einum donskum pari, ið eru farin undir at endurnýggja eitt gamalt franskt slott. Men meðan jólahýrurin breiður seg á slottinum, breiður skelkurin seg knappliga í ferðalagnum. Upprunaheiti: Linde på Langeland - i julehumør Framl.ár: 2026 Programkategori: Livsstil</desc>
   </programme>
-  <programme start="20261209203000 " stop="20261210170300 " channel="kvf.fo">
+  <programme start="20261209211500 " stop="20261210170300 " channel="kvf.fo">
     <title>Húsdreymar</title>
     <sub-title>- svensk røð frá 2026 (4:11)</sub-title>
     <desc>- góðs á 30 fermetrar. Sara og William droyma um eitt góðs! Men tað er ikki lætt, um tey fáa arbeiði aðrastaðni, noyðast tey at flyta. So tey mugu noyðast við 30 fermetrar. Sara fer at tekna og fær pláss fyri kømurum, við øllum hentleikum, til øll trý børnini. At stovan bara hevur 1,20 m loftshædd, ger væntandi einki! Partur: Del 4 av 11.</desc>
@@ -388,7 +353,51 @@
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20261210215000 " stop="20261210225000 " channel="kvf.fo">
+  <programme start="20261210215000 " stop="20261211170000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20261211170000 " stop="20261211170700 " channel="kvf.fo">
+    <title>Pjøppa og Goffi 11:24</title>
+    <sub-title>- føroysk barnasending</sub-title>
+  </programme>
+  <programme start="20261211170700 " stop="20261211173000 " channel="kvf.fo">
+    <title>Jólakongur 10</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Kevin stríðist við at fáa handskan aftur frá Peturi og hevur bjóðað honum av. Tíbetur kennir hann onkran, sum kann hjálpa honum.</desc>
+  </programme>
+  <programme start="20261211173000 " stop="20261211175400 " channel="kvf.fo">
+    <title>Jólakongur 11</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Kevin ivast, um hann skal fara at dystast við Petur ella ikki. Men um hann ikki ger tað, hvussu skal hann so fáa handskan aftur?</desc>
+  </programme>
+  <programme start="20261211175400 " stop="20261211180000 " channel="kvf.fo">
+    <title>Bíblian 5:7</title>
+    <sub-title>- fø. teknifilmur</sub-title>
+  </programme>
+  <programme start="20261211180000 " stop="20261211182500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+  </programme>
+  <programme start="20261211182500 " stop="20261211184000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20261211184000 " stop="20261211192000 " channel="kvf.fo">
+    <title>Gekkur</title>
+  </programme>
+  <programme start="20261211192000 " stop="20261211202000 " channel="kvf.fo">
+    <title>100 knívar</title>
+    <sub-title>- donsk undirhaldsrøð frá 2026 (6)</sub-title>
+    <desc>Reglugerðin verður broytt, nú verða kokkarnir noyddir at peika á liðfelaga sín. Úrtøkan røkkur hæddini í fýra hólmgongum, har tveir brigatulimir kappast móti hvørjum øðrum um at vera verandi í kappingini. Upprunaheiti: 100 knive Framl.ár: 2026 Programkategori: Reality</desc>
+  </programme>
+  <programme start="20261211202000 " stop="20261211221000 " channel="kvf.fo">
+    <title>Last Looks</title>
+    <sub-title>- amr. spenningsfilmur/komedia frá 2021</sub-title>
+    <desc>Fyrrverandi politimaðurin í Los Angelses Waldo er farin frá sum politistur. Nú býr hann í eini smáttu inni í skóginum, langt burtur frá harðliga og kaotiska lívinum inni í býnum. Ein dag kemur ein gomul unnusta at virja hann. Hon vil hava hann at kanna eitt morð. Nú má Waldo aftur til gamla lívið hjá sær, sum hann annars hevur roynt at gloyma. Leikarar: Charlie Waldo: Charlie Hunnam, Alastair Pinch: Mel Gibson og Lorena Nascimento: Morena Baccarin. Ár: 2021 Aldursmark: 15</desc>
+  </programme>
+  <programme start="20261211221000 " stop="20261211223500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+    <sub-title>- við teksti</sub-title>
+  </programme>
+  <programme start="20261211223500 " stop="20261211233500 " channel="kvf.fo">
     <title>Veðrið</title>
   </programme>
 </tv>
