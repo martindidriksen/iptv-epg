@@ -3,33 +3,7 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="ruv2.is">
-    <title>HM í sundi</title>
-    <desc>HM í sundi í 25 metra laug í Peking.</desc>
-  </programme>
-  <programme start="20261205155500 +0000" stop="20261205161500 +0000" channel="ruv2.is">
-    <title>Stofan</title>
-    <desc>Umfjallanir um leiki á HM kvenna í handbolta.
-
-Upphitun fyrir leik Svartfjallalands og Íslands á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261205164800 +0000" stop="20261205183300 +0000" channel="ruv2.is">
-    <title>Frakkland - Pólland</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Frakklands og Póllands á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261205184800 +0000" stop="20261205203300 +0000" channel="ruv2.is">
-    <title>Ungverjaland - Slóvenía</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Ungverjalands og Slóveníu á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261205204300 +0000" stop="20261205210300 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261206165000 +0000" stop="20261206183500 +0000" channel="ruv2.is">
+  <programme start="20261206164800 +0000" stop="20261206183300 +0000" channel="ruv2.is">
     <title>Þýskaland - Serbía</title>
     <desc>Leikir á EM kvenna í handbolta.
 
@@ -39,7 +13,7 @@ Leikur Þýskalands og Serbíu á EM kvenna í handbolta.</desc>
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261206192000 +0000" stop="20261206211000 +0000" channel="ruv2.is">
+  <programme start="20261206192100 +0000" stop="20261206211100 +0000" channel="ruv2.is">
     <title>Holland - Austurríki</title>
     <desc>Leikir á EM kvenna í handbolta.
 
@@ -116,6 +90,28 @@ Leikur í milliriðli á EM kvenna í handbolta.</desc>
 Leikur í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261211210500 +0000" stop="20261211213200 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261212135500 +0000" stop="20261212155000 +0000" channel="ruv2.is">
+    <title>Haukar - Tindastóll</title>
+    <desc>Leikir í VÍS-bikar kvenna í körfubolta.
+
+Leikur Hauka og Tindastóls í 16-liða úrslitum VÍS-bikars kvenna í körfubolta.</desc>
+  </programme>
+  <programme start="20261212162000 +0000" stop="20261212180500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261212185000 +0000" stop="20261212203500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261212203500 +0000" stop="20261212205500 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>

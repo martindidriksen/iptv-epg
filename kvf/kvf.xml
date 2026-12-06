@@ -3,43 +3,6 @@
   <channel id="kvf.fo">
     <display-name>KVF</display-name>
   </channel>
-  <programme start="20261205163000 " stop="20261205163500 " channel="kvf.fo">
-    <title>Pjøppa og Goffi 5:24</title>
-    <sub-title>- føroysk barnasending</sub-title>
-  </programme>
-  <programme start="20261205163500 " stop="20261205170000 " channel="kvf.fo">
-    <title>Jólakongur 4</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Í hesum løgna nýggja heiminum, í Riddaradalinum, undrast tey yvir Kevin og kavan, hann hevði við sær. Tey eru spent at vita, hvar hann  man búgva. Tí ongantíð hevur kavi verið í dalinum, síðan drotningin hvarv!</desc>
-  </programme>
-  <programme start="20261205170000 " stop="20261205173000 " channel="kvf.fo">
-    <title>Jólakongur 5</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Kevin tekur eina  heimagjørda kavakanón við sær í dalin, og fólkið har bjóðar honum at verða kongur! Men tað dámar Snerti als ikki, tí hann hevði ætlað sær trónuna sjálvur.</desc>
-  </programme>
-  <programme start="20261205173000 " stop="20261205183000 " channel="kvf.fo">
-    <title>Undansending</title>
-    <sub-title>- EM-endaspæl í hondbólti - kvinnur</sub-title>
-  </programme>
-  <programme start="20261205183000 " stop="20261205190500 " channel="kvf.fo">
-    <title>Hondbóltur: Føroyar - Ukraina</title>
-    <sub-title>- kvinnur - fyrri hálvleikur</sub-title>
-  </programme>
-  <programme start="20261205190500 " stop="20261205192000 " channel="kvf.fo">
-    <title>Hálvleiksstudio</title>
-  </programme>
-  <programme start="20261205192000 " stop="20261205195500 " channel="kvf.fo">
-    <title>Hondbóltur: Føroyar - Ukraina</title>
-    <sub-title>- kvinnur - seinni hálvleikur</sub-title>
-  </programme>
-  <programme start="20261205195500 " stop="20261205203000 " channel="kvf.fo">
-    <title>Eftir dystin</title>
-  </programme>
-  <programme start="20261205203000 " stop="20261206070000 " channel="kvf.fo">
-    <title>Mussa genturnar (Kiss the Girls)</title>
-    <sub-title>- am. spenningsf. frá 1997, óhósk.f. børn</sub-title>
-    <desc>Løgreglusálarfrøðingurin Alex Cross jagstrar ein hópmordara, sum verður róptur Casanova. Cross er persónliga uppi í málinum, tí Casanova eftir øllum at døma hevur flutt eina skyldkonu hansara burtur. Til at hjálpa sær hevur hann læknan Kate McTiernan, sum er tann einasta sum er sloppin úr holuni hjá Casanova við lívinum. Leikarar: Ashley Judd, Morgan Freeman, Cary Elwes, Helen Martin, Alex McArthur og Gina Ravera. Leikstjórn: Gary Fleder.</desc>
-  </programme>
   <programme start="20261206070000 " stop="20261206071400 " channel="kvf.fo">
     <title>Hvat gera tit?</title>
     <sub-title>- føroysk barnasending (5:5)</sub-title>
@@ -397,7 +360,45 @@
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20261211223500 " stop="20261211233500 " channel="kvf.fo">
+  <programme start="20261211223500 " stop="20261212170200 " channel="kvf.fo">
     <title>Veðrið</title>
+  </programme>
+  <programme start="20261212170200 " stop="20261212170600 " channel="kvf.fo">
+    <title>Pjøppa og Goffi 12:24</title>
+    <sub-title>- føroysk barnasending</sub-title>
+  </programme>
+  <programme start="20261212170600 " stop="20261212173000 " channel="kvf.fo">
+    <title>Jólakongur 11</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Kevin ivast, um hann skal fara at dystast við Petur ella ikki. Men um hann ikki ger tað, hvussu skal hann so fáa handskan aftur?</desc>
+  </programme>
+  <programme start="20261212173000 " stop="20261212175300 " channel="kvf.fo">
+    <title>Jólakongur 12</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Petur hevur fingið handskan, men fyri at vita, hvussu hann skal brúkast, noyðist hann at lata Sølva hann. Men er Sølvi tann einasti, sum dugir at brúka handskan?</desc>
+  </programme>
+  <programme start="20261212175300 " stop="20261212180000 " channel="kvf.fo">
+    <title>Lusia 6:7</title>
+    <sub-title>- fø. teknifilmur</sub-title>
+  </programme>
+  <programme start="20261212180000 " stop="20261212182000 " channel="kvf.fo">
+    <title>Í Villingabergi</title>
+    <sub-title>- føroysk sending frá 1989</sub-title>
+    <desc>Villingaberg, vestanfyri á Suðuroynni millum Sandvík og Hvalba, er størsta feitilendi í Føroyum. Sjónvarpið var við ein túr, tá hvalbingar vóru har eftir veðri. Sendingina gjørdu: Jógvan Asbjørn Skaale og Bjarni Rubeksen.</desc>
+  </programme>
+  <programme start="20261212182000 " stop="20261212185000 " channel="kvf.fo">
+    <title>Urtagarðurin hjá Søren Vester - jól</title>
+    <sub-title>- jólapynt og fuglafóður</sub-title>
+    <desc>Fuglar­nir merkja eisini, at jólini nærkast. Tí fær Søren vitjan av náttúruráðgevanum Allan, sum gevur honum góð ráð og uppskot um at fóðra fuglarnar í havanum. Og so skal jólagledin skapast í drivhúsinum, har stóra jólatræið skal pyntast ? sjálvandi við jólaprýði, sum er gjørt úr tingum úr havanum.</desc>
+  </programme>
+  <programme start="20261212185000 " stop="20261212202500 " channel="kvf.fo">
+    <title>Bad Moms</title>
+    <sub-title>- am. skemtifilmur frá 2016</sub-title>
+    <desc>Amy (Mila Kunis) stríðist og strevast! Hon arbeiðir, hevur tvey børn í skúlaaldri, er við í nevndum í skúlanum. Heima er reint og pent - og 365 dagar um árið er hon pent smurd við nýgjørdum hári. Úteftir er alt perfekt - men í veruleikanum er hon fullkomiliga útkoyrd og er um at gerast sjúk av strongd. Trýstið frá teimum ambitiøsu ´supermammunum´ er ótolandi, og dovni maður hennara rættir ikki hond frá síðu. Ein dagin er nóg mikið, hon tveitir mannin út.  Nú fer hon saman við tveimum øðrum líka so útlúgvaðum konum, Kiki (Kristen Bell) og Carlu (Kathryn Hahn). Tær vilja vera fríar og bara njóta frælsið! Leikandi: Amy Mitchell: Mila Kunis, Carla: Kathryn Hahn og Kiki: Kristen Bell. Við eru eisini: Gwendolyn: Christina Applegate. Stacy: Jada Pinkett Smith. Rektor Burr: Wendell Pierce. Vicky: Annie Mumolo. Jane Mitchell: Oona Laurence. Dylan: Emjay Anthony. Mike: David Walton. Dale Kipler: Clark Duke. Handrit og leikstj.: Jon Lucas og Scott Moore. Upprunah.: Bad Moms Framl. ár: 2016</desc>
+  </programme>
+  <programme start="20261212202500 " stop="20261212212500 " channel="kvf.fo">
+    <title>Einsamallur heima 2</title>
+    <sub-title>- am. familjufilmur frá 1992 - óhósk.fyri smáb.</sub-title>
+    <desc>Einsamalllur heima 2: Gloymdur í New York (Home Alone 2: Lost in New York) er framhald av tí fyrsta Einsamallur heima filminum frá 1990 . Chris Columbus leikstjórnaði og John Hughes skrivaði handritið til filmin. Familjan McCallister fer til Miami, men gloymir sonin Kevin eftir á flogvøllinum í Chicago. Kevin endar í einum flogfari, sum fer til New York. Tíbetur hevur hann gjaldskortið hjá pápanum, og flytur inn á fínasta hotell í New York, Plaza. Á hotellinum fær hotellstjórin illgruna til Kevin, tí hann heldur, at gjaldskortið er stolið. Seinni hittir Kevin sínar gomlu fíggindar Marv og Harry, sum avgjørt ikki hava gloymt viðferðina, Kevin gav teimum seinast, teir hittust. Leikarar: Macaulay Culkin, Joe Pesci, Daniel Stern, John heard, Catherine O?Hara, John Candy o.a.</desc>
   </programme>
 </tv>
