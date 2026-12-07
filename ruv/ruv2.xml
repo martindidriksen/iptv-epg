@@ -3,29 +3,13 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261206164800 +0000" stop="20261206183300 +0000" channel="ruv2.is">
-    <title>Þýskaland - Serbía</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Þýskalands og Serbíu á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206192000 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261206192100 +0000" stop="20261206211100 +0000" channel="ruv2.is">
-    <title>Holland - Austurríki</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Hollands og Austurríkis á EM kvenna í handbolta.</desc>
-  </programme>
   <programme start="20261207162000 +0000" stop="20261207180500 +0000" channel="ruv2.is">
     <title>Slóvenía - Svartfjallaland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
 Leikur Slóveníu og Svartfjallalands á EM kvenna í handbolta.</desc>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261207192700 +0000" channel="ruv2.is">
+  <programme start="20261207180000 +0000" stop="20261207182700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
@@ -114,5 +98,21 @@ Leikur í milliriðli á EM kvenna í handbolta.</desc>
   <programme start="20261212203500 +0000" stop="20261212205500 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261213165000 +0000" stop="20261213183500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213192000 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261213192000 +0000" stop="20261213210500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
 </tv>
