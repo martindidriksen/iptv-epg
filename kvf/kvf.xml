@@ -3,57 +3,7 @@
   <channel id="kvf.fo">
     <display-name>KVF</display-name>
   </channel>
-  <programme start="20261208170000 " stop="20261208170500 " channel="kvf.fo">
-    <title>Pjøppa og Goffi (8:24)</title>
-    <sub-title>- føroysk barnasending</sub-title>
-  </programme>
-  <programme start="20261208170500 " stop="20261208173000 " channel="kvf.fo">
-    <title>Jólakongur 7</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Kevin sær, at fólkið í dalinum heldur, at hann dugir at gera kava, men tað ger hann sjálvandi ikki. Kemur hetta fram og familjan frættir tað, verða eingi jól, sum hann annars gleðir seg so nógv til.</desc>
-  </programme>
-  <programme start="20261208173000 " stop="20261208175400 " channel="kvf.fo">
-    <title>Jólakongur 8</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Kevin má fáa handskan, sum Petur hevur stolið frá honum, aftur. Men Petur noktar at geva honum hann, uttan serligar treytir. Men eitt óhapp hendir, og tá fær kevin eitt gott hugskot.</desc>
-  </programme>
-  <programme start="20261208175400 " stop="20261208180000 " channel="kvf.fo">
-    <title>Ádam og Eva 2:7</title>
-    <sub-title>- fø. teknifilmur</sub-title>
-  </programme>
-  <programme start="20261208180000 " stop="20261208182500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-  </programme>
-  <programme start="20261208182500 " stop="20261208183000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261208183000 " stop="20261208185000 " channel="kvf.fo">
-    <title>Vísindavøka 2026</title>
-    <sub-title>- Heri Ziska</sub-title>
-    <desc>Heri Ziska er jarðfrøðingur og arbeiðir á Jarðfeingi. Granskingin hjá honum snýr seg serliga um gosvirksemið, sum bygdi upp Føroyar. Framløgan hjá Hera Ziska er ein brellbiti frá eini nýggjari bók, sum hann saman við øðrum á Jarðfeingi gevur út um Føroya jarðfrøði.</desc>
-  </programme>
-  <programme start="20261208185000 " stop="20261208193000 " channel="kvf.fo">
-    <title>Operatión X: Klæddur sum lækni</title>
-    <desc>Ein fitnessvenjari gevur seg út fyri at vera lækni og bjóðar reseptskyldbundi testosteron til frískar menn. Í loyndum fer ´Operatión X´ til eina læknastovu fyri at kanna hvat hendir handan dyrnar. Men fitnessvenjarin avvísur átaluna. Upprunaheiti: Operation X: Forklædt som læge Framl.ár: 2026 Programkategori: Dokumentar</desc>
-  </programme>
-  <programme start="20261208193000 " stop="20261208201500 " channel="kvf.fo">
-    <title>Er ein arkitektur hjástaddur</title>
-    <sub-title>- høga skammarstongin í Herlev (3:4)</sub-title>
-    <desc>Ætlanin var, at nýggja tornið á ráðhúsinum í Herlev bæði skuldi verða prýði fyri býin og skapa ein livandi miðbý. Men hví er ætlanin miseydnað við høga uppíbygninginum á handilshúsunum í miðbýnum í Herlev ?. Og hvat er hent við stóru trappuni upp til býráðshúsið? Ane Cortzen kannar hví so er, hevur ein arkitektur verið tilstaðar.</desc>
-  </programme>
-  <programme start="20261208201500 " stop="20261208210500 " channel="kvf.fo">
-    <title>Myrka síðan hjá tvíburunum</title>
-    <sub-title>- am. dokumentar frá 2024</sub-title>
-    <desc>Í 1982 hvarv avstralska Lyn Dawson. Løgreglan stóð á berum inntil 2018, tá ið ein podcast um óloyst sakarmál, kom við nýggjum upplýsingum um Lyn Dawson. Illgruni er nú til mannin, Chris og tvíburabróðirin, Paul. Alt bendir á, at tvíburabrøðurnir hava ónd loyndarmál. Upprunaheiti: Tvillingernes mørke side Framl.ár: 2024 Programkategori: Dokumentar</desc>
-  </programme>
-  <programme start="20261208210500 " stop="20261208213000 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-    <sub-title>- við teksti</sub-title>
-  </programme>
-  <programme start="20261208213000 " stop="20261209151500 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261209151500 " stop="20261209160000 " channel="kvf.fo">
+  <programme start="20261209150000 " stop="20261209160000 " channel="kvf.fo">
     <title>Undansending</title>
     <sub-title>- EM-endaspæl í hondbólti - kvinnur</sub-title>
   </programme>
@@ -69,7 +19,7 @@
     <sub-title>- EM-endaspæl - kvinnur - seinni hálvleikur</sub-title>
   </programme>
   <programme start="20261209173000 " stop="20261209180000 " channel="kvf.fo">
-    <title>Hálvleiksstudio</title>
+    <title>Eftir dystin</title>
   </programme>
   <programme start="20261209180000 " stop="20261209180500 " channel="kvf.fo">
     <title>Pjøppa og Goffi 9:24</title>
@@ -394,7 +344,54 @@
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20261214212500 " stop="20261214222500 " channel="kvf.fo">
+  <programme start="20261214212500 " stop="20261215170000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20261215170000 " stop="20261215170600 " channel="kvf.fo">
+    <title>Pjøppa og Goffi 15:24</title>
+    <sub-title>- føroysk barnasending</sub-title>
+  </programme>
+  <programme start="20261215170600 " stop="20261215173000 " channel="kvf.fo">
+    <title>Jólakongur 14</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Mira og Lamarr royna at villleiða riddararnar, so teir sjálvir kunnu taka sekkin við jólakúlum og vinning sum Randi Krohn hevur latið. Tá Eir roynir handskan hendir nakað løgið.</desc>
+  </programme>
+  <programme start="20261215173000 " stop="20261215180000 " channel="kvf.fo">
+    <title>Jólakongur 15</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Randi Krohn avdúkar, at Petur hevur funnið tær stolnu jólakúlurnar í skúrinum við skoytubreytina.  Tá Sára gongur framvið at leita eftir sporum, finnur hon annan vøttin hjá Kevin. Kann Kevin hava tikið jólakúlurnar?</desc>
+  </programme>
+  <programme start="20261215180000 " stop="20261215182500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+  </programme>
+  <programme start="20261215182500 " stop="20261215183000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20261215183000 " stop="20261215184500 " channel="kvf.fo">
+    <title>Vísindavøka 2026</title>
+    <sub-title>- Sissal Vágsheyg Erenbjerg</sub-title>
+    <desc>Sissal Vágsheyg Erenbjerg er telduhavfrøðingur, hevur ph.d. í fysiskari havfrøði og arbeiðir sum granskari á Firum. Hon kannar serliga dynamiskar lívfrøðiligar prosessir á sjónum kring Føroyar við 3D havmyndlinum FarCoast. Í framløguni greiðir Sissal Vágsheyg Erenbjerg frá eini roynd at gera eina talgilda ímyndan av havinum, har tvørfakligar mátingar og eygleiðingar kunnu savnast.</desc>
+  </programme>
+  <programme start="20261215184500 " stop="20261215194500 " channel="kvf.fo">
+    <title>Uppdrag gransking: Moldvørpan</title>
+    <sub-title>- svensk sending frá 2026</sub-title>
+    <desc>At síggja til er hann álítandi valamaður við góðum orði á sær. Men eru upplýsingarnar rættar, livir hann eitt dupultlív. Hann er vaktarmaður í Securitas, men eisini fyriskipari í Foxtrot-brotsmannakervinum hjá Rawa Majid. Nú skulu myndir skjalprógva, um moldvørpan enn er virkin. Leitanin eftir brotsmonnunum, sum hava sníkt seg inn í fyritøkur og stovnar, førir samstundis til, at løgreglan leggur hald á meira kokain enn nakrantíð áður í Svøríki.</desc>
+  </programme>
+  <programme start="20261215194500 " stop="20261215203000 " channel="kvf.fo">
+    <title>Er ein arkitektur hjástaddur</title>
+    <sub-title>- ein prýddur stabbi á Aarhus Ø (4:4)</sub-title>
+    <desc>Stórar ætlanir vóru um at samla øll ættarlið undir sama taki á Aarhus Ø. Ein fínur tanka, sum er trupul at fullføra - serliga tá ið umhvørvið er trongligt til felagsskap. Hví endaði tað soleiðis? Ane Cortzen fer til Aarhus fyri at finna út av, um ein arkitektur hevur verið hjástaddur.</desc>
+  </programme>
+  <programme start="20261215203000 " stop="20261215213000 " channel="kvf.fo">
+    <title>Uppdrag gransking: Skizofreni í eydnuríkastu kommunu í Svøríki</title>
+    <sub-title>- svensk sending frá 2026</sub-title>
+    <desc>Gustaf spælir harðan tónleik, tá ið hann fer út, so ongin skal hoyra hann anda. Hann er sannførdur um, at hann órógvar øll, eisini djórini, og at summi vilja honum ilt. Foreldrini ansa honum hvønn dag. Tey hava tørv á hjálp, men kommunan noktar at hjálpa. Seinasti møguleiki er at tosa við Uppdrag gransking.</desc>
+  </programme>
+  <programme start="20261215213000 " stop="20261215215500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+    <sub-title>- við teksti</sub-title>
+  </programme>
+  <programme start="20261215215500 " stop="20261215225500 " channel="kvf.fo">
     <title>Veðrið</title>
   </programme>
 </tv>

@@ -3,49 +3,33 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261208161800 +0000" stop="20261208180300 +0000" channel="ruv2.is">
-    <title>Sviss - Rúmenía</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Sviss og Rúmeníu á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261208191800 +0000" stop="20261208210300 +0000" channel="ruv2.is">
-    <title>Serbía - Svíþjóð</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Serbíu og Svíþjóðar á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261208210500 +0000" stop="20261208213200 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261209165000 +0000" stop="20261209183500 +0000" channel="ruv2.is">
+  <programme start="20261209164700 +0000" stop="20261209183200 +0000" channel="ruv2.is">
     <title>Færeyjar - Pólland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
 Leikur Færeyja og Póllands á EM kvenna í handbolta.</desc>
   </programme>
-  <programme start="20261209192000 +0000" stop="20261209210500 +0000" channel="ruv2.is">
+  <programme start="20261209191700 +0000" stop="20261209210200 +0000" channel="ruv2.is">
     <title>Úkraína - Frakkland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
 Leikur Úkraínu og Frakklands á EM kvenna í handbolta.</desc>
   </programme>
-  <programme start="20261209210500 +0000" stop="20261209213200 +0000" channel="ruv2.is">
+  <programme start="20261209211500 +0000" stop="20261209214200 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
   <programme start="20261210162000 +0000" stop="20261210180500 +0000" channel="ruv2.is">
-    <title>Milliriðill</title>
+    <title>Danmörk - Rúmenía</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í milliriðli á EM kvenna í handbolta.</desc>
+Leikur Danmerkur og Rúmeníu í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261210185000 +0000" stop="20261210203500 +0000" channel="ruv2.is">
-    <title>Milliriðill</title>
+    <title>Svartfjallaland - Noregur</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í milliriðli á EM kvenna í handbolta.</desc>
+Leikur Svartfjallalands og Noregs í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261210203500 +0000" stop="20261210210200 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
@@ -74,16 +58,16 @@ Leikur í milliriðli á EM kvenna í handbolta.</desc>
 Leikur Hauka og Tindastóls í 16-liða úrslitum VÍS-bikars kvenna í körfubolta.</desc>
   </programme>
   <programme start="20261212162000 +0000" stop="20261212180500 +0000" channel="ruv2.is">
-    <title>Milliriðill</title>
+    <title>Ungverjaland - Rúmenía</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í milliriðli á EM kvenna í handbolta.</desc>
+Leikur Ungverjalands og Rúmeníu í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261212185000 +0000" stop="20261212203500 +0000" channel="ruv2.is">
-    <title>Milliriðill</title>
+    <title>Danmörk - Noregur</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í milliriðli á EM kvenna í handbolta.</desc>
+Leikur Danmerkur og Noregs í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261212203500 +0000" stop="20261212205500 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
@@ -106,18 +90,40 @@ Leikur í milliriðli á EM kvenna í handbolta.</desc>
 Leikur í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261214162000 +0000" stop="20261214180500 +0000" channel="ruv2.is">
-    <title>Milliriðill</title>
+    <title>Noregur - Spánn</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í milliriðli á EM kvenna í handbolta.</desc>
+Leikur Noregs og Spánar í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261214185000 +0000" stop="20261214203500 +0000" channel="ruv2.is">
+    <title>Ungverjaland - Danmörk</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur Ungverjalands og Danmerkur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261214203500 +0000" stop="20261214210200 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261215142000 +0000" stop="20261215160500 +0000" channel="ruv2.is">
     <title>Milliriðill</title>
     <desc>Leikir á EM kvenna í handbolta.
 
 Leikur í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
-  <programme start="20261214203500 +0000" stop="20261214210200 +0000" channel="ruv2.is">
+  <programme start="20261215162000 +0000" stop="20261215180500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261215185000 +0000" stop="20261215203500 +0000" channel="ruv2.is">
+    <title>Milliriðill</title>
+    <desc>Leikir á EM kvenna í handbolta.
+
+Leikur í milliriðli á EM kvenna í handbolta.</desc>
+  </programme>
+  <programme start="20261215203500 +0000" stop="20261215210200 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
