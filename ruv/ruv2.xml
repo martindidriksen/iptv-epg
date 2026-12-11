@@ -3,39 +3,23 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261210161800 +0000" stop="20261210180300 +0000" channel="ruv2.is">
-    <title>Danmörk - Rúmenía</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Danmerkur og Rúmeníu í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261210184800 +0000" stop="20261210203300 +0000" channel="ruv2.is">
-    <title>Svartfjallaland - Noregur</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Svartfjallalands og Noregs í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261210203600 +0000" stop="20261210210300 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
-
-Einhleypir foreldrar illa staddir</desc>
-  </programme>
-  <programme start="20261211165000 +0000" stop="20261211183500 +0000" channel="ruv2.is">
+  <programme start="20261211164800 +0000" stop="20261211183300 +0000" channel="ruv2.is">
     <title>Þýskaland - Pólland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
 Leikur Þýskalands og Póllands í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
-  <programme start="20261211192000 +0000" stop="20261211210500 +0000" channel="ruv2.is">
+  <programme start="20261211191800 +0000" stop="20261211210300 +0000" channel="ruv2.is">
     <title>Holland - Frakkland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
 Leikur Hollands og Frakklands í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
-  <programme start="20261211210500 +0000" stop="20261211213200 +0000" channel="ruv2.is">
+  <programme start="20261211210600 +0000" stop="20261211213300 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
+
+Forsætisráðherra segir hækkanir á leikskólagjöldum harkalegar</desc>
   </programme>
   <programme start="20261212135500 +0000" stop="20261212155000 +0000" channel="ruv2.is">
     <title>Haukar - Tindastóll</title>
@@ -126,6 +110,10 @@ Leikur í milliriðli á EM kvenna í handbolta.</desc>
 Leikur í milliriðli á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261216210500 +0000" stop="20261216213200 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
