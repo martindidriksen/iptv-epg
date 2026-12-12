@@ -3,184 +3,6 @@
   <channel id="dr1.dk">
     <display-name>DR1</display-name>
   </channel>
-  <programme start="20261210230500 +0000" stop="20261211000500 +0000" channel="dr1.dk">
-    <title>Hotel Romantik Sverige III (4:8)</title>
-    <desc>Svensk dokumentarserie fra 2025.
-(Hotell Romantik)
-Birger træffer endelig en beslutning. Uventede talenter brillerer i synkronsvømning. Aftenens par får slottet for sig selv, mens de andre drager til festival i den polske landsby. Ingen polakker går fri, når de ivrige singler går på jagt efter en god flirt.</desc>
-    <episode-num system="xmltv_ns">2.3.0</episode-num>
-  </programme>
-  <programme start="20261211000500 +0000" stop="20261211014000 +0000" channel="dr1.dk">
-    <title>Bridget Jones' dagbog</title>
-    <desc>Britisk romantisk komedie fra 2001.
-(Bridget Jones's Diary)
-Bridget er 32 og stadig single. Hun er begyndt at frygte, at hun vil dø fed, fordrukken og ensom. Hun beslutter at få kontrol over sit noget kaotiske liv - tabe sig 10 kilo, finde sig en fornuftig kæreste og holde op med at savle over sin lækre chef, Daniel. Hendes mor præsenterer hende for advokaten Mark Darcy, men mødet falder mildt sagt ikke heldigt ud. Og stik imod alle sine løfter til sig selv indleder Bridget i stedet en katastrofal affære med Daniel.
-Medvirkende: Renée Zellweger, Hugh Grant, Colin Firth m.fl.
-Instruktion: Sharon Maguire.</desc>
-  </programme>
-  <programme start="20261211014000 +0000" stop="20261211031000 +0000" channel="dr1.dk">
-    <title>Kriminalkommissær Barnaby XVIII (3)</title>
-    <desc>Engelsk krimiserie fra 2016.
-(Midsomer Murders)
-"Kæden knækker".
-Et stort cykelløb ruller gennem Midsomer. Talentet Greg Eddon vinder dagens etape for næsen af sin holdkammerat Mitch. Det bliver den lovende unge rytters sidste sejr. Kort efter Greg er spurtet over målstregen, findes han nemlig myrdet. Nu er det op til makkerparret Barnaby og Nelson at afsløre gerningsmanden.</desc>
-    <episode-num system="xmltv_ns">17.2.0</episode-num>
-  </programme>
-  <programme start="20261211031000 +0000" stop="20261211040000 +0000" channel="dr1.dk">
-    <title>Sporløs UK XIV (8:9)</title>
-    <desc>Som 16-årig blev Jean sendt på et mødre- og spædbørnehjem, hvor hun fødte en datter, der blev bortadopteret. Nu, som 85-årig, leder hun efter datteren. Samtidig hjælper Viv og Julie deres 89-årige mor, Margaret, med at finde den datter, hun måtte bortadoptere.
-Britisk dokumentarserie fra 2024.
-(Long Lost Family)</desc>
-    <episode-num system="xmltv_ns">13.7.0</episode-num>
-  </programme>
-  <programme start="20261211035500 +0000" stop="20261211043000 +0000" channel="dr1.dk">
-    <title>Udsendelsesophør</title>
-    <desc>.</desc>
-  </programme>
-  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="dr1.dk">
-    <title>Knold og most i Frilandshaven</title>
-    <desc>Jordskokker er ikke bare jordskokker. Jørgen Skouboe dyrker 10 forskellige slags, som Anne Hjernøe laver spændende retter med i udekøkkenet. Kartofler kommer også på menuen i form af tynde spiralformede friturestegte chips. Jørgen får en gæst i haven, der har lavet en unik mostpresser, som der selvfølgelig skal laves æblemost på.
-Tilrettelæggelse: Jørgen Skouboe og Anne Hjernøe.
-Sendt første gang 14.10.07</desc>
-    <episode-num system="xmltv_ns">2006.13.0</episode-num>
-  </programme>
-  <programme start="20261211060000 +0000" stop="20261211061500 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261211061500 +0000" stop="20261211073000 +0000" channel="dr1.dk">
-    <title>Seneste nyt fra TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261211073000 +0000" stop="20261211073100 +0000" channel="dr1.dk">
-    <title>OBS</title>
-    <desc>.</desc>
-  </programme>
-  <programme start="20261211073100 +0000" stop="20261211080500 +0000" channel="dr1.dk">
-    <title>Frontlinje Grønland (2:4) I uniform for mit land</title>
-    <desc>Vicky Riis, tidligere Miss Greenland, har været vant til glitter og høje hæle. Nu skal hun for første gang i sit liv bære militæruniform som ny elev på den Arktiske Basisuddannelse. Sammen med Leo Jørgensen er hun en del af den nye generation af grønlændere, der uddannes til at styrke beredskabet i Arktis. I Nuuk tager chefen for Arktisk Kommando Søren Andersen imod sine kolleger fra de øvrige NATO-lande.</desc>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-  </programme>
-  <programme start="20261211080500 +0000" stop="20261211084000 +0000" channel="dr1.dk">
-    <title>Aftenshowet</title>
-    <desc>DR1s journalistiske talkshow direkte fra Rådhuspladsen i København.</desc>
-  </programme>
-  <programme start="20261211084000 +0000" stop="20261211091000 +0000" channel="dr1.dk">
-    <title>Søren Ryge og hans vinterhave</title>
-    <desc>I hele sommerhalvåret kan seerne følge Søren Ryges have, når han sender direkte fra den. Om vinteren er det for mørkt og koldt og vådt, men alligevel har han gået en tur derude lige inden jul for at fortælle seerne om alt det, der sker - og ikke sker. Det er nemlig vinterhavens store kvalitet: At man ikke behøver at lave noget som helst!</desc>
-    <episode-num system="xmltv_ns">2016.12.0</episode-num>
-  </programme>
-  <programme start="20261211091000 +0000" stop="20261211101000 +0000" channel="dr1.dk">
-    <title>Husdrømme VIII (7:10)</title>
-    <desc>Svensk livsstilsserie.
-(Husdrömmar)
-Linus Fernström var ishockeyspiller på højeste niveau, men kom til skade under en kamp og fik at vide, at han aldrig ville komme til at spille igen. I stedet realiserer Linus en gammel drøm og tegner en drømmevilla til sig selv og sin familie. Det bliver en villa, som Gert Wingårdh har svært ved at tro på, at Linus virkelig selv har tegnet.</desc>
-  </programme>
-  <programme start="20261211101000 +0000" stop="20261211110000 +0000" channel="dr1.dk">
-    <title>Sporløs UK XV (5:7)</title>
-    <desc>Da Alan var fem år, forlod hans mor familien. Hvorfor hun rejste, og hvad der siden blev af hende, har han aldrig fået svar på. Nu håber han endelig at finde sandheden.
-Britisk dokumentarserie fra 2025.
-(Long Lost Family)</desc>
-    <episode-num system="xmltv_ns">14.4.0</episode-num>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211111500 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261211111500 +0000" stop="20261211114500 +0000" channel="dr1.dk">
-    <title>Den Store Julefortælling (10:24) Den falske julemand</title>
-    <desc>Aksel opdager, at Den Store Julefortælling har gjort Dorthea syg og forstår nu, hvor farligt det er at blande virkelighed og fortællinger. Han må skynde sig at få bogen tilbage, men Britt er opslugt af dens magi. Da en mystisk stemme pludselig taler til hende, bliver hun fristet til at låse bogen op.</desc>
-    <episode-num system="xmltv_ns">0.9.0</episode-num>
-  </programme>
-  <programme start="20261211114500 +0000" stop="20261211124500 +0000" channel="dr1.dk">
-    <title>Nak &amp; Æd - en sika i Gribskov</title>
-    <desc>Jørgen og Nikolaj er taget til Kongernes Nordsjælland. De har nemlig modtaget en helt særlig invitation til at gå på jagt efter en dansk Sika. Det foregår i Gribskov, hvor jagt på sika normalt ikke er for hvem som helst. De to venner ved, at sikaen i Danmark tidligere har drillet dem. Så nu kræves der det ypperste af dem. Men denne gang er det ikke kun skydefærdighed og madlavning, de to venner gør sig umage med. Også etiketten får et ekstra vrid, når der denne gang skal spises med dug på bordet.</desc>
-    <episode-num system="xmltv_ns">11.1.0</episode-num>
-  </programme>
-  <programme start="20261211124500 +0000" stop="20261211133000 +0000" channel="dr1.dk">
-    <title>Ukendt makker, ukendt land (5:6) Er der stadig noget i en 70-årig?</title>
-    <desc>Carsten og Mads er trætte af evige andenpladser, og med en direkte finaleplads på spil spidser konkurrencen til, når Jeppe Ølgaard udfordrer makkerparrene i alt fra tech-viden til nervepirrende spil kendt fra Squid Game. To hold trues af exit i risikozonen, men undervejs er der heldigvis også tid til armlægning og store livsspørgsmål. Samtidig må vi få opklaret: Ved Alexander overhovedet, hvem Benny Andersen er, og har Jette endelig forstået, at en BMO ikke er en bolle med smør?</desc>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="dr1.dk">
-    <title>Kender Du Typen? 2021 - Med fiskegrej og frosne snacks</title>
-    <desc>Kender Du Typen? er taget til Tåsinge i det Sydfynske øhav. Her skal livsstilseksperterne Anne Glad Wagner og Flemming Møldrup regne ud, hvilken kendt dansker der spiser frosne pomfritter og dyrker outdoor-livet for at finde ro - men mindst lige så meget for at kunne købe nyt, fedt grej.
-Vært: Anna Lin</desc>
-    <episode-num system="xmltv_ns">2020.22.0</episode-num>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211153000 +0000" channel="dr1.dk">
-    <title>Kriminalkommissær Barnaby XIX (2)</title>
-    <desc>Engelsk krimiserie fra 2017.
-(Midsomer Murders)
-"Forbrydelse og straf".
-Hver aften patruljerer det lokale naboværn i landsbyen Bleakridge. Med nævenyttig iver sørger de for, at indbyggerne overholder lovens paragraffer til punkt og prikke. "Rød alarm", lyder det pludselig over walkie-talkien. Et af værnets medlemmer er blevet myrdet - og snart må John Barnaby i arbejdstøjet.</desc>
-    <episode-num system="xmltv_ns">18.1.0</episode-num>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211161500 +0000" channel="dr1.dk">
-    <title>Fader Brown XIII (4:10)</title>
-    <desc>Britisk krimiserie fra 2026.
-(Father Brown)
-Fader Brown besøger sin gamle ven onkel Mirth, som optræder på det nærliggende teater. Snart bliver teatrets arrogante leder fundet myrdet, men så er det jo heldigt, at fader Brown er en ørn til at opklare forbrydelser.</desc>
-    <episode-num system="xmltv_ns">12.3.0</episode-num>
-  </programme>
-  <programme start="20261211161500 +0000" stop="20261211162500 +0000" channel="dr1.dk">
-    <title>Explainer - Hvorfor er julen rød og grøn?</title>
-    <desc>Hvis man spørger folk, hvilke to farver de forbinder med julen, vil mange nok svare rød og grøn. For selvom julen er en blanding af forskellige traditioner og skikke, så fylder de to farver stadig meget i den glade højtid. Men hvorfor er det sådan?</desc>
-    <episode-num system="xmltv_ns">2021.64.0</episode-num>
-  </programme>
-  <programme start="20261211162500 +0000" stop="20261211173000 +0000" channel="dr1.dk">
-    <title>FIFA 2027: Lodtrækning til VM</title>
-    <desc>Hvem skal kvindelandsholdet i fodbold møde ved VM-slutrunden i Brasilien næste sommer? Det finder vi ud af i dag, hvor der skal trækkes lod til gruppespillet. Lodtrækningen foregår på Museet for Moderne Kunst i Rio de Janeiro og her vil Danmarks modstandere blive fundet ved et stort lodtrækningsshow. Det danske landshold kvalificerede sig til slutrunden allerede i sommer og kan nu endelig få klarhed over, hvilke opgaver, der venter i Brasilien. Åbningskampen ved VM 2027 spilles den 24. juni.
-Kommentator: Henrik Liniger og Arnela Muminovic.</desc>
-    <episode-num system="xmltv_ns">2025.1.0</episode-num>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="dr1.dk">
-    <title>FredagsTamTam</title>
-    <desc>En fantastisk blanding af helt nye og klassiske tegnefilm for børn og deres forældre - det er god TamTam!</desc>
-    <episode-num system="xmltv_ns">2025.49.0</episode-num>
-  </programme>
-  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="dr1.dk">
-    <title>Den Store Julefortælling (11:24) Det store bogkup</title>
-    <desc>Julebysdommeren ankommer til Vester Kløjs, og Britt gør alt for at imponere ham. Aksel, Ella og Rolfe ser deres chance for at få Den Store Julefortælling tilbage og lægger en plan. Men da kuppet går i gang, opstår der problemer.</desc>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="dr1.dk">
-    <title>Dragehjerter - dating i nye roller (5:8) Jeg elsker den energi, hun har</title>
-    <desc>Drengene vågner til beskeden om, at Daniel skal på "off-game" date. Men hvad tager man på af tøj, når man pludselig skal være sig selv? Der er uglepost, og Mathias skal i sandhedskammeret, hvor han får mulighed for at lære en af kvinderne bedre at kende og mærke efter, om der er romantik i luften. Til dagens bejlerkonkurrence, hvor mændene "in-game" skal bejle til kvinderne, er der en hot og romantisk præmie på højkant. Lucas får det dog rigtig svært, da han opdager, hvem han skal bejle til.</desc>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="dr1.dk">
-    <title>Dragehjerter - dating i nye roller (6:8) Jeg er lige der, hvor jeg allerhelst vil være</title>
-    <desc>Gnisterne flyver mellem Ea og Mikkel, da de nyder den "hot tub-date", de vandt i bejlerkonkurrencen. Til dagens quest mødes tre af kvinderne med tre af mændene i Skønhedens Have, hvor de parvis skal skrue op for kærligheden for at klare udfordringen. Vinderne af questen kommer på "off-game"-date, og her står det klart, at et uforløst trekantsdrama stadig spøger. På slottet modtager deltagerne breve fra den anden sovesal, der vækker stærke følelser, og gøgleren Mark viser en alvorlig side.</desc>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211201500 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261211201500 +0000" stop="20261211202500 +0000" channel="dr1.dk">
-    <title>Vores Vejr</title>
-    <desc>DR's vejrudsendelse, der i løbet af ugen gør dig klogere på vejret, der var, og hvad der venter os.</desc>
-  </programme>
-  <programme start="20261211202500 +0000" stop="20261211220500 +0000" channel="dr1.dk">
-    <title>Bridget Jones - På randen af fornuft</title>
-    <desc>Engelsk romantisk komedie fra 2004.
-(Bridget Jones: The Edge of Reason)
-Bridget Jones er ikke længere single. Hun har gaflet advokaten Mark Darcy, men det betyder ikke, at hun har fået kontrol over sit kaotiske liv. Efter seks uger, fire dage og syv timers parforhold er hun allerede i tvivl, om forholdet vil holde. For kan Mark virkelig holde fingrene fra sin slanke, langbenede kollega Rebecca? Og kan Bridget selv modstå sin lækre eks-chef Daniels utilslørede tilnærmelser?
-Medvirkende: Renee Zellweger, Hugh Grant, Colin Firth m.fl.
-Instruktion: Beeban Kidron.</desc>
-  </programme>
-  <programme start="20261211220500 +0000" stop="20261211234000 +0000" channel="dr1.dk">
-    <title>Emily the Criminal</title>
-    <desc>Amerikansk thriller fra 2022.
-Emily står i gæld til op over begge ører. Da hun mister sit job for et cateringfirma, er mulighederne for at få nyt arbejde få. Så Emily lader sig indblande i organiseret svindel med kreditkort - en tjans, der sender hende på en livsfarlig rejse ind i Los Angeles' kriminelle underverden.
-Medvirkende: Aubrey Plaza, Theo Rossi, Bernardo Badillo m.fl.
-Instruktion: John Patton Ford.</desc>
-  </programme>
   <programme start="20261211234000 +0000" stop="20261212011500 +0000" channel="dr1.dk">
     <title>Skyscraper</title>
     <desc>Amerikansk actionthriller fra 2018.
@@ -1294,5 +1116,180 @@ Der er stor spænding og usikkerhed, før det endelige valg. Rekordmange vælger
 Bridget Jones er ikke længere single. Hun har gaflet advokaten Mark Darcy, men det betyder ikke, at hun har fået kontrol over sit kaotiske liv. Efter seks uger, fire dage og syv timers parforhold er hun allerede i tvivl, om forholdet vil holde. For kan Mark virkelig holde fingrene fra sin slanke, langbenede kollega Rebecca? Og kan Bridget selv modstå sin lækre eks-chef Daniels utilslørede tilnærmelser?
 Medvirkende: Renee Zellweger, Hugh Grant, Colin Firth m.fl.
 Instruktion: Beeban Kidron.</desc>
+  </programme>
+  <programme start="20261218013000 +0000" stop="20261218030000 +0000" channel="dr1.dk">
+    <title>Kriminalkommissær Barnaby XIX (3)</title>
+    <desc>Engelsk krimiserie fra 2017.
+(Midsomer Murders)
+"Sidste mand på banen".
+En ny form for cricket bringer sindene i kog i den traditionsbevidste landsby Lower Pampling. Da en af sportens stjerner findes død, trækkes Barnaby ind i et farligt spil, der samtidig fører til et overraskende møde med en gammel bekendt.</desc>
+    <episode-num system="xmltv_ns">18.2.0</episode-num>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218035000 +0000" channel="dr1.dk">
+    <title>Sporløs UK XV (5:7)</title>
+    <desc>Da Alan var fem år, forlod hans mor familien. Hvorfor hun rejste, og hvad der siden blev af hende, har han aldrig fået svar på. Nu håber han endelig at finde sandheden.
+Britisk dokumentarserie fra 2025.
+(Long Lost Family)</desc>
+    <episode-num system="xmltv_ns">14.4.0</episode-num>
+  </programme>
+  <programme start="20261218035000 +0000" stop="20261218042500 +0000" channel="dr1.dk">
+    <title>Udsendelsesophør</title>
+    <desc>.</desc>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="dr1.dk">
+    <title>Frilandshaven (4:8)</title>
+    <desc>Smørrebrødsbed og fugleskræmsler.
+Dyrlægens natmad med foie gras og carpaccio er en af Anne Hjernøes fornyelser af det kendte danske smørrebrød. Jørgen Skouboe eksperimenterer med bevægelige fugleskræmsler:  Roterende plastikflasker, batteridrevne papansigter og en fjernbetjent træmand er blot nogle af dem.
+Sendt første gang 08.06.08</desc>
+    <episode-num system="xmltv_ns">2007.3.0</episode-num>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218061500 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261218061500 +0000" stop="20261218073000 +0000" channel="dr1.dk">
+    <title>Seneste nyt fra TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218073100 +0000" channel="dr1.dk">
+    <title>OBS</title>
+    <desc>.</desc>
+  </programme>
+  <programme start="20261218073100 +0000" stop="20261218082000 +0000" channel="dr1.dk">
+    <title>Indefra med Anders Agger - Gaden i Grenaa (6:6) Dødsfaldet</title>
+    <desc>En sommerdag bliver en af beboerne i Fredensgade fundet død. Dødsfaldet sætter tanker i gang hos naboerne.
+Knud Erik kæmper for at finde tilbage til ædrueligheden, og Michael vender hjem fra Færøerne. Kristian får sin største drøm opfyldt, inden Anders Agger afslutter sine besøg i Fredensgade.</desc>
+    <episode-num system="xmltv_ns">0.5.0</episode-num>
+  </programme>
+  <programme start="20261218082000 +0000" stop="20261218085000 +0000" channel="dr1.dk">
+    <title>Aftenshowet</title>
+    <desc>DR1s journalistiske talkshow direkte fra Rådhuspladsen i København.</desc>
+  </programme>
+  <programme start="20261218085000 +0000" stop="20261218091000 +0000" channel="dr1.dk">
+    <title>5 skarpe om julen (4:4)</title>
+    <desc>I 5 skarpe om julen får du muligheden for at komme bag om gavepapir og juleræs og blive klogere på, hvad julen handler om som kristen tradition. Vi giver dig fem skarpe punkter på 20 minutter, der skærer ind til benet på julens traditioner.</desc>
+  </programme>
+  <programme start="20261218091000 +0000" stop="20261218101000 +0000" channel="dr1.dk">
+    <title>Guld på Godset, Jul (2)</title>
+    <desc>To pragteksemplarer af Arne Jacobsens sjældne dråbestole, et enestående mahognibord fra Christian VIII¿s regeringstid og værdifulde sølvsmykker kommer frem fra gemmerne, når danskerne strømmer til herregården Nørre Vosborg i Vestjylland for at få vurderet deres antikviteter, kunst og retroting.
+En række af landets skarpeste vurderingseksperter står klar med viden og historie om tingene, og så snart vurderingen er på plads, er der mulighed for at gøre en god handel med tre professionelle antikhandlere. F.eks. kan ejeren af et sølv-skønvirkespænde tage fra herregården efter en handel, som gik langt bedre, end vurderingen på 10.000 kroner havde spået. 
+Programmets vært Mette Rieck tager seerne med ind bag de gamle borgmure, hvis historie strækker sig 700 år tilbage i tiden. Og hun må både en tur i soveværelset, som byder på en yderst moderne anordning, og på besøg i H.C. Andersens sommerferieværelse for at komme omkring Nørre Vosborgs spændende historier.
+Sendt første gang 23.12.13</desc>
+  </programme>
+  <programme start="20261218101000 +0000" stop="20261218110000 +0000" channel="dr1.dk">
+    <title>Under sydens sol (3:3)</title>
+    <desc>Fransk naturserie fra 2022.
+(The Peninsula: Iberias Wild Tales)
+Den Iberiske Halvø er omgivet af vand på alle sider undtagen én. Mod øst ligger Middelhavet. Mod vest Atlanterhavet. Derfor er de iberiske farvande fyldt med fantastiske livsformer. Den over 3000 km lange iberiske kystlinje er halvøens mest dynamiske habitat - fra de forrevne klipper til de endeløse strande. Her i Europas sidste landstrækning før det store Atlanterhav udfylder alle en rolle i økosystemet, lige fra de mindste organismer til de største.</desc>
+    <episode-num system="xmltv_ns">0.2.0</episode-num>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218111500 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261218111500 +0000" stop="20261218114500 +0000" channel="dr1.dk">
+    <title>Den Store Julefortælling (17:24) Solariss</title>
+    <desc>Aksel og Rolfe advarer julemanden om, at Jolner er kommet til Julens By, og at sværdklingen er i fare. Byporten bliver lukket, men Jolner finder en snedig måde at snige sig ind på.</desc>
+    <episode-num system="xmltv_ns">0.16.0</episode-num>
+  </programme>
+  <programme start="20261218114500 +0000" stop="20261218124500 +0000" channel="dr1.dk">
+    <title>Nak &amp; Æd - en stenbuk i Spanien</title>
+    <desc>Det er sommer i Sydspanien. Og det siges, at den spanske stenbuk smager fuldstændigt af ged. Den tese vil Jørgen og Nikolaj modbevise - hvis de altså kan få ram på én. For stenbukken lader sig ikke narre, og så holder den til højt oppe i de Andalusiske bjerge. De to kammesjukker provianterer derfor en ekstra gang på energi og selvtillid før, at jagten på klippernes konge kan begynde.</desc>
+    <episode-num system="xmltv_ns">11.6.0</episode-num>
+  </programme>
+  <programme start="20261218124500 +0000" stop="20261218131500 +0000" channel="dr1.dk">
+    <title>Tobias på kageeventyr - Portugal (4:4)</title>
+    <desc>Kageentusiast og globetrotter Tobias Hamann-Pedersen tager på eventyr og udforsker fremmede lande for at finde ny inspiration til sine kager. Denne gang rejser Tobias til Nordportugal, hvor råvarerne kan plukkes direkte fra træerne. Et besøg hos en street-artist giver Tobias en sjov idé til den særlige kage, han skal kreere til sidst, som rummer alle de oplevelser og sanseindtryk, han har fået på sin rejse.</desc>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+  </programme>
+  <programme start="20261218131500 +0000" stop="20261218133000 +0000" channel="dr1.dk">
+    <title>Ryges julefortællinger - Nytår</title>
+    <desc>Søren Ryge skruer tiden 60 år tilbage og lukker os indenfor i sin barndoms jul, når han som en del af DRs Julekaravane fortæller om, hvad julen handler om for ham. I den fjerde julefortælling hører vi om nytårsaften, hvor de voksne spillede kort, og børnene fyrede krudt af. Søren fortæller om fantastiske nytårsaftener, og om dengang han brændte hul i sine bukser med krudt og ikke turde fortælle om det.</desc>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="dr1.dk">
+    <title>Kender Du Typen? 2022 - Med en ting for træ</title>
+    <desc>Hvem er det, der har købt en gammel bank og bygget den om til sin drømmebolig? Og som har fyldt sit hjem med kunst og designmøbler og samtidig tager til elektronisk dubstep-festival i Barcelona? Det skal livsstilseksperterne Anne Glad Wagner og Flemming Møldrup regne ud, når Kender Du Typen? besøger en lejlighed i Randers. 
+Vært: Anna Lin</desc>
+    <episode-num system="xmltv_ns">2021.4.0</episode-num>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218153000 +0000" channel="dr1.dk">
+    <title>Kriminalkommissær Barnaby (117)</title>
+    <desc>Engelsk krimiserie fra 2018.
+(Midsomer Murders)
+"Klosterets forbandelse".
+To søstre har forvandlet en gammel klosterruin til et spritnyt mikrobryggeri. Den lille virksomhed er en succes - lige indtil den ene søsters svigermor gør et grusomt fund. I et bryggerkar opdager hun det kogte lig af en mand. Barnaby er i vildrede. Har mordmotivet overhovedet noget med øl at gøre?</desc>
+    <episode-num system="xmltv_ns">19.0.0</episode-num>
+  </programme>
+  <programme start="20261218153000 +0000" stop="20261218161500 +0000" channel="dr1.dk">
+    <title>Fader Brown XIII (9:10)</title>
+    <desc>Britisk krimiserie fra 2026.
+(Father Brown)
+En reklamefilm skal optages i præstegårdens have. Den falmede Hollywood-stjerne Katherine Vale skal spille hovedrollen, men snart må producerne se sig om efter en ny skuespiller. Katherine findes nemlig druknet i et badekar - og det var ikke nogen ulykke.</desc>
+  </programme>
+  <programme start="20261218161500 +0000" stop="20261218170000 +0000" channel="dr1.dk">
+    <title>Fader Brown XIII (10:10)</title>
+    <desc>Britisk krimiserie fra 2026.
+(Father Brown)
+Kannik Fox bliver kidnappet, kort før han skal bispevies. Kan fader Brown redde sin chef i tide til bispevielsen?</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="dr1.dk">
+    <title>Fra yt til nyt</title>
+    <desc>Det er ren genbrugsmagi i Fra yt til nyt, når gamle ting får nyt liv. Alt kan lade sig gøre, når bare man har en god ide. 
+Gamle ordbøger får en ny funktion, når Gitte Lacarriere prøver at give væggen på et lærerværelse mere personlighed. Søstrene Anne og Sine eksperimenterer med batik. Og de håber på at give det brugte børnetøj et nyt liv med det velkendte mønster. Skave Nedbrydning får besøg af Seniorklubben, der håber at få svar på, hvem fluesmækkeren fra Skave er.</desc>
+    <episode-num system="xmltv_ns">0.7.0</episode-num>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218183000 +0000" channel="dr1.dk">
+    <title>FredagsTamTam</title>
+    <desc>En fantastisk blanding af helt nye og klassiske tegnefilm for børn og deres forældre - det er god TamTam!</desc>
+    <episode-num system="xmltv_ns">2025.50.0</episode-num>
+  </programme>
+  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="dr1.dk">
+    <title>Den Store Julefortælling (18:24) Glemslen</title>
+    <desc>Aksel er fanget i Glemslen, hvor glemte fortællinger langsomt forsvinder. Sammen med Rolfe forsøger Aksel at finde Vigga, der er fanget af den frygtindgydende heks Skugga.</desc>
+    <episode-num system="xmltv_ns">0.17.0</episode-num>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="dr1.dk">
+    <title>Dragehjerter - dating i nye roller (7:8)</title>
+    <desc>.</desc>
+    <episode-num system="xmltv_ns">0.6.0</episode-num>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="dr1.dk">
+    <title>Dragehjerter - dating i nye roller (8:8)</title>
+    <desc>.</desc>
+    <episode-num system="xmltv_ns">0.7.0</episode-num>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218201500 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261218201500 +0000" stop="20261218202500 +0000" channel="dr1.dk">
+    <title>Vores Vejr</title>
+    <desc>DR's vejrudsendelse, der i løbet af ugen gør dig klogere på vejret, der var, og hvad der venter os.</desc>
+  </programme>
+  <programme start="20261218202500 +0000" stop="20261218222000 +0000" channel="dr1.dk">
+    <title>Bridget Jones' baby</title>
+    <desc>Britisk komedie fra 2016.
+(Bridget Jones's Baby)
+I 40'erne og single igen. Bridget har slået op med Mark Darcy og beslutter at koncentrere sig om sit arbejde. Så møder hun den flotte amerikaner Jack, og pludselig er der alligevel gang i kærlighedslivet. Snart opdager Bridget, at hun er gravid, men der er et lille problem. Bridget kan nemlig kun være 50 procent sikker på, hvem der er barnets far...
+Medvirkende: Renée Zellweger, Colin Firth, Patrick Dempsey m.fl.
+Instruktion: Sharon Maguire.</desc>
+  </programme>
+  <programme start="20261218222000 +0000" stop="20261218235000 +0000" channel="dr1.dk">
+    <title>Genie</title>
+    <desc>Amerikansk komedie fra 2023.
+Ånden Flora har været fanget i en smykkeæske i mere end 2.000 år. Nu bliver hun ganske tilfældigt kaldt frem af Bernard, hvis liv er ved at falde fra hinanden. Bernard har glemt sin datters fødselsdag, hans kone overvejer skilsmisse, og han har mistet sit job. Kan den kaotiske ånd hjælpe ham med at få sit liv på ret køl igen?
+Medvirkende: Melissa McCarthy, Paapa Essiedu, Denée Benton m.fl.
+Instruktion: Sam Boyd.</desc>
+  </programme>
+  <programme start="20261218235000 +0000" stop="20261219015000 +0000" channel="dr1.dk">
+    <title>Harriet</title>
+    <desc>Amerikansk autentisk drama fra 2019.
+I 1849 er Minty slave i sydstaten Maryland. Da hendes slaveholder dør, lykkes det hende at flygte til friheden i staten Pennsylvania. Minty skifter navn til Harriet, men hun kan ikke affinde sig med at være fri, når der stadig er så mange slaver. Med livet som indsats begiver hun sig gang på gang til sydstaterne for at hjælpe sorte slaver på flugt - ikke mindst hendes egen familie.
+Medvirkende: Cynthia Erivo, Leslie Odom Jr., Janelle Monáe m.fl.
+Instruktion: Kasi Lemmons.</desc>
   </programme>
 </tv>
