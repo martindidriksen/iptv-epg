@@ -3,53 +3,6 @@
   <channel id="kvf.fo">
     <display-name>KVF</display-name>
   </channel>
-  <programme start="20261214170300 " stop="20261214170800 " channel="kvf.fo">
-    <title>Pjøppa og Goffi 14:24</title>
-    <sub-title>- føroysk barnasending</sub-title>
-  </programme>
-  <programme start="20261214170800 " stop="20261214173000 " channel="kvf.fo">
-    <title>Jólakongur 13</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Kevin heldur, at riddararnir, sum ikki eru av teimum kvikastu, royna at fáa fatur á handskanum og ætla at geva Snerti hann, tí torir hann ikki at taka  hann við í dalin. Hann biður Eir ansa eftir honum.</desc>
-  </programme>
-  <programme start="20261214173000 " stop="20261214180000 " channel="kvf.fo">
-    <title>Jólakongur 14</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Mira og Lamarr royna at villleiða riddararnar, so teir sjálvir kunnu taka sekkin við jólakúlum og vinning sum Randi Krohn hevur latið. Tá Eir roynir handskan hendir nakað løgið.</desc>
-  </programme>
-  <programme start="20261214180000 " stop="20261214182500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-  </programme>
-  <programme start="20261214182500 " stop="20261214183500 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261214183500 " stop="20261214191500 " channel="kvf.fo">
-    <title>Um eina løtu er tað tú</title>
-    <sub-title>- da. dokumentar frá 2026</sub-title>
-    <desc>Ósjónlig -ur, óbrúkilig -ur eller bara ov gamal/gomul? Sarah Grünewald bjóðar fimm dønum, sum, orsakað aldurin, uppliva at vera dømd úti. Tey tosa um  upplivingar og hugleiða um tilveruna. Upprunaheiti: Om lidt er det dig Framl.ár: 2026 Programkategori: Dokumentar 1</desc>
-  </programme>
-  <programme start="20261214191500 " stop="20261214195500 " channel="kvf.fo">
-    <title>Sjáldsamir danir</title>
-    <sub-title>- donsk sendirøð frá 2026 (1)</sub-title>
-    <desc>Í sjeynda árgangi av donsku røðini ?De sjældne danskere? hitta vit bæði nýggj andlit og gamlar kenningar. Bastian er endiliga aftur aftan á 5 ár, og tað er hent nógv síðani síðst. Mille, sum skjótt er tannáringur, roynir seg sum filmstjørna. Vit hitta eisini 2 ára gamla Sejr, som elskar gravimaskinur, hann plágast av syndrominum Sturge Weber. Upprunaheiti: De sjældne danskere Framl. ár: 2026 1</desc>
-  </programme>
-  <programme start="20261214195500 " stop="20261214202500 " channel="kvf.fo">
-    <title>Ongantíð klædnakreppa aftur</title>
-    <sub-title>- fangað í gerandisbúnanum (5:7) donsk røð frá 2025</sub-title>
-    <desc>Ein t-shirt og einar buksur - tað er gerandis búnin hjá 34 ára gomlu Islam Dibaje, sum er fólkaskúlalærari. Hann droymir um ein meira persónligan stíl, men óvissan um, hvat onnur hugsa, heldur honum aftur. Spennandi verður, um stilistarnir Julie Blichfeld og Andrés Artiles Jerrik, duga at geva honum sjálvsálit til at bróta vanan og finna sín egna stíl. At enda er tað Islam, sum avgerð, hvør serfrøðingur er bestur og vinnur kappingina.</desc>
-  </programme>
-  <programme start="20261214202500 " stop="20261214210000 " channel="kvf.fo">
-    <title>Team Bachstad - Europa í kríggi og friði 6:7</title>
-    <sub-title>- norsk røð frá 2022</sub-title>
-    <desc>Eitt leikasavn, eitt saltnám og ristandi bremsur, er bara ein partur av ferðini, tá teir fara um markið til Pólland. Sesong 9. Broadcast Company NRK.</desc>
-  </programme>
-  <programme start="20261214210000 " stop="20261214212500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-    <sub-title>- við teksti</sub-title>
-  </programme>
-  <programme start="20261214212500 " stop="20261215170000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
   <programme start="20261215170000 " stop="20261215170600 " channel="kvf.fo">
     <title>Pjøppa og Goffi 15:24</title>
     <sub-title>- føroysk barnasending</sub-title>
@@ -355,8 +308,60 @@
     <sub-title>- bretsk jólasending</sub-title>
     <desc>Vælkomin í stásiliga hotellið Corinthia undan jólum - frá oyðslusama prýðinum til Michelinmatin á tallerkinum. Upprunaheiti: Five Star Christmas: Inside Corinthia. Framl.ár: 2022.</desc>
   </programme>
-  <programme start="20261220214000 " stop="20261220224000 " channel="kvf.fo">
+  <programme start="20261220214000 " stop="20261221170000 " channel="kvf.fo">
     <title>Jólakonsert við Sissel Kyrkjebø</title>
     <desc>Sissel Kyrkjebø syngur kendar jólasangir og nøkur av teimum heilt stóru hittunum.</desc>
+  </programme>
+  <programme start="20261221170000 " stop="20261221170600 " channel="kvf.fo">
+    <title>Pjøppa og Goffi 21:24</title>
+    <sub-title>- føroysk barnasending</sub-title>
+  </programme>
+  <programme start="20261221170600 " stop="20261221173000 " channel="kvf.fo">
+    <title>Jólakongur 20</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Meðan Anton og Mira eru í skóginum og fella eitt jólatræ, sigur Kevin Siri alt, sum hann veit um handskan og Riddaradalin. Tá Anton og Mira koma aftur, er onkur, sum bæði Kevin og Siri kenna, við, og sum Kevin als ikki hevur hug at hitta.</desc>
+  </programme>
+  <programme start="20261221173000 " stop="20261221180000 " channel="kvf.fo">
+    <title>Jólakongur 21</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Eir er spent at fara aftur í dalin og at búgva í Silvurskóginum saman við Kevini. Petur sigur við mammu sína, at tað var ljótt gjørt av henni at renna Gran familjuna út úr húsunum, og  hóast tað, at hon hevur borið seg skeivt at, áttu tey øll at hildið jól saman.</desc>
+  </programme>
+  <programme start="20261221180000 " stop="20261221182500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+  </programme>
+  <programme start="20261221182500 " stop="20261221183000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20261221183000 " stop="20261221191000 " channel="kvf.fo">
+    <title>Sjáldsamir danir</title>
+    <sub-title>- donsk sendirøð frá 2026 (2)</sub-title>
+    <desc>Hóast stór framstig, er Mathilde ivasom. Hon er byrjað á trampolin. Walther dámar betur kips enn at venja, men kanska ein túrur til Jesperhus kann eggja honum til? Og foreldrini hjá Uma skulu taka eina trupla avgerð, ið kann hava stóra ávirkan á framtíðina hjá familjuni. Upprunaheiti: De sjældne danskere Framl.ár: 2026 Programkategori: Dokumentar</desc>
+  </programme>
+  <programme start="20261221191000 " stop="20261221195500 " channel="kvf.fo">
+    <title>Ups, vit eru vaksin - Julesending</title>
+    <sub-title>- donsk dokumentar frá 2026</sub-title>
+    <desc>Jeff og Caroline fara á skeið í jólamatgerð. Ímeðan prýða  Sarah og Tilde til jóla, Lasse jagstrar serútgávu av yndisjólakalendaranum, og vætturin hevur aftur gjørt um seg verið á Valbyholm. Upprunaheiti: Ups, vi er voksne - Julespecial Framl.ár: 2026 Programkategori: Dokumentar</desc>
+  </programme>
+  <programme start="20261221195500 " stop="20261221202500 " channel="kvf.fo">
+    <title>Ongantíð klædnakreppa aftur</title>
+    <sub-title>- farver forbudt (6:7) donsk røð frá 2025</sub-title>
+    <desc>Ímynda tær at tú bara kann fara í svørt ella hvít klæðir til arbeiðis - tað er veruleikin hjá 33-ára gomlu hárfríðkanarkvinnuni Marie-Louise Blomstergren - hon arbeiðir nemliga í eini hárfríðkanarstovu, har man bara kann ganga í hvítum og svørtum. Skápið hjá Marie-Louise er á tremur við ymiskum svørtum og hvítum klæðum, hóast tað endar hon altíð í tí sama. Nýskapandi stiling, endurnýtslu og sniðgeving, kappast Julie Blichfeld og Andrés Artiles Jerrik, um at broyta Marie-Louise til tað kulastu hárfríðkanarkvinnuna í svart-hvítum kløðum! Tað er Marie-Louise, ið ger av, hvør dugir best, Julie eller Andrés.</desc>
+  </programme>
+  <programme start="20261221202500 " stop="20261221211000 " channel="kvf.fo">
+    <title>Heilt svart - jól</title>
+    <sub-title>- do. undirhaldssending frá 2020</sub-title>
+    <desc>Melvin hyggur nærri at donskum siðvenjum um jólini og at øðrum, ið danir gera í desember. Hvat krevur tað at vera professjonellur jólamaður á gongugøtuni í Sønderborg? Og ber tað til at fáa ein Â´clairvoyantÂ´ frisør at avdúka ársins jólagávu? Melvin fer eisini á nissuveiðu við einum nissologi, og hann vitjar einasta almenna jólasavn í Danmark, ið er í einum privatum heimi. Melvin hevur eisini okkurt serligt við heim til mammuna, Carolyne. Upprunaheiti: Helt sort Framl.ár: 2020 Programkategori: Livsstil</desc>
+  </programme>
+  <programme start="20261221211000 " stop="20261221215000 " channel="kvf.fo">
+    <title>Team Bachstad - Evropa í kríggi og friði 7:7</title>
+    <sub-title>- norsk røð frá 2022</sub-title>
+    <desc>Í Litava, Lettlandi og Estlandi sær toymið m.a. KGB-savn, eitt summarslott, norskar hermenn og ein bý, har nógvar kaninir halda til, og nú nærkast endin á ferðini. Sesong 9. Broadcast Company NRK.</desc>
+  </programme>
+  <programme start="20261221215000 " stop="20261221221500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+    <sub-title>- við teksti</sub-title>
+  </programme>
+  <programme start="20261221221500 " stop="20261221231500 " channel="kvf.fo">
+    <title>Veðrið</title>
   </programme>
 </tv>
