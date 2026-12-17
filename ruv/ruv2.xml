@@ -3,37 +3,21 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261216164800 +0000" stop="20261216183300 +0000" channel="ruv2.is">
-    <title>Holland - Þýskaland</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Hollands og Þýskalands í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261216191800 +0000" stop="20261216210300 +0000" channel="ruv2.is">
-    <title>Pólland - Svíþjóð</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Póllands og Svíþjóðar í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261216210600 +0000" stop="20261216213300 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
   <programme start="20261217190000 +0000" stop="20261217192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
   <programme start="20261218163500 +0000" stop="20261218182000 +0000" channel="ruv2.is">
-    <title>Undanúrslit</title>
+    <title>Ungverjaland - Þýskaland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í undanúrslitum á EM kvenna í handbolta.</desc>
+Leikur Ungverjalands og Þýskalands í undanúrslitum á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261218192000 +0000" stop="20261218210500 +0000" channel="ruv2.is">
-    <title>Undanúrslit</title>
+    <title>Noregur - Frakkland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í undanúrslitum á EM kvenna í handbolta.</desc>
+Leikur Noregs og Frakklands í undanúrslitum á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261218210500 +0000" stop="20261218213200 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
@@ -77,6 +61,10 @@ Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
   <programme start="20261222190000 +0000" stop="20261222192700 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>

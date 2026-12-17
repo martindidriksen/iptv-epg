@@ -21,50 +21,6 @@
   <channel id="drtva.dk">
     <display-name>DR TVA</display-name>
   </channel>
-  <programme start="20261216170000 " stop="20261216170700 " channel="kvf.fo">
-    <title>Pjøppa og Goffi 16:24</title>
-    <sub-title>- føroysk barnasending</sub-title>
-  </programme>
-  <programme start="20261216170700 " stop="20261216173000 " channel="kvf.fo">
-    <title>Jólakongur 15</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Randi Krohn avdúkar, at Petur hevur funnið tær stolnu jólakúlurnar í skúrinum við skoytubreytina.  Tá Sára gongur framvið at leita eftir sporum, finnur hon annan vøttin hjá Kevin. Kann Kevin hava tikið jólakúlurnar?</desc>
-  </programme>
-  <programme start="20261216173000 " stop="20261216180000 " channel="kvf.fo">
-    <title>Jólakongur 16</title>
-    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
-    <desc>Kavadagur er, og fólk bíða spent, til Kevin kemur at gera kava! Men Kevin er innilæstur í løgreglubilinum saman við mammu síni. Tíbetur kemur Mira út.</desc>
-  </programme>
-  <programme start="20261216180000 " stop="20261216182000 " channel="kvf.fo">
-    <title>Vit eru øll pílagrímar 2:2</title>
-    <sub-title>- føroysk sending frá 2013</sub-title>
-    <desc>Orðið pílagrímur merkir ein, sum ferðast um eingir. Alt okkara lív er sum ein ferð...onki er støðugt, alt er í støðugari broyting. Sagt verður, at tað er sjálv ferðin ? vegurin, sum hevur størsta týdning, tí har er lívið. Lívið er tað besta vit hava ? liva tað og skunda tær spakuliga. Samrøða við danska prestin Kristine Stricher Hestbech. Lagt til rættis: Armgarð Arge</desc>
-  </programme>
-  <programme start="20261216182000 " stop="20261216191500 " channel="kvf.fo">
-    <title>Tuberklarnir í Føroyum 2:3</title>
-    <sub-title>- føroysk røð frá 1990</sub-title>
-    <desc>Sanatoriið. Ymisk fólk, ið vórðu sjúk av tuberklum, siga frá tíðini, tá tey vóru innløgd á Sanatoriinum. Millum teirra eru: Marita Mohr. Eyðálvur Mikkelsen. Herdis Olsen. Sigurð Berghamar. Hanna Magnussen. Nikal Thomsen fyrrv. ketilpassari. Anna Sofía Thomsen. Laura Eirikstoft, fyrrv. køksgenta. Karsten Hoydal, rithøvunda. Lagt sendingina til rættis: Dagmar Joensen-Næs og Sigrun Samuelsen.</desc>
-  </programme>
-  <programme start="20261216191500 " stop="20261216194500 " channel="kvf.fo">
-    <title>Frank og Kastanjugarðurin</title>
-    <sub-title>- primus og kurvaflætting</sub-title>
-    <desc>Frank fer út í urtagarðin við primussinum, hann torir ikki at gera tað, hann skal, inni í køkinum. Tann gamla brennikurvin fær eina nýggja honk, og síðsta spónin  verður hamrað á mylnutoppinum.</desc>
-  </programme>
-  <programme start="20261216194500 " stop="20261216202500 " channel="kvf.fo">
-    <title>Linde á Langelandi - i jólahýri</title>
-    <sub-title>- donsk lívsstílsrøð frá 2026 (2)</sub-title>
-    <desc>Í Fraklandi eru nýggir møguleikar, sum Sofie og Joakim ikki hava torað at droymt um. Hyggjarar í túsundatali kring heimin, hava fylgt enska parinum Dick og Angel Strawbridge, tá ið tey endurnýggja ævintýrliga franska dreymaslottið. Og nú eru Sofie og Joakim boðin á jólavitjan hjá kenda parinum. Upprunaheiti: Linde på Langeland - i julehumør Framl.ár: 2026 Programkategori: Livsstil</desc>
-  </programme>
-  <programme start="20261216202500 " stop="20261216212500 " channel="kvf.fo">
-    <title>Húsdreymar</title>
-    <sub-title>- svensk røð frá 2026 (5:11)</sub-title>
-    <desc>Tað er ikki ein løtt uppgáva, Anton tekur á seg, tá ið hann droymir um ein familjubústað við havið í Beddinge. Pláss skal vera fyri mammuni, Anton og systrini og familjum teirra. Og pláss skal vera fyri gomlu ommuni! Øll skulu hava pláss. Øll hava eina meining. Øll skulu trívast. Onki trok!</desc>
-  </programme>
-  <programme start="20261216212500 " stop="20261217170400 " channel="kvf.fo">
-    <title>Bensinbrøður - gamalt vinarlag rustar ikki</title>
-    <sub-title>- donsk sendirøð frá 2026 (1)</sub-title>
-    <desc>Størsti dreymurin í lívinum hjá Martini er at vera normalur, men dreyminum hevur hann slept fyri langari tíð síðani. Alt hann ynskir sær nú, er at eiga ein Honda Civic frá 1994. Hann deilur dreymin, sum hevur størri týdning enn alt annað, við besta vinmannnin, Casper, og saman fara teir til ein handilsmann í Týsklandi, ið selur brúktar bilar, vónandi verður dreymurin hjá Martini veruleiki. Upprunaheiti: Benzinbrødre - gammelt venskab ruster ikke Framl.ár: 2026. 1</desc>
-  </programme>
   <programme start="20261217170400 " stop="20261217170700 " channel="kvf.fo">
     <title>Pjøppa og Goffi 17:24</title>
     <sub-title>- føroysk barnasending</sub-title>
@@ -382,11 +338,52 @@
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20261222222500 " stop="20261222232500 " channel="kvf.fo">
+  <programme start="20261222222500 " stop="20261223170000 " channel="kvf.fo">
     <title>Veðrið</title>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261217000000 +0000" channel="kvf2.fo">
-    <title>Onki á skrá</title>
+  <programme start="20261223170000 " stop="20261223170500 " channel="kvf.fo">
+    <title>Pjøppa og Goffi 23:24</title>
+    <sub-title>- føroysk barnasending</sub-title>
+  </programme>
+  <programme start="20261223170500 " stop="20261223173000 " channel="kvf.fo">
+    <title>Jólakongur 22</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Snertur hevur boðsent riddarunum til fundar í dalinum, og teir eru á veg. Skæra sær teir koma, og hon og Følvi fara aftaná, og tað vísir seg at vera torførari enn hildið. Tey síggja, at Iris drotning er í vanda og gera av at gera alt tey kunnu at ávara hana.</desc>
+  </programme>
+  <programme start="20261223173000 " stop="20261223180000 " channel="kvf.fo">
+    <title>Jólakongur 23</title>
+    <sub-title>- norsk jólarøð við føroyskari talu, frá 2014</sub-title>
+    <desc>Snertur og riddararnir hava tikið drotningina til fanga, og Kevin ger av ræða teir. Hann tryggjar sær hjálp frá Eir,Følva og Skæru, men tey koma skjótt eftir, at tað er lættari sagt enn gjørt.</desc>
+  </programme>
+  <programme start="20261223180000 " stop="20261223183000 " channel="kvf.fo">
+    <title>Eg eri jólamaðurin</title>
+    <sub-title>- føroysk sending frá 2017</sub-title>
+    <desc>Fyrst í desember finnur Jóanes Andreasen sær jólamansklæðini fram. Hann hevur úr at gera at pakka gávur og vitja børn, sum gleða seg til jóla. Jóanes hevur nú tjúgu ár á baki sum jólamaður, og hóast beinini ikki orka tað sama longur, er hugurin enn góður at fara út við jólaposanum. Lagt til rættis: Dagmar Joensen Næs.</desc>
+  </programme>
+  <programme start="20261223183000 " stop="20261223192000 " channel="kvf.fo">
+    <title>Jólareikan</title>
+    <sub-title>- føroysk sending frá 2020</sub-title>
+    <desc>Í Sandavági eru ymisk tiltøk á skránni í jólamánaðinum, vit vitja nøkur av hesum tiltøkunum. M.a. syngja tey jólini inn í Sandavágs kirkju. Vit eru við, tá alment jólatræ fyri fyrstu ferð verður tendrað í lítlu bygdini Norðtoftum í Borðoynni. Og saman við trimum systkjum úr Múla vitja vit barnaheimið í heimbygdini, har eingin býr fast longur. Tey greiða frá, hvussu tað var í Múla um jólini í teirra uppvøkstri. Tórður Mikkelsen hevur lagt til rættis og Sólfríð Maria í Rók hevur filmað og klipt.</desc>
+  </programme>
+  <programme start="20261223192000 " stop="20261223201500 " channel="kvf.fo">
+    <title>Tuberklarnir í Føroyum 3:3</title>
+    <sub-title>- føroysk røð frá 1990</sub-title>
+    <desc>Í hesari seinastu sending um tuberklarnar í Føroyum, verður víst og greitt frá viðgerðini av hesari herviligu sjúku. Lagt til rættis: Dagmar Joensen-Næs og Sigrun Samuelsen.</desc>
+  </programme>
+  <programme start="20261223201500 " stop="20261223204500 " channel="kvf.fo">
+    <title>Frank og Kastanjugarðurin</title>
+    <sub-title>- mylnuvarði og nýggj vón</sub-title>
+    <desc>Eftir eitt ára arbeiði, verður myldnustongin heysað upp á takið og Frank er spentur, um tað fer at eydnast. Frank hevur avgjørt, at hann ikki fer at dyrka vín, men eftir at hava smakkað danskt hvít, er hann ikki so avgjørdur longur, so hann hevur útvegað sær eina stóra høll til endamálið. Bara ein ær er eftir á Kastanjugarðinum, og hon hevur lembt eina nýggja vón til seyðastovnin.</desc>
+  </programme>
+  <programme start="20261223204500 " stop="20261223214500 " channel="kvf.fo">
+    <title>Húsdreymar</title>
+    <sub-title>- svensk røð frá 2026 (6:11)</sub-title>
+    <desc>- byggja nýggj minnir. Tríburarnir hjá Nadja og Lambert hava fingið nógva vitjan á sjúkrahúsinum. Nógv góð minnir eru í núverandi íbúðini. Men nú ynskja tey at byggja nýggj minnir og flyta til miðbýin í Stokkhólmi. Har ætla tey at byggja tað trygga heimið, sum familjan so inniliga leingist eftir. Partur 6 av 11.</desc>
+  </programme>
+  <programme start="20261223214500 " stop="20261223224500 " channel="kvf.fo">
+    <title>Bensinbrøður - gamalt vinarlag rustar aldri</title>
+    <sub-title>- donsk sendirøð frá 2026 (2)</sub-title>
+    <desc>Umvælingin av Hondabilinum gevur Casper óvæntaðar trupulleikar, alt meðan Martin verður meira og meira fjarur, fer vinalagið at halda orsakað av rúsevnamisnýtslu, samleikastuldri og ikki minst einari nærdeyðauppliving. Upprunaheiti: Benzinbrødre - gammelt venskab ruster aldrig Framl. ár: 2026 2</desc>
   </programme>
   <programme start="20261217000000 +0000" stop="20261218000000 +0000" channel="kvf2.fo">
     <title>Onki á skrá</title>
@@ -406,60 +403,14 @@
   <programme start="20261222000000 +0000" stop="20261223000000 +0000" channel="kvf2.fo">
     <title>Onki á skrá</title>
   </programme>
-  <programme start="20261216130000 +0000" stop="20261216132600 +0000" channel="ruv.is">
+  <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="kvf2.fo">
+    <title>Onki á skrá</title>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217132600 +0000" channel="ruv.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 
-Samþykktu hækkun leikskólagjalda</desc>
-  </programme>
-  <programme start="20261216133000 +0000" stop="20261216134000 +0000" channel="ruv.is">
-    <title>Heimaleikfimi</title>
-    <desc>Góð ráð og æfingar sem tilvalið er að gera heima. Íris Rut Garðarsdóttir sjúkraþjálfari hefur umsjón með leikfiminni.
-
-Liðkandi æfingar. Sitjandi.</desc>
-  </programme>
-  <programme start="20261216134100 +0000" stop="20261216140600 +0000" channel="ruv.is">
-    <title>Kastljós</title>
-    <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.
-
-Hvernig tökum við og okkar stofnanir á móti fólki í geðrofi? Í Kastljósi heyrum við átakanlega sögu móður sem fór í geðrof sem rakið er til aukaverkana á krabbameinslyfjum. Í lok þáttar er rætt við forstjóra Landspítala.</desc>
-  </programme>
-  <programme start="20261216140700 +0000" stop="20261216141700 +0000" channel="ruv.is">
-    <title>Jólin hjá Claus Dalby</title>
-    <desc>Claus Dalby er handlaginn og hugmyndaríkur þúsundþjalasmiður. Um jólahátíðarinnar finnur hann sér ýmislegt til dundurs og kennir áhorfendum að föndra skreytingar sem hæfa hátíðum.</desc>
-  </programme>
-  <programme start="20261216142000 +0000" stop="20261216160500 +0000" channel="ruv.is">
-    <title>Króatía - Frakkland</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Króatíu og Frakklands í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261216165500 +0000" stop="20261216170200 +0000" channel="ruv.is">
-    <title>Jólaminningar</title>
-    <desc>Jólaminningar úr safni RÚV.
-
-Óperusöngvarinn Kristján Jóhannsson er gestur hjá Hemma Gunn í stuttri Íslandsheimsókn.
-
-Hemmi ákvað þá að koma honum rækilega á óvart.</desc>
-  </programme>
-  <programme start="20261216170400 +0000" stop="20261216173900 +0000" channel="ruv.is">
-    <title>Uppskrift að jólum</title>
-    <sub-title>(2 af 3)</sub-title>
-    <desc>Jóhanna Vigdís og Siggi Gunnars færa áhorfendum uppskrift að jólum. Í þáttunum setja þau saman jólaveislu, velta fyrir sér jólalögum, hefðum og ýmsu fleiru. Dagskrárgerð: Helgi Jóhannesson.
-
-www.ruv.is/uppskriftadjolum
-
-Í öðrum þætti kenndi Jóhanna Vigdís áhorfendum að gera ofnsteiktan hamborgarhrygg. Þá var einnig sýnt frá því hvernig á að brúna kartöflur og steikja rauðkál. Rósa Líf Darradóttir talaði um vegan-bakstur. Dísa Óskars kenndi áhorfendum að rista möndlur. Úlfar Finnbjörns gerði gómsætt brokkólísalat og Ragga Gröndal sá um tónlistina.</desc>
-  </programme>
-  <programme start="20261216173900 +0000" stop="20261216174500 +0000" channel="ruv.is">
-    <title>Aðstoðarmenn jólasveinanna</title>
-    <desc>Þættir fyrir alla fjölskylduna sem fjalla um fólkið sem hjálpar okkur hinum að komast í jólaskapið. Það eru til dæmis þau sem hlaupa í skarðið fyrir jólasveinana þegar þeir eru vant við látnir, fólkið sem heldur jólaböllin, ber út póstinn og föndrar skrautið, svo fátt eitt sé nefnt.
-
-Í þættinum fylgjumst við með einum dyggasta aðstoðarmanni jólasveinanna, sjálfum Ómari Ragnarssyni, trylla mannskapinn á Sólheimum.</desc>
-  </programme>
-  <programme start="20261217130000 +0000" stop="20261217132700 +0000" channel="ruv.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+Flóð gæti ógnað byggð</desc>
   </programme>
   <programme start="20261217133000 +0000" stop="20261217133900 +0000" channel="ruv.is">
     <title>Heimaleikfimi</title>
@@ -467,111 +418,69 @@ www.ruv.is/uppskriftadjolum
 
 Standandi æfingar við stól.</desc>
   </programme>
-  <programme start="20261217134000 +0000" stop="20261217140500 +0000" channel="ruv.is">
+  <programme start="20261217133900 +0000" stop="20261217140700 +0000" channel="ruv.is">
     <title>Kastljós</title>
     <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
   </programme>
-  <programme start="20261217140500 +0000" stop="20261217143100 +0000" channel="ruv.is">
+  <programme start="20261217140800 +0000" stop="20261217143400 +0000" channel="ruv.is">
     <title>Spaugstofan 2003-2004</title>
     <desc>Leikararnir Karl Ágúst Úlfsson, Randver Þorláksson, Pálmi Gestsson, Sigurður Sigurjónsson og Örn Árnason sýna áhorfendum samtíðaviðburði frá nýju sjónarhorni. Stjón upptöku: Björn Emilsson.
 
 Jólatréð er dansað niður, veðurfræðingur spáir jólaskapi þjóðarinnar og Davíð kennir áramótaávarpssönginn – á meðan Spaugstofan skopast að stjórnmálum og jólaundirbúningi landsmanna.</desc>
   </programme>
-  <programme start="20261217143000 +0000" stop="20261217151300 +0000" channel="ruv.is">
+  <programme start="20261217143400 +0000" stop="20261217151800 +0000" channel="ruv.is">
     <title>Stúdíó A</title>
     <desc>Þættir frá 2014 þar sem íslenskar hljómsveitir og tónlistarmenn flytja lög í myndveri RÚV. Umsjónarmaður er Ólafur Páll Gunnarsson og upptöku stjórnaði Helgi Jóhannesson.
 
 Valdimar, GusGus, Margrét Eir og Páll Rósinkrans og Leoncie.</desc>
   </programme>
-  <programme start="20261217151500 +0000" stop="20261217155700 +0000" channel="ruv.is">
+  <programme start="20261217151800 +0000" stop="20261217160100 +0000" channel="ruv.is">
     <title>Matarmenning</title>
     <desc>Fróðlegir danskir þættir þar sem þáttastjórnendur rannsaka matinn sem við borðum dags daglega.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217165300 +0000" channel="ruv.is">
+  <programme start="20261217160100 +0000" stop="20261217165500 +0000" channel="ruv.is">
     <title>Jólastundin 2021 með Ragnhildi Steinunni og Sveppa</title>
     <desc>Jólaþáttur fyrir alla fjölskylduna þar sem Ragnhildur Steinunn og Sveppi bjóða þjóðinni í heimsins skemmtilegasta jólaboð. Stjórn upptöku: Salóme Þorkelsdóttir.</desc>
   </programme>
-  <programme start="20261217165000 +0000" stop="20261217165500 +0000" channel="ruv.is">
+  <programme start="20261217165500 +0000" stop="20261217170100 +0000" channel="ruv.is">
     <title>Aðstoðarmenn jólasveinanna</title>
     <desc>Þættir fyrir alla fjölskylduna sem fjalla um fólkið sem hjálpar okkur hinum að komast í jólaskapið. Það eru til dæmis þau sem hlaupa í skarðið fyrir jólasveinana þegar þeir eru vant við látnir, fólkið sem heldur jólaböllin, ber út póstinn og föndrar skrautið, svo fátt eitt sé nefnt.
 
 Í þessum þætti fáum við að sjá svokallaða verslunarmiðstöðvarjólasveina að störfum. Alveg hreint magnaðir náungar!</desc>
   </programme>
-  <programme start="20261217170000 +0000" stop="20261217172700 +0000" channel="ruv.is">
+  <programme start="20261217170100 +0000" stop="20261217172800 +0000" channel="ruv.is">
     <title>Tímaflakkið II</title>
     <sub-title>(17 af 24)</sub-title>
     <desc>Danskt jóladagatal. Romeo er sannfærður um að dularfullt hvarf föður hans tengist tímaflakki og að afleysingakennarinn Sofie sé þar viðriðin. Til að rannsaka málið fær hann Holly, nýju stelpuna í bekknum, í lið með sér og saman reyna þau að grafa upp sannleikann. Aðalhlutverk: Frederik Thoft, Lærke Krabbe De Waal og Bebiane Ivalo Kreutzmann.</desc>
   </programme>
-  <programme start="20261217170400 +0000" stop="20261217173200 +0000" channel="ruv.is">
-    <title>Tímaflakkið II</title>
-    <sub-title>(16 af 24)</sub-title>
-    <desc>Danskt jóladagatal. Romeo er sannfærður um að dularfullt hvarf föður hans tengist tímaflakki og að afleysingakennarinn Sofie sé þar viðriðin. Til að rannsaka málið fær hann Holly, nýju stelpuna í bekknum, í lið með sér og saman reyna þau að grafa upp sannleikann. Aðalhlutverk: Frederik Thoft, Lærke Krabbe De Waal og Bebiane Ivalo Kreutzmann.</desc>
-  </programme>
-  <programme start="20261217173000 +0000" stop="20261217182000 +0000" channel="ruv.is">
+  <programme start="20261217172900 +0000" stop="20261217181900 +0000" channel="ruv.is">
     <title>KrakkaRÚV</title>
   </programme>
-  <programme start="20261217173100 +0000" stop="20261217175300 +0000" channel="ruv.is">
+  <programme start="20261217172900 +0000" stop="20261217175200 +0000" channel="ruv.is">
     <title>Jóladagatalið: Jól í Snædal</title>
     <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
   </programme>
-  <programme start="20261217173400 +0000" stop="20261217182300 +0000" channel="ruv.is">
-    <title>KrakkaRÚV</title>
-  </programme>
-  <programme start="20261217173400 +0000" stop="20261217175700 +0000" channel="ruv.is">
-    <title>Jóladagatalið: Jól í Snædal</title>
-    <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
-  </programme>
-  <programme start="20261217175400 +0000" stop="20261217181700 +0000" channel="ruv.is">
+  <programme start="20261217175200 +0000" stop="20261217181500 +0000" channel="ruv.is">
     <title>Einu sinni var... Jörðin</title>
     <desc>Þessar þáttaraðir eru áhorfendum að góðu kunnar, enda eru þættirnir bæði afar fræðandi og skemmtilegir en að þessu sinni fræðumst við um jörðina. Þáttunum er ætlað að hvetja yngri áhorfendur til að verða ábyrgir borgarar og hjálpa þeim að skilja umhverfi sitt, svo þeir geti lagt sitt af mörkum til að vernda það.</desc>
   </programme>
-  <programme start="20261217175700 +0000" stop="20261217180800 +0000" channel="ruv.is">
-    <title>Krílin</title>
-    <desc>Leikföngin í Háaloftsbæ lifna við og breyta hversdagslegum hlutum í stórskemmtilegar uppfinningar. Krílin eru nefnilega snillingar í að nota ímyndunaraflið og um leið hvetja börn til þess að skapa og prófa sig áfram.</desc>
-  </programme>
-  <programme start="20261217180800 +0000" stop="20261217181900 +0000" channel="ruv.is">
-    <title>Skrímslasjúkir snillingar</title>
-    <desc>Þegar afi ykkar er búin að þjálfa ykkur sem skrímslaveiðimenn, þá er ekkert annað í stöðunni en að veiða öll skrímslin! Það er þó eitt vandamál, krakkarnir elska skrímslin og vilja helst bara bjarga þeim. Það geta þau gert á meðan afi blundar, eða hvað?</desc>
-  </programme>
-  <programme start="20261217181700 +0000" stop="20261217181900 +0000" channel="ruv.is">
+  <programme start="20261217181500 +0000" stop="20261217181800 +0000" channel="ruv.is">
     <title>Ofurdýr í náttúrunni</title>
     <desc>Ofurkraftar náttúrunnar lifna við! Sprenghlægileg og fróðleg þáttaröð fyrir krakka sem sýnir undur dýranna og hvers vegna við ættum að vernda heiminn þeirra.</desc>
-  </programme>
-  <programme start="20261217181900 +0000" stop="20261217182200 +0000" channel="ruv.is">
-    <title>Jólamolar KrakkaRÚV</title>
-    <desc>Allskonar skemmtilegir og jólalegir molar úr barnaefni síðustu áratuga. Dagskrárgerð: Karl Pálsson</desc>
   </programme>
   <programme start="20261217182000 +0000" stop="20261217182500 +0000" channel="ruv.is">
     <title>Krakkafréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir settar fram á einfaldan og aðgengilegan hátt.
 
-Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.</desc>
-  </programme>
-  <programme start="20261217182200 +0000" stop="20261217182700 +0000" channel="ruv.is">
-    <title>Krakkafréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir settar fram á einfaldan og aðgengilegan hátt.
-
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 
-1. Nýr forsætisráðherra í Ísrael 2. Jólasveinar á Árbæjarsafni.
+1. Fresta innviðagjaldi 2. Lúsíuhátíð á Sauðárkróki.
 
-Æti Ari Páll nái að grípa molann?🤔</desc>
+Í lok þáttar fáum við að sjá hvort Snæ grípi molann í jóladagatalinu🤩</desc>
   </programme>
-  <programme start="20261217182500 +0000" stop="20261217185300 +0000" channel="ruv.is">
+  <programme start="20261217182500 +0000" stop="20261217185400 +0000" channel="ruv.is">
     <title>Orðbragð III</title>
     <desc>Bragi Valdimar Skúlason og Brynja Þorgeirsdóttir teygja, knúsa, rannsaka og snúa upp á íslenska tungumálið. Uppruna tungumálsins hjá mannkyninu verður leitað, skoðað hvernig lítil börn læra að tala og snúin tengsl íslenskunnar við dönsku rannsökuð. Rapparar spreyta sig á svínslega snúnum tungubrjótum og einum ofnotuðum frasa verður útrýmt í hverjum þætti. Dagskrárgerð: Konráð Pálmarsson.</desc>
-  </programme>
-  <programme start="20261217182700 +0000" stop="20261217184800 +0000" channel="ruv.is">
-    <title>Hraðfréttajól</title>
-    <desc>Hraðfréttadrengirnir Benni og Fannar eru fengnir til að koma þjóðinni í jólaskap, með mjög stuttum fyrirvara, á þessum fordæmalausu tímum og það er ekkert víst að það klikki. Framleiðsla: Núll og nix í samstarfi við RÚV.</desc>
-  </programme>
-  <programme start="20261217184800 +0000" stop="20261217185200 +0000" channel="ruv.is">
-    <title>Jólalag dagsins</title>
-    <desc>Íslenskt tónlistarfólk flytur jólalög.</desc>
-  </programme>
-  <programme start="20261217185300 +0000" stop="20261217185600 +0000" channel="ruv.is">
-    <title>Vikinglottó</title>
-    <desc>Vikinglottó-útdráttur vikunnar.</desc>
   </programme>
   <programme start="20261217190000 +0000" stop="20261217192700 +0000" channel="ruv.is">
     <title>Fréttir</title>
@@ -581,23 +490,11 @@ Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari
     <title>Íþróttir</title>
     <desc>Helstu íþróttafréttir dagsins af innlendum og erlendum vettvangi.</desc>
   </programme>
-  <programme start="20261217193100 +0000" stop="20261217193600 +0000" channel="ruv.is">
-    <title>Íþróttir</title>
-    <desc>Helstu íþróttafréttir dagsins af innlendum og erlendum vettvangi.</desc>
-  </programme>
   <programme start="20261217193500 +0000" stop="20261217194000 +0000" channel="ruv.is">
     <title>Veður</title>
     <desc>Veðurfréttir.</desc>
   </programme>
-  <programme start="20261217193600 +0000" stop="20261217194100 +0000" channel="ruv.is">
-    <title>Veður</title>
-    <desc>Veðurfréttir.</desc>
-  </programme>
   <programme start="20261217194500 +0000" stop="20261217201000 +0000" channel="ruv.is">
-    <title>Kastljós</title>
-    <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
-  </programme>
-  <programme start="20261217194600 +0000" stop="20261217201100 +0000" channel="ruv.is">
     <title>Kastljós</title>
     <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
   </programme>
@@ -615,28 +512,15 @@ Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari
 
 Einnig munu álitsgjafarnir velta fyrir sér bestu jólaplötunni og jólamyndinni.</desc>
   </programme>
-  <programme start="20261217201600 +0000" stop="20261217210700 +0000" channel="ruv.is">
-    <title>Kiljan</title>
-    <desc>Þáttur sem er löngu orðinn ómissandi í bókmenntaumræðunni í landinu. Egill og bókelskir félagar hans fjalla sem fyrr um forvitnilegar bækur af ýmsum toga og úr öllum áttum. Umsjón: Egill Helgason. Dagskrárgerð: Jón Víðir Hauksson.</desc>
-  </programme>
   <programme start="20261217205500 +0000" stop="20261217213800 +0000" channel="ruv.is">
     <title>Duldir hæfileikar</title>
     <sub-title>(4 af 4)</sub-title>
     <desc>Danskir þættir frá 2017 um fólk með einhverfu sem býr yfir einstökum hæfileikum. Varpað er ljósi á stöðu einhverfra á vinnumarkaði og hvernig sérhæfni þeirra getur blómstrað með réttum stuðningi.</desc>
   </programme>
-  <programme start="20261217211000 +0000" stop="20261217220900 +0000" channel="ruv.is">
-    <title>Nýtt líf fyrir tíu pund II</title>
-    <sub-title>(2 af 6)</sub-title>
-    <desc>Sannsögulegir breskir dramaþættir frá 2025. Árið 1956 flyst Roberts-fjölskyldan frá Bretlandi til Ástralíu í leit að betra lífi. Erfitt reynist að fóta sig í nýju umhverfi þar sem óvæntar áskoranir leynast á hverju strái. Aðalhlutverk: Warren Brown, Faye Marsay og Hattie Hook. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
-  </programme>
   <programme start="20261217214500 +0000" stop="20261217222800 +0000" channel="ruv.is">
     <title>Vítavert gáleysi II</title>
     <sub-title>(4 af 5)</sub-title>
     <desc>Breskir dramaþættir frá 2025. Geðlæknirinn James Ford tekur afdrifaríka ákvörðun á annasamri vakt. Í kjölfarið hefst rannsókn á vinnubrögðum hans sem leiðir ýmislegt misjafnt í ljós. Aðalhlutverk: Tom Hughes, Helen Behan og Jordan Kouamé. Þættirnir eru ekki við hæfi barna yngri en 16 ára.</desc>
-  </programme>
-  <programme start="20261217221500 +0000" stop="20261217232300 +0000" channel="ruv.is">
-    <title>Jonas Kaufmann syngur inn jólin</title>
-    <desc>Jólatónleikar með tenórsöngvaranum Jonasi Kaufmann ásamt úrvali gestasöngvara.</desc>
   </programme>
   <programme start="20261217223000 +0000" stop="20261217231700 +0000" channel="ruv.is">
     <title>Grimm ást: Saga Ruth Ellis</title>
@@ -647,11 +531,6 @@ Einnig munu álitsgjafarnir velta fyrir sér bestu jólaplötunni og jólamyndin
     <title>Brúðkaupsveislan</title>
     <sub-title>(5 af 8)</sub-title>
     <desc>Norsk leikin þáttaröð frá 2025. Samísk kona bindur vonir við að 3000 gesta brúðkaup sonar hennar lyfti henni ofar í metorðastiganum. Hún fær börnin sín til að skippuleggja stórveisluna en sá hængur er á að systkinunum kemur alls ekki vel saman. Undirbúningurinn einkennist af fjölskylduerjum og algjörri ringulreið þar sem gömul leyndarmál leita upp á yfirborðið. Aðalhlutverk: Sara Margrethe Oskal, Ánte Siri og Inga Márjá Utsi. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
-  </programme>
-  <programme start="20261217232500 +0000" stop="20261218001700 +0000" channel="ruv.is">
-    <title>Carmenrúllur III</title>
-    <sub-title>(9 af 9)</sub-title>
-    <desc>Þriðja og síðasta þáttaröð þessara sannsögulegu dönsku þátta. Árið er 1968 og þrátt fyrir velgengni carmenrúllanna á heimsvísu er fyrirtækið í fjárhagsvandræðum. Axel þarf að taka stórar ákvarðanir til að bjarga fyrirtækinu, með ófyrirséðum afleiðingum fyrir alla sem standa honum nærri. Aðalhlutverk: Morten Hee Andersen, Maria Rossing, Lars Ranthe og Nicolai Jørgensen. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
   </programme>
   <programme start="20261218130000 +0000" stop="20261218132700 +0000" channel="ruv.is">
     <title>Fréttir (með táknmálstúlkun)</title>
@@ -1451,15 +1330,180 @@ Illugagata: Sigurþór, Inga, Aron og Pétur.</desc>
     <title>Hundurinn Ibbi</title>
     <desc>Ibbi er sjálfsöruggur, forvitinn og hefur ótrúlegan áhuga flest öllu því sem fyrirfinnst í daglegu lífi. Hann er mjög hjálpsamur og hleypur iðulega undir bagga með öllum þeim sem þurfa á aðstoð að halda.</desc>
   </programme>
+  <programme start="20261223073000 +0000" stop="20261223100000 +0000" channel="ruv.is">
+    <title>KrakkaRÚV</title>
+  </programme>
+  <programme start="20261223073100 +0000" stop="20261223074700 +0000" channel="ruv.is">
+    <title>Fílsi og litlu börnin</title>
+    <desc>Ný sería um hin vinsæla Fílsa. Í þessu þáttum fylgjumst við með Fílsa og litlu börnunum kynnast hinum ýmsu dýrum og leika sér saman.
+
+</desc>
+  </programme>
+  <programme start="20261223074700 +0000" stop="20261223075500 +0000" channel="ruv.is">
+    <title>Ferðalög Trymbils</title>
+    <desc>Trymbill fer á flakk með systkinunum Hildi og Theó, sem eiga það þó til að gleyma honum. Þá hefjast sko ævintýri Trymbils!</desc>
+  </programme>
+  <programme start="20261223075600 +0000" stop="20261223080800 +0000" channel="ruv.is">
+    <title>Andri og Edda II</title>
+    <desc>Andri og Edda eru á sama leikskóla og eru bestu vinir. Bæði eiga þau tuskudýr sem lifna við og eiga samleið líkt og eigendur þeirra.</desc>
+  </programme>
+  <programme start="20261223080800 +0000" stop="20261223081400 +0000" channel="ruv.is">
+    <title>Lalli I</title>
+    <desc>Lalli færir ykkur allan heiminn þegar hann grípur litina sína. Hann er svo flinkur að teikna hann Lalli.</desc>
+  </programme>
+  <programme start="20261223081500 +0000" stop="20261223082000 +0000" channel="ruv.is">
+    <title>Molang V</title>
+    <desc>Krúttlegir og vinalegir þættir fyrir þau allra yngstu. Molang er búttaður lítill „kanínugrís“. Hún er sérvitur, glaðvær og áhugasöm. Besti vinur hennar er litli hænuunginn Piu Piu. Molang er kóresk teiknimyndapersóna og afskaplega vinsæl í heimalandinu.</desc>
+  </programme>
+  <programme start="20261223082000 +0000" stop="20261223082600 +0000" channel="ruv.is">
+    <title>Dagvistun fyrir hunda</title>
+    <desc>Þegar sex börn reka dagvistun fyrir hunda, þá getur sko allt gerst! Búðu þig undir ofur krúttlega sjónvarpsþætti, sem fá alla til að brosa.</desc>
+  </programme>
+  <programme start="20261223082600 +0000" stop="20261223083000 +0000" channel="ruv.is">
+    <title>Matargat</title>
+    <desc>Þau Ylfa og Máni standa vaktina í eldhúsinu og kenna okkur hvernig á að elda og baka ýmislegt góðgæti. Dagskrárgerð: Eva Rún Þorgeirsdóttir. Umsjón: Ylfa Blöndal og Hilmar Máni Magnússon.
+
+Í þessum þætti útbúa Ylfa og Máni jólalegan eftirrétt: Marengs og ís.
+
+
+
+Marengstoppar:
+
+5 eggjahvítur, 300 gr sykur, 1/2 L rjómi, ber að eigin vali.
+
+
+
+Leiðbeiningar:
+
+Þeytið eggjahvíturnar þangað til þær fara að freyða vel. Setjið smám saman sykurinn út í og þeytið á fullum hraða þangað til blandan er orðin alveg stíf. Þið eigið að geta snúið skálinni við og ekkert dettur úr henni.
+
+
+
+Setjið deigið  í sprautupoka og sprauta litla toppa á bökunnarpappír.
+
+Bakið við 100 gráður í 30 mín eða þangað til topparnir losna frá pappírnum. Þeytið rjóma og setjið í sprautupoka. Sprautið smá ofan á hvern marengs og setjið svo ber að eigin vali ofan á.
+
+
+
+Ís
+
+5 Eggjarauður, 1 1/4 dl púðursykur, 1/2 L þeyttur rjómi, 1tsk vanilludropar ,100 gr Toblerone eða annað sem krakkarnir vilja
+
+
+
+Þeyttu eggjarauður og púðusykur vel saman. Blandaðu þeytta rjómanum varlega saman við og vanilludropunum. Saxaðu sælgætið smátt og blandaðu varlega saman við. Settu í form og settu í frysti. ATH. þarf að geyma í frysti yfir nótt.</desc>
+  </programme>
+  <programme start="20261223083100 +0000" stop="20261223091500 +0000" channel="ruv.is">
+    <title>Vetrarævintýri Ella og Lóu</title>
+    <desc>Elli íkorni og Lóa bjarnarhúnn fara á kostum í þessari ævintýralegu vetrarmynd. Fylgstu með þeim upplifa allt sem þessi kaldasta árstíð hefur upp á að bjóða, frá hátíðlegum fjölskyldustunum til hörku snjóboltabardaga.</desc>
+  </programme>
+  <programme start="20261223091500 +0000" stop="20261223095900 +0000" channel="ruv.is">
+    <title>Jólastundin 2025</title>
+    <desc>Leppalúði týnir Jólakettinum enn eitt árið. Yfir sig stressaður yfir viðbrögðum Grýlu fær hann Odd með sér til að hjálpa við leitina. Áróra slæst svo með í för eftir að hafa lent í skrautlegu ævintýri þegar óvæntur glaðlegur gestur birtist í jólaundirbúningnum.
+
+Loft og Sjón fylgjast spennt með í sannkölluðu jólastuði.
+
+Tekst hópnum að finna Jólaköttinn fyrir jólin?</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223113400 +0000" channel="ruv.is">
+    <title>Lína langsokkur - á ferð og flugi</title>
+    <desc>Leikin mynd frá árinu 1970 byggð á samnefndri sögu eftir Astrid Lindgren. Nú hafa vinir Línu, þau Tommi og Anna ákveðið að strjúka að heiman og vilja fyrir alla muni hafa Línu með sér í leit að ævintýrum. Leikarar: Inger Nilsson, Maria Persson og Pär Sundberg. Leikstjóri: Olle Hellbom. Myndin er með íslensku tali.</desc>
+  </programme>
+  <programme start="20261223113500 +0000" stop="20261223123300 +0000" channel="ruv.is">
+    <title>Kappsmál VI</title>
+    <sub-title>(13 af 13)</sub-title>
+    <desc>Skemmtiþáttur frá 2024 um íslenska tungu í umsjón Braga Valdimars Skúlasonar og Vigdísar Hafliðadóttur. Þátttakendur etja kappi í fjölbreyttum leikjum og þrautum. Framleiðsla: Skot í samstarfi við RÚV.
+
+Keppendur eru Agnes Wild, Sigrún Harðardóttir, Edda Arnljótsdóttir og Örn Árnason.</desc>
+  </programme>
+  <programme start="20261223123500 +0000" stop="20261223130100 +0000" channel="ruv.is">
+    <title>Spaugstofan 2006 - 2007</title>
+    <desc>Karl Ágúst, Pálmi, Sigurður, Randver og Örn bregða á leik sprellfjörugir að vanda. Stjórn upptöku: Björn Emilsson.
+
+Þegar Trölli stal RÚV.</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223132700 +0000" channel="ruv.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223133900 +0000" channel="ruv.is">
+    <title>Heimaleikfimi</title>
+    <desc>Góð ráð og æfingar sem tilvalið er að gera heima. Íris Rut Garðarsdóttir sjúkraþjálfari hefur umsjón með leikfiminni.
+
+Almennar æfingar. Bæði sitjandi og standandi.</desc>
+  </programme>
+  <programme start="20261223134000 +0000" stop="20261223140500 +0000" channel="ruv.is">
+    <title>Kastljós</title>
+    <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
+  </programme>
+  <programme start="20261223140500 +0000" stop="20261223151500 +0000" channel="ruv.is">
+    <title>Aðventutónleikar Karlakórs Reykjavíkur</title>
+    <desc>Upptaka frá aðventutónleikum Karlakórs Reykjavíkur í Hallgrímskirkju í desember 2025. Gunnar Björn Jónsson tenór er sérstakur gestur kórsins sem varð 100 ára árið 2026. Stjórn upptöku: Þór Freysson.</desc>
+  </programme>
+  <programme start="20261223151500 +0000" stop="20261223154200 +0000" channel="ruv.is">
+    <title>Landinn</title>
+    <desc>Þáttur um mannlífið í landinu. Landinn leitar uppi skemmtilegt fólk í bæjum og sveitum og skoðar áhugaverða staði landshorna á milli. Ritstjóri er Gísli Einarsson. Aðrir umsjónarmenn: Edda Sif Pálsdóttir, Hafsteinn Vilhelmsson, Þórdís Claessen og Amanda Guðrún Bjarnadóttir. Dagskrárgerð: Jóhannes Jónsson, Björgvin Kolbeinsson, Benedikt Nikulás Anes Ketilsson, Adelina Antal og Hjalti Stefánsson.</desc>
+  </programme>
+  <programme start="20261223154500 +0000" stop="20261223160300 +0000" channel="ruv.is">
+    <title>Jólin koma</title>
+    <desc>Jón Ólafsson, tónlistarmaður, fær til sín þekkt tónlistarfólk á aðventunni og leikur með þeim jólalög.
+
+Gestir Jóns í þættinum eru Ragnheiður Gröndal og Sigrún Hjálmtýsdóttir. Stjórn upptöku: Helga Ólafsdóttir.</desc>
+  </programme>
+  <programme start="20261223160500 +0000" stop="20261223164700 +0000" channel="ruv.is">
+    <title>Uppskrift að jólum</title>
+    <sub-title>(3 af 3)</sub-title>
+    <desc>Jóhanna Vigdís og Siggi Gunnars færa áhorfendum uppskrift að jólum. Í þáttunum setja þau saman jólaveislu, velta fyrir sér jólalögum, hefðum og ýmsu fleiru. Dagskrárgerð: Helgi Jóhannesson.
+
+www.ruv.is/uppskriftadjolum
+
+Í þriðja þætti kenndi Jóhanna Vigdís áhorfendum að gera (jóla)fiskisúpu, eitthvað aðeins léttara til að borða um hátíðarnar. Rósa Líf sagði frá djúsí vegan-steik. Dísa Óskars talaði um sniðugar jólagjafir og frábæra leið til að pakka inn gjöfum. Úlfar Finnbjörns bjó til kjúklingalifrar-mousse og svo var það Mugison sem sá um tónlistina.</desc>
+  </programme>
+  <programme start="20261223165000 +0000" stop="20261223165300 +0000" channel="ruv.is">
+    <title>Jólalag dagsins</title>
+    <desc>Íslenskt tónlistarfólk flytur jólalög.</desc>
+  </programme>
+  <programme start="20261223165500 +0000" stop="20261223170000 +0000" channel="ruv.is">
+    <title>Aðstoðarmenn jólasveinanna</title>
+    <desc>Þættir fyrir alla fjölskylduna sem fjalla um fólkið sem hjálpar okkur hinum að komast í jólaskapið. Það eru til dæmis þau sem hlaupa í skarðið fyrir jólasveinana þegar þeir eru vant við látnir, fólkið sem heldur jólaböllin, ber út póstinn og föndrar skrautið, svo fátt eitt sé nefnt.
+
+Jólagarðurinn á Akureyri er umfjöllunarefni þessa þáttar.</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223172800 +0000" channel="ruv.is">
+    <title>Tímaflakkið II</title>
+    <sub-title>(23 af 24)</sub-title>
+    <desc>Danskt jóladagatal. Romeo er sannfærður um að dularfullt hvarf föður hans tengist tímaflakki og að afleysingakennarinn Sofie sé þar viðriðin. Til að rannsaka málið fær hann Holly, nýju stelpuna í bekknum, í lið með sér og saman reyna þau að grafa upp sannleikann. Aðalhlutverk: Frederik Thoft, Lærke Krabbe De Waal og Bebiane Ivalo Kreutzmann.</desc>
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223181900 +0000" channel="ruv.is">
+    <title>KrakkaRÚV</title>
+  </programme>
+  <programme start="20261223173100 +0000" stop="20261223175400 +0000" channel="ruv.is">
+    <title>Jóladagatalið: Jól í Snædal</title>
+    <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
+  </programme>
+  <programme start="20261223175400 +0000" stop="20261223175700 +0000" channel="ruv.is">
+    <title>Hundurinn Ibbi</title>
+    <desc>Ibbi er sjálfsöruggur, forvitinn og hefur ótrúlegan áhuga flest öllu því sem fyrirfinnst í daglegu lífi. Hann er mjög hjálpsamur og hleypur iðulega undir bagga með öllum þeim sem þurfa á aðstoð að halda.</desc>
+  </programme>
   <programme start="20261223175800 +0000" stop="20261223180500 +0000" channel="ruv.is">
     <title>Blæja III</title>
     <desc>Þriðja þáttaröðin um hina vinsælu Blæju og Hælbein fjölskylduna. Daglegt líf fjölskyldunnar gengur sinn vanagang, en hins vegar er enginn dagur eins þegar Blæja og Bára eiga í hlut.
 
 </desc>
   </programme>
+  <programme start="20261223175900 +0000" stop="20261223181000 +0000" channel="ruv.is">
+    <title>Skrímslasjúkir snillingar</title>
+    <desc>Þegar afi ykkar er búin að þjálfa ykkur sem skrímslaveiðimenn, þá er ekkert annað í stöðunni en að veiða öll skrímslin! Það er þó eitt vandamál, krakkarnir elska skrímslin og vilja helst bara bjarga þeim. Það geta þau gert á meðan afi blundar, eða hvað?</desc>
+  </programme>
   <programme start="20261223180500 +0000" stop="20261223181600 +0000" channel="ruv.is">
     <title>Strumparnir II</title>
     <desc>Þættir um óteljandi ævintýri Strumpanna og Kjartans galdrakarls sem fara hér á kostum í Strumpabæ.</desc>
+  </programme>
+  <programme start="20261223181000 +0000" stop="20261223181900 +0000" channel="ruv.is">
+    <title>Loft og aðventan</title>
+    <desc>Þær vinkonurnar Svana og Adda komast í jólaskap með því að útbúa góðgæti fyrir jólin.
+
+Amma hennar Svönu er lasin svo þær Adda ákveða að búa til ekta ítalskt Panna cotta að hætti ömmu.</desc>
   </programme>
   <programme start="20261223181700 +0000" stop="20261223182000 +0000" channel="ruv.is">
     <title>Bursti</title>
@@ -1474,6 +1518,16 @@ Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari
   <programme start="20261223182500 +0000" stop="20261223185300 +0000" channel="ruv.is">
     <title>Jólin hjá Mette Blomsterberg</title>
     <desc>Mette Blomsterberg er komin í jólaskap. Hún bakar og skreytir eins og henni einni er lagið og fyllir heimilið af jólaangan og stemningu.</desc>
+  </programme>
+  <programme start="20261223182500 +0000" stop="20261223185100 +0000" channel="ruv.is">
+    <title>Stúdíó A</title>
+    <desc>Tónlistarþáttur frá 2013. Íslenskar hljómsveitir og tónlistarmenn flytja lög í myndveri RÚV. Umsjónarmaður er Ólafur Páll Gunnarsson og upptöku stjórnar Helgi Jóhannesson.
+
+Jólaþáttur Stúdíó A. Fram koma þau Svavar Knútur, Ragnheiður Gröndal og Kristjana Stefánsdóttir,  Megas og Ágústa Eva og Sigríður Thorlacius og hljómsveit. Umsjónarmaður er Ólafur Páll Gunnarsson og upptöku stjórnar Helgi Jóhannesson.</desc>
+  </programme>
+  <programme start="20261223185200 +0000" stop="20261223185400 +0000" channel="ruv.is">
+    <title>Vikinglottó</title>
+    <desc>Vikinglottó-útdráttur vikunnar.</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223192700 +0000" channel="ruv.is">
     <title>Fréttir</title>
@@ -1495,10 +1549,18 @@ Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari
     <title>Jólaperlur Kvikmyndasafnsins</title>
     <desc>Egill Helgason og Gunnar Tómas Kristófersson skoða gamalt myndefni sem tengist jólunum og varðveitt er í Kvikmyndasafni Íslands. Þar eru meðal annars myndir frá  jólaundirbúningi, jólaverslun, jólaboðum og jólatrésskemmtunum - af prúðbúnu fólki, kökum og jólatrjám, ýmist með rafljósum eða lifandi kertum. Dagskrárgerð: Ragnheiður Thorsteinsson.</desc>
   </programme>
+  <programme start="20261223202500 +0000" stop="20261223213400 +0000" channel="ruv.is">
+    <title>Jól í Norðurljósum</title>
+    <desc>Upptaka frá jólatónleikum í Norðurljósasal Hörpu 20. desember 2022. Tónlistarkonurnar Ellen Kristjánsdóttir, Guðrún Gunnarsdóttir, Kristjana Stefánsdóttir og Ragnheiður Gröndal flytja öll sín uppáhalds jólalög ásamt einvalaliði hljóðfæraleikara undir stjórn Eyþórs Gunnarssonar. Hljómsveitina skipa Eyþór Gunnarsson, Guðmundur Pétursson, Þorgrímur Jónsson og Magnús Trygvason Elíassen. Stjórn upptöku: Þór Freysson.</desc>
+  </programme>
   <programme start="20261223210000 +0000" stop="20261223214500 +0000" channel="ruv.is">
     <title>Glæpahundurinn Matilha</title>
     <sub-title>(3 af 6)</sub-title>
     <desc>Portúgalskir sakamálaþættir frá 2024 eftir Edgar Medina. Meinlaus smáglæpamaður freistar þess að snúa við blaðinu og byggja upp heiðarlegt líf með kærustu sinni. Fortíðin bankar þó fljótt upp á og fyrr en varir sogast parið á ný inn í hættulegan heim glæpa og ofbeldis. Aðalhlutverk: Afonso Pimentel, Margarida Vila-Nova og Miguel Borges. Þættirnir eru ekki við hæfi barna yngri en 16 ára.</desc>
+  </programme>
+  <programme start="20261223214000 +0000" stop="20261223234600 +0000" channel="ruv.is">
+    <title>Á tæpasta vaði</title>
+    <desc>Spennumynd frá 1988 með Bruce Willis í aðalhlutverki. John McClane er lögreglumaður frá New York sem fer til Los Angeles til að halda jól með eiginkonu sinni og börnum. Þegar hópur hryðjuverkamanna birtist óvænt í jólateiti á vinnustað eiginkonu hans og tekur alla í byggingunni í gíslingu grípur McClane til sinna ráða. Myndin var tilnefnd til fernra Óskarsverðlauna. Leikstjóri: John McTiernan. Meðal annarra leikenda eru Alan Rickman, Bonnie Bedelia og Paul Gleason. Myndin er ekki við hæfi barna yngri en 16 ára.</desc>
   </programme>
   <programme start="20261223215000 +0000" stop="20261223224800 +0000" channel="ruv.is">
     <title>Karin og Carl Larsson</title>
@@ -1510,37 +1572,25 @@ Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari
     <sub-title>(2 af 6)</sub-title>
     <desc>Breskir sakamálaþættir um lögregluna í Belfast. Álagið sem fylgir því að vera fyrsti viðbragðsaðili á vettvang er gríðarlegt og hætturnar miklar. Aðalhlutverk: Nathan Braniff, Sian Brooke og Martin McCann. Leikstjóri: Gilles Bannier. Þættirnir eru ekki við hæfi barna yngri en 16 ára.</desc>
   </programme>
-  <programme start="20261216164800 +0000" stop="20261216183300 +0000" channel="ruv2.is">
-    <title>Holland - Þýskaland</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Hollands og Þýskalands í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261216191800 +0000" stop="20261216210300 +0000" channel="ruv2.is">
-    <title>Pólland - Svíþjóð</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Póllands og Svíþjóðar í milliriðli á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261216210600 +0000" stop="20261216213300 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  <programme start="20261223235000 +0000" stop="20261224004800 +0000" channel="ruv.is">
+    <title>Með paradís að baki III - Jólaþáttur</title>
+    <desc>Breskir sakamálaþættir frá 2025 um rannsóknarlögreglumanninn Humphrey Goodman sem rannsakar glæpi í litlu samfélagi í Devon á Englandi. Aðalhlutverk: Kris Marshall, Sally Bretton og Zahra Ahmadi.</desc>
   </programme>
   <programme start="20261217190000 +0000" stop="20261217192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
   <programme start="20261218163500 +0000" stop="20261218182000 +0000" channel="ruv2.is">
-    <title>Undanúrslit</title>
+    <title>Ungverjaland - Þýskaland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í undanúrslitum á EM kvenna í handbolta.</desc>
+Leikur Ungverjalands og Þýskalands í undanúrslitum á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261218192000 +0000" stop="20261218210500 +0000" channel="ruv2.is">
-    <title>Undanúrslit</title>
+    <title>Noregur - Frakkland</title>
     <desc>Leikir á EM kvenna í handbolta.
 
-Leikur í undanúrslitum á EM kvenna í handbolta.</desc>
+Leikur Noregs og Frakklands í undanúrslitum á EM kvenna í handbolta.</desc>
   </programme>
   <programme start="20261218210500 +0000" stop="20261218213200 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
@@ -1587,200 +1637,9 @@ Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261215232500 +0000" stop="20261216010000 +0000" channel="dr1.dk">
-    <title>Drabsspecialist Ellis II (2:2)</title>
-    <desc>Britisk krimiserie fra 2026
-(Ellis)
-Da den unge universitetsstuderende Abi Marshall findes knust under et stillads, ligner det en tragisk ulykke. Men noget stemmer ikke. Vicekriminalkommissær Ellis og hendes makker Harper opdager, at Abi kort før sin død var begyndt at grave i en farlig hemmelighed. Mens de går på jagt efter sandheden, føres de dybere ind i et net af løgne, korruption og forsvundne arbejdere - og jo tættere de kommer på sandheden, desto farligere bliver efterforskningen.</desc>
-    <episode-num system="xmltv_ns">1.1.0</episode-num>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216015500 +0000" channel="dr1.dk">
-    <title>Den, der slap væk II (5:6)</title>
-    <desc>Britisk krimiserie fra 2026.
-(The One That Got Away)
-Manon afslører, at hun blev groomet af Tom, da hun kun var 15 år gammel. Er mordet på Sara Danbridge alligevel personligt motiveret og ikke en seriemorders værk? Midt under efterforskningen får Ffion er forfærdelig besked. Hendes far har forsøgt at tage sit eget liv.</desc>
-    <episode-num system="xmltv_ns">1.4.0</episode-num>
-  </programme>
-  <programme start="20261216015500 +0000" stop="20261216025000 +0000" channel="dr1.dk">
-    <title>Den, der slap væk II (6:6)</title>
-    <desc>Britisk krimiserie fra 2026.
-(The One That Got Away)
-Jamie Tilston ræser af sted med kriminalbetjent Catrin Duffy i sin bil. Skarpt forfulgt af Ffion, Rick og Steffan. Catrin frygter for sit liv. Har morderen fundet sit næste offer?</desc>
-    <episode-num system="xmltv_ns">1.5.0</episode-num>
-  </programme>
-  <programme start="20261216025000 +0000" stop="20261216033500 +0000" channel="dr1.dk">
-    <title>Sporløs UK XV (3:7)</title>
-    <desc>Kevin og hans afdøde hustru fik en datter, da de begge var teenagere. Efter pres fra deres forældre bortadopterede de hende. Parret blev sammen og fik flere børn, men de glemte aldrig deres førstefødte datter. Nu er Kevin fast besluttet på at finde hende.
-Britisk dokumentarserie fra 2025.
-(Long Lost Family)</desc>
-    <episode-num system="xmltv_ns">14.2.0</episode-num>
-  </programme>
-  <programme start="20261216033500 +0000" stop="20261216040000 +0000" channel="dr1.dk">
-    <title>Island på kryds - og tværs (1:6)</title>
-    <desc>Andri og hans firbenede ven Tomas begynder her deres sælsomme rejse rundt på Island. De vil opleve landets mangfoldige natur, men først og fremmest vil de hilse på en masse forskellige mennesker rundt omkring i det smukke, barske land. På hver deres måde får de charmeret sig ind på livet af alle, de møder.
-I dag skal de lige ind hos en hjulkapselsælger, før de tager videre på et besøg hos en, der efter sigende fungerer som medie. Efter nogle lidt uklare svar fra det hinsides, går turen videre, for der er meget på dagens program. 
-Nordvision fra Island.</desc>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-  </programme>
-  <programme start="20261216040000 +0000" stop="20261216043500 +0000" channel="dr1.dk">
-    <title>Udsendelsesophør</title>
-    <desc>.</desc>
-  </programme>
-  <programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="dr1.dk">
-    <title>Frilandshaven (2:8)</title>
-    <desc>Tatarbed og blå kartofler.
-I udekøkkenet friterer Anne Hjernøe krydderurter og blå kartofler som tilbehør til den klassiske tatar. Jørgen Skouboe høster kapers og ramsløg i tatarbedet, og Jørgen skal også i gang med sin nye lidenskab, mikro-træer. I dag skal nogle klippes som bonsai af dagens gæst, en 16-årig bonsai-entusiast.
-Værter: Anne Hjernøe og Jørgen Skouboe.
-Sendt første gang 25.05.08</desc>
-    <episode-num system="xmltv_ns">2007.1.0</episode-num>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216061500 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216061500 +0000" stop="20261216073000 +0000" channel="dr1.dk">
-    <title>Seneste nyt fra TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216073000 +0000" stop="20261216081500 +0000" channel="dr1.dk">
-    <title>Indefra med Anders Agger - Gaden i Grenaa (4:6) Det kommer et sted fra</title>
-    <desc>Anders Agger er på sit sidste besøg i Fredensgade i Grenaa. Hos Torben, Kristian og Egon. De bærer rundt på en arv, som ikke står i et testamente. Men som løber i blodet og følger med gennem livet. For hvad er det, der former et menneske? Og hvordan ender man et sted som Fredensgade? Anders tager Kristian med tilbage til Aarhus. Til fællessangen, stadionplatten og kærligheden til AGF - det hold, han har holdt fast i, når så meget andet er gledet væk.</desc>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-  </programme>
-  <programme start="20261216081500 +0000" stop="20261216084500 +0000" channel="dr1.dk">
-    <title>Aftenshowet</title>
-    <desc>DR1s journalistiske talkshow direkte fra Rådhuspladsen i København.</desc>
-  </programme>
-  <programme start="20261216084500 +0000" stop="20261216090500 +0000" channel="dr1.dk">
-    <title>5 skarpe om julen (2:4)</title>
-    <desc>I 5 skarpe om julen får du muligheden for at komme bag om gavepapir og juleræs og blive klogere på, hvad julen handler om som kristen tradition. Vi giver dig fem skarpe punkter på 20 minutter, der skærer ind til benet på julens steder.</desc>
-    <episode-num system="xmltv_ns">1.1.0</episode-num>
-  </programme>
-  <programme start="20261216091000 +0000" stop="20261216100500 +0000" channel="dr1.dk">
-    <title>Husdrømme VIII (10:10)</title>
-    <desc>Svensk livsstilsserie.
-(Husdrömmar)
-Snedkeren Andreas har bygget mange huse, men aldrig til sig selv og sin store familie. Drømmen om en trævilla har længe været tilsidesat på grund af livets puslespil, og fordi halvdelen af alle i hans familie har ADHD. Men nu vil Andreas og Jennie endelig gøre noget ved sagen og bygge højt oppe på en bakke med udsigt over floden Viskan.</desc>
-  </programme>
-  <programme start="20261216100500 +0000" stop="20261216110000 +0000" channel="dr1.dk">
-    <title>Under sydens sol (1:3)</title>
-    <desc>Fransk naturserie fra 2022.
-(The Peninsula: Iberias Wild Tales)
-Det er et af Jordens vigtigste hotspots for biodiversitet. Den Iberiske Halvø ligger i Sydeuropa og støder næsten sammen med Nordafrika. Her har mange livsformer udviklet sig, så der er opstået helt nye arter af planter og dyr. Tag med til halvøens storslåede middelhavsskove, der er hjemsted for den iberiske los. Et toprovdyr, der er perfekt tilpasset omgivelserne og strejfer frit omkring på sit territorium på jagt efter byttedyr.</desc>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216111500 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216111500 +0000" stop="20261216114500 +0000" channel="dr1.dk">
-    <title>Den Store Julefortælling (15:24) Den røde tråd</title>
-    <desc>Dorthea vil have Jolner til at afsløre, hvor den røde tråd er gemt, men han kræver noget til gengæld. Aksel og Rolfe opsøger Vigga, som hjælper dem videre i jagten. De følger et spor, der kan føre dem tættere på tråden, men pludselig kommer én af dem i stor fare.</desc>
-    <episode-num system="xmltv_ns">0.14.0</episode-num>
-  </programme>
-  <programme start="20261216114500 +0000" stop="20261216124500 +0000" channel="dr1.dk">
-    <title>Nak &amp; Æd - en gås på Amager</title>
-    <desc>Vinteren har ramt Danmark og en kold vind står ind over Amager. Gæs i tusindvis trækker nordfra ned over Københavns Lufthavn. Men gæs i luften er til fare for flytrafikken og må derfor reguleres hele året omkring lufthavnen. I en større sags tjeneste giver Jørgen og Nikolaj en hånd med i reguleringen af gæs. Men det kræver sin jæger at modstå den isnende kulde og den hårde blæst. Så denne gang er det på med hue og vanter før jagten kan begynde.</desc>
-    <episode-num system="xmltv_ns">11.4.0</episode-num>
-  </programme>
-  <programme start="20261216124500 +0000" stop="20261216131500 +0000" channel="dr1.dk">
-    <title>Tobias på kageeventyr - Tyrkiet (2:4)</title>
-    <desc>Kageentusiast og globetrotter Tobias Hamann-Pedersen tager på eventyr og udforsker fremmede lande for at finde ny inspiration til sine kager. Denne gang rejser Tobias til Kappadokien i hjertet af Tyrkiet, som bl.a. byder på huler, bedstemødre og mandeltræer. Til sidst skal han kreere én helt særlig kage, som rummer alle de oplevelser og sanseindtryk, han har fået på sin rejse.
-Sendt første gang 17.06.15</desc>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-  </programme>
-  <programme start="20261216131500 +0000" stop="20261216133000 +0000" channel="dr1.dk">
-    <title>Ryges julefortællinger - Juleaften</title>
-    <desc>Søren Ryge skruer tiden 60 år tilbage og lukker os indenfor i sin barndoms jul, når han som en del af DRs Julekaravane fortæller om, hvad julen handler om for ham. I den anden julefortælling hører vi blandt andet om årets bedste dag, juleaften, og om den boblende følelse i kroppen, som duften af andesteg gav. Søren fortæller også om forventningens allerstørste glæde, lige inden juletræet blev vist.</desc>
-  </programme>
-  <programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="dr1.dk">
-    <title>Kender Du Typen? 2022 - Med stiletter og ladcykel</title>
-    <desc>Kender Du Typen? besøger denne gang en hovedperson, der cykler hjemmefra i sneakers, men skifter til stiletter når hun er fremme ved sit job. Livsstilseksperterne Anne Glad Wagner og Flemming Møldrup er begejstrede for indretningen i taglejligheden på Frederiksberg, men bogreolen ændrer fuldstændig deres førstehåndsindtryk af hovedpersonen. 
-Vært: Anna Lin</desc>
-    <episode-num system="xmltv_ns">2021.2.0</episode-num>
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216153000 +0000" channel="dr1.dk">
-    <title>Kriminalkommissær Barnaby XIX (5)</title>
-    <desc>Engelsk krimiserie fra 2017.
-(Midsomer Murders)
-"Dødelig overtalelse".
-Klædt i en kjole fra 1800-tallet sniger en ung kvinde sig væk fra en Jane Austen-event. Kort tid efter findes hun myrdet i den nærliggende skov. Det bliver en sag, hvor Barnaby og hans assistent Winter må grave i fortiden for at finde frem til morderen.</desc>
-    <episode-num system="xmltv_ns">18.4.0</episode-num>
-  </programme>
-  <programme start="20261216153000 +0000" stop="20261216161500 +0000" channel="dr1.dk">
-    <title>Fader Brown XIII (7:10)</title>
-    <desc>Britisk krimiserie fra 2026.
-(Father Brown)
-Munken Tenzin Choda leder et nyt buddhistisk refugium. Han havner øverst på listen over mistænkte, da refugiets ejer findes død. Men fader Brown tvivler på, at Tenzin overhovedet kunne slå en flue ihjel.</desc>
-  </programme>
-  <programme start="20261216161500 +0000" stop="20261216163000 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="dr1.dk">
-    <title>Deadline</title>
-    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="dr1.dk">
-    <title>Fra yt til nyt</title>
-    <desc>Det er ren genbrugsmagi i Fra yt til nyt, når gamle ting får nyt liv. Alt kan lade sig gøre, når bare man har en god ide. 
-Jeppe Rose skal hjælpe lillebroren Kalle med at designe nye møbler til hans soveværelse. Og nogen af Jeppes ideer er mere spektakulære end andre. I Tversted håber indretningsarkitekt Gitte Lacarriere på at ramme den helt rette 70'er stemning, når hun skal indrette det lokale forsamlingshus. Og krudt bliver skiftet ud med sprut, når butiksindehaver Sannie Windelborg, bygger en gammel ammunitionskasse om til et barskab.</desc>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-  </programme>
-  <programme start="20261216173000 +0000" stop="20261216175000 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216175000 +0000" stop="20261216180000 +0000" channel="dr1.dk">
-    <title>Vores Vejr</title>
-    <desc>DR's vejrudsendelse, der i løbet af ugen gør dig klogere på vejret, der var, og hvad der venter os.</desc>
-  </programme>
-  <programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="dr1.dk">
-    <title>Aftenshowet</title>
-    <desc>DR1s journalistiske talkshow direkte fra Rådhuspladsen i København.</desc>
-  </programme>
-  <programme start="20261216183000 +0000" stop="20261216190000 +0000" channel="dr1.dk">
-    <title>Den Store Julefortælling (16:24) Vølven Bergdis</title>
-    <desc>Vigga er fanget i Den Store Julefortælling, hvor Jolner tvinger hende til at hjælpe sig. Aksel og Rolfe leder desperat efter en vej ind for at redde hende. Deres søgen fører dem til vølven Bergdis, som måske kan hjælpe dem. Først må de dog bevise, at de taler sandt.</desc>
-    <episode-num system="xmltv_ns">0.15.0</episode-num>
-  </programme>
-  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="dr1.dk">
-    <title>Du skulle høre dig selv (6:6) Hvad handler konflikterne egentlig om?</title>
-    <desc>Eksperimentet nærmer sig sin afslutning, men først venter den ultimative prøve. Parrene skal gå fra at betragte sig selv til at spille hinanden bedre. Om under en uge skal de stå på en scene og opføre en ny version af en gammel klassisk konflikt. Kan små ændringer i kommunikationen skabe store forandringer i dynamikken?</desc>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-  </programme>
-  <programme start="20261216193000 +0000" stop="20261216200000 +0000" channel="dr1.dk">
-    <title>Børn eller ej: "Skal det så være os to?"</title>
-    <desc>Turen er ved at være ved vejs ende, og parrene skal træffe en beslutning. De får besøg af en lykkeforsker, der udfordrer forestillingen om, at man bliver lykkelig af at få børn. Og så besøger de Leo på 82, som aldrig har fået børn. Men hvordan ser han tilbage på sit liv, og har han fortrudt? Til sidst skal parrene sætte ord på den fremtid, de hver især drømmer om. Men drømmer de om den samme fremtid? Og vil de have børn eller ej?</desc>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216202500 +0000" channel="dr1.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216202500 +0000" stop="20261216211500 +0000" channel="dr1.dk">
-    <title>Diplomatparret - Epsteins norske forbindelse (2:2)</title>
-    <desc>Hvad vidste diplomatparret Terje Rød-Larsen og Mona Juul om Epsteins overgreb på unge piger? Hvorfor donerede det norske udenrigsministerium millioner af kroner til Rød-Larsens tænketank IPI i New York? Og hvorfor råbte ingen i ministeriet op?
-Norsk dokumentarserie fra 2026.
-(Diplomatparret)</desc>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-  </programme>
-  <programme start="20261216212000 +0000" stop="20261216225000 +0000" channel="dr1.dk">
-    <title>Beck: Den usynlige mand</title>
-    <desc>Svensk krimi fra 2025.
-(Beck - Den osynlige mannen)
-En mand findes myrdet. Han synes at have forbindelse til et online-universitet, som diskuterer, hvordan manden passer ind i den moderne verden. Også Martin Beck sættes på sagen. For den tekniske undersøgelse af mordet peger tilbage mod en af den sympatiske politimands tidligere sager.</desc>
-  </programme>
-  <programme start="20261216225000 +0000" stop="20261216235000 +0000" channel="dr1.dk">
-    <title>Hotel Romantik Sverige III (7:8)</title>
-    <desc>Svensk dokumentarserie fra 2025.
-(Hotell Romantik)
-Sengene står stadig redte i kærlighedsreden, men parret er væk. En eventyrlig udflugt vækker masser af latter og passion. Aftenens guldgalla byder på en glitrende prisuddeling, hvor blandt andet ugens bedste kys kåres. Gruppen overraskes af tilrejsende prisuddelere, som virkelig ved, hvordan man finder kærligheden.</desc>
-    <episode-num system="xmltv_ns">2.6.0</episode-num>
-  </programme>
-  <programme start="20261216235000 +0000" stop="20261216235500 +0000" channel="dr1.dk">
-    <title>OBS</title>
-    <desc>.</desc>
+  <programme start="20261223190000 +0000" stop="20261223192700 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
   <programme start="20261216235500 +0000" stop="20261217012500 +0000" channel="dr1.dk">
     <title>Emily the Criminal</title>
@@ -2823,111 +2682,169 @@ Jason Bourne er tidligere CIA-snigmorder med hukommelsestab og farlige fjender. 
 Medvirkende: Matt Damon, Franka Potente, Joan Allen m.fl.
 Instruktion: Paul Greengrass.</desc>
   </programme>
-  <programme start="20261215230500 +0000" stop="20261216003500 +0000" channel="dr2.dk">
-    <title>Den fantastiske maskine</title>
-    <desc>Prisvindende svensk/dansk dokumentar fra 2023.
-(The Fantastic Machine)
-Kameraet er en fantastisk maskine. Men hvad gør det ved os mennesker, at vi er blevet besat af de fotografiske billeder og i skrivende stund har 45 milliarder kameraer på jorden, som uophørligt leverer billeder fra det mest intime til det mest abstrakte? I en vild tour-de-force vender denne film sig direkte mod samfundet for at udforske, hvordan vores besættelse af fotografiet har ændret vores adfærd. Klar til at sætte livet på spil for et billede! Hvordan gik vi fra det første foto til en kæmpe industri, der er mange milliarder euro værd, på kun 200 år? (Dokumania)</desc>
+  <programme start="20261223003500 +0000" stop="20261223023500 +0000" channel="dr1.dk">
+    <title>Harriet</title>
+    <desc>Amerikansk autentisk drama fra 2019.
+I 1849 er Minty slave i sydstaten Maryland. Da hendes slaveholder dør, lykkes det hende at flygte til friheden i staten Pennsylvania. Minty skifter navn til Harriet, men hun kan ikke affinde sig med at være fri, når der stadig er så mange slaver. Med livet som indsats begiver hun sig gang på gang til sydstaterne for at hjælpe sorte slaver på flugt - ikke mindst hendes egen familie.
+Medvirkende: Cynthia Erivo, Leslie Odom Jr., Janelle Monáe m.fl.
+Instruktion: Kasi Lemmons.</desc>
   </programme>
-  <programme start="20261216003500 +0000" stop="20261216020000 +0000" channel="dr2.dk">
-    <title>En vild familie</title>
-    <desc>Norsk dokumentar fra 2024.
-(A New Kind of Wilderness)
-De lever i harmoni med naturen. På en lille gård i en norsk skov lever Maria og Nik og deres fire børn et vildt og frit hippie-liv med hjemmeskoling, selvforsyning og tid til samvær. Men da tragedien rammer, tvinges familien til at genoverveje deres idylliske tilværelse i skoven. Gennem flere år følger vi dem, mens de forsøger at accepterer tabet og sorgen, møder dilemmaer og må træffe det radikale livsvalg at vende tilbage til den moderne verden. (Dokumania)</desc>
+  <programme start="20261223023500 +0000" stop="20261223032500 +0000" channel="dr1.dk">
+    <title>Under sydens sol (2:3)</title>
+    <desc>Fransk naturserie fra 2022.
+(The Peninsula: Iberias Wild Tales)
+I det sydvestlige hjørne af Europa ligger Den Iberiske Halvø, et af de mest betagende områder på Jorden. Halvøen er isoleret på grund af utilnærmelige, barske og uforsonlige bjergkæder. Derfor består meget af det oprindelige vildnis. I disse dramatiske landskaber er der mange forskellige og enestående habitater. Her trives dyrelivet - og der er opstået arter, som kun er naturligt forekommende her. Det her er fortællingen om det iberiske højland.</desc>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
   </programme>
-  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="dr2.dk">
-    <title>Et klassisk liv</title>
-    <desc>På Stevns går en flok heldige køer og lytter til klassisk musik opført af nogle af verdens dygtigste unge musikere. De er rejst dertil for at lære at manøvrere i en benhård konkurrencepræget karriere. Hos Jacob er der undervisning, fællesskab frem for individuel perfektion og en forventning om, at man trækker i gummistøvlerne og lærer at dyrke jorden.</desc>
+  <programme start="20261223032500 +0000" stop="20261223035500 +0000" channel="dr1.dk">
+    <title>Island på kryds - og tværs (4:6)</title>
+    <desc>Andri og hans firbenede ven Tomas er på en sælsom rejse rundt på Island. De vil opleve landets mangfoldige natur, men først og fremmest vil de hilse på en masse forskellige mennesker rundt omkring i det smukke, barske land. På hver deres måde får de charmeret sig ind på livet af alle, de møder.
+I dag skal Andri først til barber, senere skal han i nærkontakt med en kajak inden turen går videre i hans og Tomas' autocamper, for nu skal de ud og se på uhyrer og fabeldyr. Dagens program er som sædvanlig pakket godt til.
+Nordvision fra Island.</desc>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
   </programme>
-  <programme start="20261216030000 +0000" stop="20261216033000 +0000" channel="dr2.dk">
-    <title>Deadline</title>
-    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
+  <programme start="20261223035500 +0000" stop="20261223040500 +0000" channel="dr1.dk">
+    <title>Udsendelsesophør</title>
+    <desc>.</desc>
   </programme>
-  <programme start="20261216033000 +0000" stop="20261216040000 +0000" channel="dr2.dk">
-    <title>Deadline</title>
-    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="dr1.dk">
+    <title>Frilandshaven (7:8)</title>
+    <desc>Dessertbed og gærdesmutter.
+Arme riddere med rosengeraniumsirup er et af budene på Anne Hjernøes desserter i udekøkkenet. Jørgen Skouboes yndlingsfugl, gærdesmutten har bygget rede i Frilandshaven, og Jørgen har fulgt dens liv. I dessertbedet dyrkes bl.a. stevia, som er verdens sødeste plante.
+Sendt første gang 29.06.08</desc>
+    <episode-num system="xmltv_ns">2007.6.0</episode-num>
   </programme>
-  <programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="dr2.dk">
-    <title>Deadline</title>
-    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
-    <episode-num system="xmltv_ns">2025.190.0</episode-num>
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="dr2.dk">
-    <title>Deadline</title>
-    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
-    <episode-num system="xmltv_ns">2025.189.0</episode-num>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216060000 +0000" channel="dr2.dk">
-    <title>Guderne for vin, krig og kærlighed (1:3)</title>
-    <desc>Canadisk dokumentarserie fra 2021.
-(Bacchus, Venus &amp; Mars Uncovered)
-Hun er en af antikkens mest magtfulde kræfter. Kærlighedsgudinden Venus - af grækerne kaldet Afrodite. Kendt for hendes skønhed og for ord som afrodisiakum. Vi tror, vi kender hende. Men er det hele bare en illusion? Bettany Hughes dykker ned i den bemærkelsesværdige historie om den udødelige mytologiske figur. En historie om menneskets begær, og hvordan det styrer, hvem vi er, og hvordan vi opfører os.</desc>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216070000 +0000" channel="dr2.dk">
-    <title>Den klassiske musikquiz - Julegalla - med juleøl og baglæns sang</title>
-    <desc>Hvornår kunne man første gang stå af i Roskilde? Og hvem har skrevet operaen, Tøflerne? Det er noget af det, Phillip Faber finder ud af, når han fejrer jul med de to vise mænd, Mathias Hammer og Frederik Cilius. Det går ikke stille af sig, når kongelig operasanger Palle Knudsen synger baglæns og når Frederik synger temaet fra tv-serien Fragglerne. Holdene består af Isabella Hübener, Tanja Zapolski, Mathias Kjøller og Allan Gravgaard Madsen. Musikken leveres af DR SymfoniOrkestret.
-Sendt første gang 25.12.2021</desc>
-    <episode-num system="xmltv_ns">6.0.0</episode-num>
-  </programme>
-  <programme start="20261216070000 +0000" stop="20261216070500 +0000" channel="dr2.dk">
-    <title>Radioavisen</title>
-    <desc>Bliv opdateret på de seneste nyheder fra ind- og udland.</desc>
-  </programme>
-  <programme start="20261216070500 +0000" stop="20261216073000 +0000" channel="dr2.dk">
-    <title>Morgenandagten</title>
-    <desc>Morgenandagten fra Vor Frue Kirke, Københavns Domkirke.</desc>
-  </programme>
-  <programme start="20261216073000 +0000" stop="20261216110000 +0000" channel="dr2.dk">
-    <title>Seneste nyt fra TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216161500 +0000" channel="dr2.dk">
-    <title>Seneste nyt fra TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216161500 +0000" stop="20261216170000 +0000" channel="dr2.dk">
-    <title>Husker du... 2002</title>
-    <desc>Dansk dokumentarserie fra 2015
-I 2002 står Danmark i spidsen for Europa. 75 mio. borgere skal indlemmes i EU, og det er statsminister Anders Fogh Rasmussens opgave at lede forhandlingerne om den største udvidelse af EU nogensinde. Samtidig planlægger aktivistgruppen Globale Rødder protester og aktioner, der skal forpurre EU-udvidelsen. Det hele kulminerer på topmødet i København i december. Imens er Morten Messerscmidt gået til angreb på DRs venstreorienterede journalister, Prins Henrik er træt af at være nr. 3 i det royale hierarki, Peter Brixtofte drikker på kommunens regning, og i udlandet ryster man på hovedet over Danmarks nye udlændingelov.
-Sendt første gang 29.09.2015</desc>
-    <episode-num system="xmltv_ns">4.2.0</episode-num>
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216174500 +0000" channel="dr2.dk">
-    <title>Husker du... 2003</title>
-    <desc>Dansk dokumentarserie fra 2015
-I 2003 bryder Irak-krigen ud og dominerer året igennem danskernes hverdag. Dansk-irakiske Anja Al Erhayem og hendes far Osama Al Erhayem rejser til Irak for at besøge deres familie både inden og efter krigen raser. Mens "Svinene" rammer tv-skærmen rammes danskerne af en reel fedmeepidemi, og i maj fremlægger regeringen sin nye plan for Christiania, der skal normaliseres. Kronprins Frederik bliver endelig forlovet med den australske skønhed Mary, og i december er danskerne på vej ind i en regulær forbrugsfest efter et år med afdragsfrie lån.
-Sendt første gang 06.10.2015</desc>
-  </programme>
-  <programme start="20261216174500 +0000" stop="20261216191000 +0000" channel="dr2.dk">
-    <title>Skønheden og udyret</title>
-    <desc>Dansk drama fra 1983.
-Det er tiden mellem jul og nytår, og Jørgen er alene med sin 16-årige datter, Mette. De har det rart - i hvert fald så længe Jørgen kan kontrollere sine faderlige bekymringer.
-Medvirkende: Line Arlien-Søborg, Jesper Klein, Merete Voldstedlund m.fl.
-Instruktion: Nils Malmros.</desc>
-  </programme>
-  <programme start="20261216191000 +0000" stop="20261216192500 +0000" channel="dr2.dk">
-    <title>Troldspejlet: Julehaderne</title>
-    <desc>Nogle af os kan godt blive lidt trætte af julen, så det er en trøst, at der er mange forbilleder i fiktionen, som tør sige det ligeud: De hader julen! Jakob Stegelmann ser på julens største fjender på film - og opdager, at de måske kan gemme på et ægte julebudskab.</desc>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-  </programme>
-  <programme start="20261216193000 +0000" stop="20261216204500 +0000" channel="dr2.dk">
-    <title>Champions League fodbold: HB Køge - Benfica (k), direkte</title>
-    <desc>Der venter en spændende og nervepirrende aften på stadion i Køge, hvor de sidste brikker i ligafasen af Champions League skal falde på plads. HB Køge har stadig mulighed for at komme videre i turneringen, men det kræver en hjemmesejr i aften mod Benfica. De portugisiske gæster er heller ikke sikre på at gå videre og har brug for mindst det ene point. Så det er på mange måder en ægte finale, hvor vi finder ud af, om vi får de danske mestre med videre til forårets kampe.
-Kommentatorer: Henrik Liniger og Arnela Muminovic.</desc>
-  </programme>
-  <programme start="20261216204500 +0000" stop="20261216220500 +0000" channel="dr2.dk">
-    <title>Champions League fodbold: HB Køge - Benfica (k), direkte</title>
-    <desc>Der venter en spændende og nervepirrende aften på stadion i Køge, hvor de sidste brikker i ligafasen af Champions League skal falde på plads. HB Køge har stadig mulighed for at komme videre i turneringen, men det kræver en hjemmesejr i aften mod Benfica. De portugisiske gæster er heller ikke sikre på at gå videre og har brug for mindst det ene point. Så det er på mange måder en ægte finale, hvor vi finder ud af, om vi får de danske mestre med videre til forårets kampe.
-Kommentatorer: Henrik Liniger og Arnela Muminovic.</desc>
-  </programme>
-  <programme start="20261216220500 +0000" stop="20261216222000 +0000" channel="dr2.dk">
+  <programme start="20261223060000 +0000" stop="20261223061500 +0000" channel="dr1.dk">
     <title>TVA</title>
     <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
   </programme>
-  <programme start="20261216222000 +0000" stop="20261216225000 +0000" channel="dr2.dk">
-    <title>Deadline</title>
-    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
+  <programme start="20261223061500 +0000" stop="20261223073000 +0000" channel="dr1.dk">
+    <title>Seneste nyt fra TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="dr1.dk">
+    <title>Frontlinje Grønland (4:4)</title>
+    <desc>.</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223082000 +0000" channel="dr1.dk">
+    <title>P3 Essensen - Sådan blev Ruslands hemmelige atomprogram afsløret</title>
+    <desc>Rusland har i årevis arbejdet indædt på at udbygge landets atomprogram. Med satellitbilleder har internationale observatører kunne følge med i udbygningen af baser og militære installationer over hele Rusland, men har indtil videre kun kunnet gisne om, hvad der mon foregår under jorden, hvor satellitterne ikke kan se med.
+Indtil Danwatch falder over 4 terabyte med fortrolige informationer i en russisk database for byggeudbud...</desc>
+    <episode-num system="xmltv_ns">1.73.0</episode-num>
+  </programme>
+  <programme start="20261223082000 +0000" stop="20261223085500 +0000" channel="dr1.dk">
+    <title>Aftenshowet</title>
+    <desc>DR1s journalistiske talkshow direkte fra Rådhuspladsen i København.</desc>
+  </programme>
+  <programme start="20261223085500 +0000" stop="20261223092500 +0000" channel="dr1.dk">
+    <title>Jul i det kongelige kobberkøkken</title>
+    <desc>Der bliver for alvor pustet liv i det gamle kongelige Kobberkøkken under Christiansborgs riddersal, når vennerne Mette Blomsterberg og James Price rykker ind og laver traditionel dansk julemad.
+James viser vejen til den perfekte flæskesteg og lover føste klasses flæskesvær ad libitum og Mettes Ris a la mande tilberedes efter alle kunstens regler og serveres på en måde, som formegentlig aldrig er set smukkere og mere indbydende.</desc>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+  </programme>
+  <programme start="20261223092500 +0000" stop="20261223101000 +0000" channel="dr1.dk">
+    <title>Jul - med Timm, Markus og Katrine (3:3)</title>
+    <desc>Bagedystvært Timm Vladimir tager de to dommere Katrine Foged Thomsen og Markus Grigo med til Trekroner, som betyder rigtig meget for Timm og hans familie.
+Her vil han røbe den ædle kunst at lave svinebolcher, mens de to dommere overrasker med både marcipanfrugter, marcipanbrød og honningsnitter.</desc>
+    <episode-num system="xmltv_ns">0.2.0</episode-num>
+  </programme>
+  <programme start="20261223101000 +0000" stop="20261223110000 +0000" channel="dr1.dk">
+    <title>Familien Löwander 1951 (3:4)</title>
+    <desc>Svensk dramaserie fra 2020.
+(Vår tid är nu 1951)
+Nina flytter ned til Erik og Christina i Skåne, men det bliver ikke den harmoniske genforening, hun havde håbet på. Helga fornemmer, at der er sket noget mellem Nina og Calle sankthansaften.</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223111500 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223111500 +0000" stop="20261223112500 +0000" channel="dr1.dk">
+    <title>Ryges julefortællinger - Juleaften</title>
+    <desc>Søren Ryge skruer tiden 60 år tilbage og lukker os indenfor i sin barndoms jul, når han som en del af DRs Julekaravane fortæller om, hvad julen handler om for ham. I den anden julefortælling hører vi blandt andet om årets bedste dag, juleaften, og om den boblende følelse i kroppen, som duften af andesteg gav. Søren fortæller også om forventningens allerstørste glæde, lige inden juletræet blev vist.</desc>
+  </programme>
+  <programme start="20261223112500 +0000" stop="20261223125500 +0000" channel="dr1.dk">
+    <title>Kriminalkommissær Barnaby (121)</title>
+    <desc>Engelsk krimiserie fra 2018.
+(Midsomer Murders)
+"Til døden os skiller".
+Barnabys kone slæber ham med til bryllupsfest. Kommissæren er ikke udpræget begejstret, og snart må han endda i arbejdstøjet. Bruden findes nemlig myrdet, så Barnaby må se de andre bryllupsgæster efter i sømmene. Er én af dem morder?</desc>
+    <episode-num system="xmltv_ns">19.4.0</episode-num>
+  </programme>
+  <programme start="20261223125500 +0000" stop="20261223141500 +0000" channel="dr1.dk">
+    <title>My Dad's Christmas Date</title>
+    <desc>Britisk romantisk komedie fra 2020.
+Det er jul, og i den charmerende engelske by York bor Jules på 16 og hendes far, David. Jules' mor er død, og hun ved, at det eneste, hendes far egentlig har brug for til jul, er kærlighed. Derfor går Jules i gang med at finde sin far en kæreste på nettet. Jules udvælger selv kvinderne, så det burde være en idiotsikker plan. Men meget kan gå galt...
+Medvirkende: Jeremy Piven, Olivia-Mai Barrett, Hadar Cats m.fl.
+Instruktion: Mick Davis.</desc>
+  </programme>
+  <programme start="20261223141500 +0000" stop="20261223152500 +0000" channel="dr1.dk">
+    <title>Harald og Sonja (3:4)</title>
+    <desc>Norsk dramaserie baseret på virkelige hændelser.
+Avisen Verdens Gang forsøger at samle information om kongehuset til en artikel. Sonja er opslugt af Harald, men er bange for at miste en del af sig selv, hvis hun bliver medlem af kongehuset. Dronning Elizabeth af Storbritannien presser kong Olav til at tage stilling til sin søns valg af ægtefælle. Harald stiller sin far over for et ultimatum.</desc>
+    <episode-num system="xmltv_ns">0.2.0</episode-num>
+  </programme>
+  <programme start="20261223152500 +0000" stop="20261223163000 +0000" channel="dr1.dk">
+    <title>Harald og Sonja (4:4)</title>
+    <desc>Norsk dramaserie baseret på virkelige hændelser.
+Kong Olav må for første gang spørge en splittet regering om råd. Store dele af den norske befolkning ønsker, at Harald og Sonja gifter sig. Regeringen gør, hvad den kan for at undgå at svare kongen. Harald føler, at han bryder loven. Sonja ønsker at følge sit hjerte, men ved, at det kan skabe ubalance i samfundet. Kong Olav må træffe et svært valg.</desc>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+  </programme>
+  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="dr1.dk">
+    <title>På sporet af julens sange: Højt fra træets grønne top</title>
+    <desc>Mette Frisk og Phillip Faber finder frem til den lejlighed, hvor "Højt fra træets grønne top" blev sunget første gang. For hvad er historien bag en af julens allerstørste sange? Er det en rigtig familie, vi synger om, og hvorfor er netop den julesang blevet så stort et hit? "På sporet af julens sange" går tilbage i tiden og sætter scenen for, hvordan vores fælles sangskat blev skabt.</desc>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="dr1.dk">
+    <title>Søren Vesters Have - Julepynt og fuglefodring</title>
+    <desc>Julestemningen er ved at indfinde sig i Thise, og i år skal fuglene på matriklen også mærke, at det er jul. Derfor får Søren besøg af naturvejlederen Allan, som giver tips og tricks til fodring af havens fugle. Og så skal der julehygges i drivhuset, hvor det store juletræ skal pyntes - selvfølgelig med julepynt lavet af ting fra haven; blandt andet forsølvede bladengle.</desc>
+    <episode-num system="xmltv_ns">2023.13.0</episode-num>
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223175000 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223175000 +0000" stop="20261223180000 +0000" channel="dr1.dk">
+    <title>Vores Vejr</title>
+    <desc>DR's vejrudsendelse, der i løbet af ugen gør dig klogere på vejret, der var, og hvad der venter os.</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="dr1.dk">
+    <title>Aftenshowet</title>
+    <desc>DR1s journalistiske talkshow direkte fra Rådhuspladsen i København.</desc>
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="dr1.dk">
+    <title>Den Store Julefortælling (23:24) Brages Klinge</title>
+    <desc>Rolfe får en åbenbaring, der fører Aksel, Vigga, Ella og ham selv på sporet af Brages klinge, der viser sig at være tættere på, end de troede. Samtidig nærmer Jolner sig, og snart står Aksel ansigt til ansigt med ham.</desc>
+    <episode-num system="xmltv_ns">0.22.0</episode-num>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="dr1.dk">
+    <title>DRs bedste: De stjal julen</title>
+    <desc>Der er intet som julekalender, der kan samle danskerne på tværs af generationer. Eller sende ramaskrig gennem nationen. Kan tv om tro tage os et skridt tættere på himlen? Har Kong Frederik lært danske mænd at græde? Og hvordan kan Nytårstalen få hele Danmark til at gå i stå og skåle samtidigt år efter år.</desc>
+    <episode-num system="xmltv_ns">0.7.0</episode-num>
+  </programme>
+  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="dr1.dk">
+    <title>Frank &amp; Kastaniegaarden - Kastanjetræ klædt på til jul</title>
+    <desc>Julen på Kastaniegaarden går ind i en ny fase, når Franks kastanjetræ for første gang bliver pyntet med hjemmelavet julepynt og lyskæde.
+Theresa giver en tiltrængt hånd med at forvandle fedtet fra årets slagtetyr til sæbe, der skal dufte af kaprifolium, fyrrenåle og æbleblomst i stedet for ko.
+Og så bliver sensommerens mirabellehøst destilleret til et par fine flasker julesnaps.</desc>
+    <episode-num system="xmltv_ns">2025.20.0</episode-num>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223201500 +0000" channel="dr1.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223201500 +0000" stop="20261223222500 +0000" channel="dr1.dk">
+    <title>Love Actually</title>
+    <desc>Britisk romantisk komedie fra 2003.
+Kærlighedens veje er uransagelige og ikke altid lige praktiske. Det opdager en række meget forskellige londonere i tiden op til jul. Fra skoleknægten, der brænder varm på klassens kønneste pige, til den nyudnævnte premierminister, der falder pladask for sin unge assistent.
+Medvirkende: Hugh Grant, Liam Neeson, Emma Thompson, Laura Linney, Keira Knightley, Martine McCutcheon, Bill Nighy, Rowan Atkinson, Colin Firth, Billy Bob Thornton, Alan Rickman m.fl.
+Instruktion: Richard Curtis.</desc>
+  </programme>
+  <programme start="20261223222500 +0000" stop="20261224001000 +0000" channel="dr1.dk">
+    <title>The Bourne Ultimatum</title>
+    <desc>Amerikansk actionthriller fra 2007.
+Jason Bourne er tidligere CIA-snigmorder med hukommelsestab og farlige fjender. Han lever i skjul, indtil en avis begynder at skrive om ham. Snart hvisler kuglerne igen om ørerne på Bourne. Hans hukommelse er stadig fuld af sorte huller, men det står klart for den handlekraftige eks-agent, at han må finde ud af, hvem han er, hvis han skal have en chance for at overleve.
+Medvirkende: Matt Damon, Julia Stiles, Joan Allen m.fl.	
+Instruktion: Paul Greengrass.</desc>
   </programme>
   <programme start="20261216225000 +0000" stop="20261217003000 +0000" channel="dr2.dk">
     <title>Endeløse Nat - Historien om Miss B. Haven</title>
@@ -3782,385 +3699,147 @@ Instruktion: Brett Ratner.</desc>
 Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede juleferie' til 'Alene hjemme'. Præsenteret af blandt andre Tom Hanks.</desc>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
   </programme>
-  <programme start="20261215235900 +0000" stop="20261216001505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216001505 +0000" stop="20261216002500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216002500 +0000" stop="20261216004000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216004000 +0000" stop="20261216005500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216005500 +0000" stop="20261216011005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216011005 +0000" stop="20261216012000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216012000 +0000" stop="20261216013500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216013500 +0000" stop="20261216015000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216015000 +0000" stop="20261216020600 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216020600 +0000" stop="20261216022205 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216022205 +0000" stop="20261216023200 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216023200 +0000" stop="20261216024700 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216024700 +0000" stop="20261216030200 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216030200 +0000" stop="20261216031705 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216031705 +0000" stop="20261216032700 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216032700 +0000" stop="20261216034200 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216034200 +0000" stop="20261216035700 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216035700 +0000" stop="20261216040800 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216040800 +0000" stop="20261216042300 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216042300 +0000" stop="20261216043800 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216043800 +0000" stop="20261216045305 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216045305 +0000" stop="20261216050300 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216050300 +0000" stop="20261216051800 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216051800 +0000" stop="20261216053300 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216053300 +0000" stop="20261216055000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216061505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216061505 +0000" stop="20261216063005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216063005 +0000" stop="20261216064505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216064505 +0000" stop="20261216070005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216070005 +0000" stop="20261216071500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216071500 +0000" stop="20261216073005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216073005 +0000" stop="20261216074505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216074505 +0000" stop="20261216080005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216080005 +0000" stop="20261216081500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216081500 +0000" stop="20261216083005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216083005 +0000" stop="20261216084505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216084505 +0000" stop="20261216090005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216090005 +0000" stop="20261216091505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216091505 +0000" stop="20261216093005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216093005 +0000" stop="20261216094505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216094505 +0000" stop="20261216100005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216100005 +0000" stop="20261216101505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216101505 +0000" stop="20261216102005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216102005 +0000" stop="20261216103505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216103505 +0000" stop="20261216105005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216105005 +0000" stop="20261216110000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216111505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216111505 +0000" stop="20261216113005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216113005 +0000" stop="20261216114505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216114505 +0000" stop="20261216120005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216120005 +0000" stop="20261216121505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216121505 +0000" stop="20261216123005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216123005 +0000" stop="20261216124505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216124505 +0000" stop="20261216130005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216130005 +0000" stop="20261216131505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216131505 +0000" stop="20261216133005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216133005 +0000" stop="20261216134505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216134505 +0000" stop="20261216140005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216140005 +0000" stop="20261216141505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216141505 +0000" stop="20261216142505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216142505 +0000" stop="20261216144005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216144005 +0000" stop="20261216145505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216145505 +0000" stop="20261216150005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216150005 +0000" stop="20261216151505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216151505 +0000" stop="20261216153005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216153005 +0000" stop="20261216153505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216153505 +0000" stop="20261216155005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216155005 +0000" stop="20261216160505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216160505 +0000" stop="20261216161500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216161500 +0000" stop="20261216163000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216163000 +0000" stop="20261216164505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216164505 +0000" stop="20261216170000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216171500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216171500 +0000" stop="20261216173000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216173000 +0000" stop="20261216175505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216175505 +0000" stop="20261216182005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216182005 +0000" stop="20261216184505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216184505 +0000" stop="20261216191005 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216191005 +0000" stop="20261216193505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216193505 +0000" stop="20261216200000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216202505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216202505 +0000" stop="20261216205500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216210000 +0000" stop="20261216211505 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216211505 +0000" stop="20261216212500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216212500 +0000" stop="20261216214000 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216214000 +0000" stop="20261216215500 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216215500 +0000" stop="20261216221105 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216221105 +0000" stop="20261216222100 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216222100 +0000" stop="20261216223600 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216223600 +0000" stop="20261216225100 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216225100 +0000" stop="20261216230605 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216230605 +0000" stop="20261216231600 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216231600 +0000" stop="20261216233100 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216233100 +0000" stop="20261216234600 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
-  </programme>
-  <programme start="20261216234600 +0000" stop="20261216235900 +0000" channel="drtva.dk">
-    <title>TVA</title>
-    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  <programme start="20261223003000 +0000" stop="20261223011000 +0000" channel="dr2.dk">
+    <title>Alletiders julefilm (2:2)</title>
+    <desc>Amerikansk underholdningsprogram fra 2022.
+('Tis the Season)
+Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede juleferie' til 'Alene hjemme'. Præsenteret af blandt andre Tom Hanks.</desc>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
+  </programme>
+  <programme start="20261223011000 +0000" stop="20261223015500 +0000" channel="dr2.dk">
+    <title>Live Aid - Da rocken reddede verden (4:4)</title>
+    <desc>Amerikansk dokumentarserie fra 2025.
+(Live Aid 40 Years)
+I 2005 slår Bob Geldof og U2's Bono sig sammen om en række velgørenhedskoncerter under navnet 'Live 8.' Det markerer kulminationen på års politisk aktivisme, men med et skift i fokus: i stedet for at indsamle penge ønsker de at lægge pres på lederne af verdens rigeste lande for at tackle de grundlæggende årsager til fattigdom i Afrika. Tilsammen skaffer de direkte og indirekte milliarder af dollars i gældssanering og nødhjælp til Afrika.</desc>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+  </programme>
+  <programme start="20261223015500 +0000" stop="20261223033000 +0000" channel="dr2.dk">
+    <title>The Corporate Spy</title>
+    <desc>Norsk dokumentar fra 2025.
+(Gartneren, buddhisten og spionen)
+Hans liv er fuld af hemmeligheder og bedrag. I fem år udgiver Rob Moore sig for at være journalist for at vinde anti-asbest-aktivisters tillid. I virkeligheden arbejder han som spion for asbestindustrien. Da hans sande identitet afsløres, rammer det aktivisterne hårdt. Rob hævder at være whistleblower, og inviterer to journalister til at undersøge hans påstande. Men da de begynder at grave i sagen, opdager de, at intet er, som det ser ud til.</desc>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="dr2.dk">
+    <title>Deadline</title>
+    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="dr2.dk">
+    <title>Deadline</title>
+    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="dr2.dk">
+    <title>Deadline</title>
+    <desc>Udfordrende og overraskende perspektiver på dagens og tidens væsentligste historier.</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="dr2.dk">
+    <title>Guderne for vin, krig og kærlighed (2:3)</title>
+    <desc>Canadisk dokumentarserie fra 2021.
+(Bacchus, Venus &amp; Mars Uncovered)
+Han herskede over den antikke verden. Bacchus - den romerske gud for vin, rus og ekstase og af grækerne kaldt Dionysos. Bettany Hughes rejser til Georgia, Jordan og Grækenland for at undersøge den fascinerende historie om den mytologiske figur og hans oprindelse. En historie om den ultimative festgud, der udviskede grænserne mellem det menneskelige og guddommelige, mellem kvinder og mænd, mellem det vilde og det tæmmede.</desc>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="dr2.dk">
+    <title>Et klassisk liv</title>
+    <desc>På Stevns går en flok heldige køer og lytter til klassisk musik opført af nogle af verdens dygtigste unge musikere. De er rejst dertil for at lære at manøvrere i en benhård konkurrencepræget karriere. Hos Jacob er der undervisning, fællesskab frem for individuel perfektion og en forventning om, at man trækker i gummistøvlerne og lærer at dyrke jorden.</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223070500 +0000" channel="dr2.dk">
+    <title>Radioavisen</title>
+    <desc>Bliv opdateret på de seneste nyheder fra ind- og udland.</desc>
+  </programme>
+  <programme start="20261223070500 +0000" stop="20261223073000 +0000" channel="dr2.dk">
+    <title>Morgenandagten</title>
+    <desc>Morgenandagten fra Vor Frue Kirke, Københavns Domkirke.</desc>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223110000 +0000" channel="dr2.dk">
+    <title>Seneste nyt fra TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="dr2.dk">
+    <title>Hvad tror danskerne på: Engle, Efterliv og Barnetro?</title>
+    <desc>Var der en skytsengel til stede, da Bodil Jørgensen overlevede tre livstruende ulykker? Eller da Niels Hausgaard var død i 18 minutter? Abdel Aziz Mahmoud frygtede religiøs modstand, da han sprang ud, og Brian Holm fik en spåkone som svigermor, der straks kunne se hans fremtid i detaljer. DR og Epinion har stillet danskerne en lang række spørgsmål om noget af det, vi sjældent deler med hinanden. Umut Sakarya, Tobias Hamann, Hella Joof og Özlem Cekic m.fl. omsætter de kolde tal til personlige samtaler og et indblik i deres egen tro eller mangel på samme.</desc>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
+  </programme>
+  <programme start="20261223113000 +0000" stop="20261223122000 +0000" channel="dr2.dk">
+    <title>Jesus - Guds søn II (3:4)</title>
+    <desc>Amerikansk dramadokumentarserie fra 2025.
+(Jesus: Crown of Thorns)
+Ypperstepræsten Kajfas sender Nikodemus afsted for at sætte Jesus på en prøve. Men mødet bliver i stedet en lærestreg for Nikodemus. Da Jesus åbent erklærer sin samhørighed med Faderen, opfatter tilhørerne det som blasfemi. De anklager ham for at gøre sig selv til Gud og kaster sten efter ham. Kort efter får Jesus besked om, at hans ven Lazarus er syg. Fire dage senere ankommer han til Lazarus' hjem - og udfører sit hidtil største mirakel.</desc>
+    <episode-num system="xmltv_ns">1.2.0</episode-num>
+  </programme>
+  <programme start="20261223122000 +0000" stop="20261223131000 +0000" channel="dr2.dk">
+    <title>Jesus - Guds søn II (4:4)</title>
+    <desc>Amerikansk dramadokumentarserie fra 2025.
+(Jesus: Crown of Thorns)
+På toppen af et bjerg forvandler Jesus sig for øjnene af tre af sine disciple. Hans ansigt stråler, og hans tøj bliver skinnende hvidt. Maria fra Betania salver hans fødder med kostbar olie, hvilket gør Judas vred. Palmesøndag rider Jesus ind i Jerusalem på et æsel, og hyldes som Messias. Da han vælter vekselerernes borde i templet, anklager Sanhedrin-rådet ham for gudsbespottelse. Desillusioneret indgår Judas en hemmelig aftale med Kajfas.</desc>
+    <episode-num system="xmltv_ns">1.3.0</episode-num>
+  </programme>
+  <programme start="20261223131000 +0000" stop="20261223140500 +0000" channel="dr2.dk">
+    <title>Kongehuse i krigstid (1:2)</title>
+    <desc>Fransk dokumentarserie fra 2020.
+(Royals at War)
+2. Verdenskrig er under opsejling. De europæiske monarkier er rædselsslagne ved udsigten til kommunisme. Derfor fremstår fascismen og nazismen som løsningen, hvis de kongelige vil redde deres troner. Men kan Hitler stole på pengene fra disse store familier til at finansiere sin magtovertagelse og sin drøm om et Stortyskland? Og hvorfor blev nogle europæiske monarkier forført af fascistiske og nazistiske ideologier?</desc>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+  </programme>
+  <programme start="20261223140500 +0000" stop="20261223153000 +0000" channel="dr2.dk">
+    <title>Hvor der er vilje, er der vej</title>
+    <desc>Dansk tv-drama fra 1986. Udbryderkongen Carl August Lorentzen graver sig ud af Horsens Statsfængsel i julen 1949. Arbejdet med den 20 meter lange underjordiske tunnel og den dramatiske flugt skildres i dette drama, der er baseret på den virkelige historie om den kreative gentlemantyv.
+Medvirkende: Paul Hagen, Ulla Jessen, Kurt Ravn, Asger Reher m.fl.
+Manuskript: Carsten Mossing.  
+Instruktion: Annelise Hovmand.</desc>
+  </programme>
+  <programme start="20261223153000 +0000" stop="20261223160500 +0000" channel="dr2.dk">
+    <title>Reklamer til Tiden (3:8)</title>
+    <desc>Dansk dokumentarserie fra 2003. Stærke og kloge mænd, kønne og flittige husmødre, artige og tavse børn. Sådant skildres den danske familie i et hav af gamle reklamefilm. Billedet ændrer sig først i 70'erne. Pludselig optræder Lisbet Dahl som udearbejdende kvinde i en slikreklame, og mændene dukker op ved kødgryderne. I dag griner vi af de gamle rengøringsreklamer skræddersyet til den hjemmegående kvinde, men for vores bedstemødre repræsenterede de drømmen om det perfekte liv.
+Vært: Liv Thomsen.</desc>
+    <episode-num system="xmltv_ns">0.2.0</episode-num>
+  </programme>
+  <programme start="20261223160500 +0000" stop="20261223171000 +0000" channel="dr2.dk">
+    <title>Husker du ... Julespecial</title>
+    <desc>Jul gennem tiden.
+Nissepiger og julemænd, flæskesteg og rødkål, gaver og grantræer, julesure og juleglade. Nogle vil ønske at den varede helt til påske, andre rejser hellere væk. Lige meget hvad, så har alle en mening om julen og dens betydning. Som det meste af landet har Danmarks Radio holdt jul år efter år. I aften er der gensyn med de bedste øjeblikke. Mød en gnaven Dan Turèll, en veloplagt Magnus Tagmus og en masse andre danskere, der alle har noget at sige om julen gennem de sidste 50 år.
+Sendt første gang 26.12.06</desc>
+    <episode-num system="xmltv_ns">0.13.0</episode-num>
+  </programme>
+  <programme start="20261223171000 +0000" stop="20261223185000 +0000" channel="dr2.dk">
+    <title>Den forsvundne fuldmægtig</title>
+    <desc>Dansk Bodilbelønnet komediedrama fra 1971.
+En dag forsvinder den pæne embedsmand Teodor Amsted, tilsyneladende dræbt af en bombe. Men hvad er der i virkeligheden sket, og hvad er der egentlig i vejen med hans kone og hele hans velordnede tilværelse?
+Medvirkende: Ove Sprogøe, Bodil Kjer, Kim Petersen, Karl Stegger m.fl.
+Instruktion: Gert Fredholm.</desc>
+  </programme>
+  <programme start="20261223185000 +0000" stop="20261223191000 +0000" channel="dr2.dk">
+    <title>Huset på Christianshavn (11) En men'skelig aften</title>
+    <desc>Dansk komedieserie fra 1970. Julen står for døren, og der er meget, der skal nås i de små hjem. Men mændenes arbejdsindsats er meget begrænset, så kvinderne ender i Rottehullet i protest mod de dovne partnere. Her taler Emma med store bogstaver - og julefreden sænker sig over huset, mens sneen falder.
+Medvirkende: Helle Virkner, Poul Reichhardt, Bodil Udsen, Arthur Jensen, Lis Løwert, Paul Hagen, Ove Sprogøe, Kirsten Walther, Willy Rathnov, Finn Storgaard, Kirsten Hansen-Møller m.fl.
+Manuskript: Lise Sørensen.</desc>
+    <episode-num system="xmltv_ns">0.10.0</episode-num>
+  </programme>
+  <programme start="20261223191000 +0000" stop="20261223200500 +0000" channel="dr2.dk">
+    <title>Fra alle os til alle jer - Disneykoncert for hele familien</title>
+    <desc>DR Symfoniorkestret og Jakob Stegelmann drysser sammen med DR Koncertkoret musikalsk stjernestøv over Disneys eventyrlige tegnefilm. Se sange fra bl.a. Peter Pan, Frost, Pinocchio, Den lille Havfrue, Klokkeren fra Notre Dame og Skønheden og Udyret sunget af Andrea Lykke, Pelle Emil Hebsgaard, Diluckshan Jeyaratnam, Anna Miilmann og Wilhelm Lumholt.</desc>
+  </programme>
+  <programme start="20261223200500 +0000" stop="20261223210000 +0000" channel="dr2.dk">
+    <title>Die Hard - Yippee-ki-yay for et actionbrag</title>
+    <desc>"Yippee-ki-yay, motherfucker". Da 'Die Hard' fik premiere i 1980'erne revolutionerede den actiongenren og genopfandt den amerikanske actionhelt. Filmen indspillede 140 millioner dollars med Bruce Willis i hovedrollen - og blev en langt større succes end forventet. Det blev begyndelsen på en filmserie med fem film over 25 år. Hvad var det, der gjorde originalen så banebrydende? Og hvordan endte Hollywood med at slide succesen op i jagten på flere fortsættelser?
+Fransk dokumentar fra 2026.
+(Die Hard - A Hell of a Hollywood Saga)</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223211500 +0000" channel="dr2.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223211500 +0000" stop="20261223221000 +0000" channel="dr2.dk">
+    <title>Steven Spielberg - Hollywoods vidunderbarn</title>
+    <desc>Fransk dokumentarfilm fra 2023.
+(Steven Spielberg - The New Hollywood Prodigy)
+Han er en af vor tids mest betydningsfulde filminstruktører. Den succesfulde amerikanske filmskaber Steven Spielberg har de sidste 50 år skabt den ene filmsucces efter den anden - fra 'Dødens gab' og 'E.T' til 'Jurassic Park', 'Indiana Jones-serien', 'Schindlers liste', 'Saving Private Ryan' og 'Spionernes bro'. Gennem interviews, uddrag fra hans mange film og sjældent arkivmateriale dykker vi ned i Spielbergs spændende liv og karriere.</desc>
+  </programme>
+  <programme start="20261223221000 +0000" stop="20261224002000 +0000" channel="dr2.dk">
+    <title>The Holdovers</title>
+    <desc>Amerikansk Oscarbelønnet komediedrama fra 2023.
+Det er jul, og alle elever og lærere på efterskolen, hvor gnavpotten Paul Hunman underviser, sendes hjem på ferie. Kun Paul, kokken Mary og den rebelske, men intelligente teenager Angus ender med at blive tilbage. Paul ser det som sin opgave at holde Angus i ørerne. Der er ikke ligefrem varme følelser mellem dem, men alligevel knytter de to efterhånden et uventet bånd.
+Medvirkende: Paul Giamatti, Da'Vine Joy Randolph, Dominic Sessa m.fl.
+Instruktion: Alexander Payne.</desc>
   </programme>
   <programme start="20261216235900 +0000" stop="20261217001505 +0000" channel="drtva.dk">
     <title>TVA</title>
@@ -6671,6 +6350,398 @@ Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede 
     <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
   </programme>
   <programme start="20261222235900 +0000" stop="20261223001505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223001505 +0000" stop="20261223002500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223002500 +0000" stop="20261223004000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223004000 +0000" stop="20261223005500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223005500 +0000" stop="20261223011005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223011005 +0000" stop="20261223012000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223012000 +0000" stop="20261223013500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223013500 +0000" stop="20261223015000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223015000 +0000" stop="20261223020600 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223020600 +0000" stop="20261223022205 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223022205 +0000" stop="20261223023200 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223023200 +0000" stop="20261223024700 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223024700 +0000" stop="20261223030200 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223030200 +0000" stop="20261223031705 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223031705 +0000" stop="20261223032700 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223032700 +0000" stop="20261223034200 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223034200 +0000" stop="20261223035700 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223035700 +0000" stop="20261223040800 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223040800 +0000" stop="20261223042300 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223042300 +0000" stop="20261223043800 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223043800 +0000" stop="20261223045305 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223045305 +0000" stop="20261223050300 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223050300 +0000" stop="20261223051800 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223051800 +0000" stop="20261223053300 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223053300 +0000" stop="20261223055000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223061505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223061505 +0000" stop="20261223063005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223063005 +0000" stop="20261223064505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223064505 +0000" stop="20261223070005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223070005 +0000" stop="20261223071500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223071500 +0000" stop="20261223073005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223073005 +0000" stop="20261223074505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223074505 +0000" stop="20261223080005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223080005 +0000" stop="20261223081500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223081500 +0000" stop="20261223083005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223083005 +0000" stop="20261223084505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223084505 +0000" stop="20261223090005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223090005 +0000" stop="20261223091505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223091505 +0000" stop="20261223093005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223093005 +0000" stop="20261223094505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223094505 +0000" stop="20261223100005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223100005 +0000" stop="20261223101505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223101505 +0000" stop="20261223102005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223102005 +0000" stop="20261223103505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223103505 +0000" stop="20261223105005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223105005 +0000" stop="20261223110000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223111505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223111505 +0000" stop="20261223113005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223113005 +0000" stop="20261223114505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223114505 +0000" stop="20261223120005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223120005 +0000" stop="20261223121505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223121505 +0000" stop="20261223123005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223123005 +0000" stop="20261223124505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223124505 +0000" stop="20261223130005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223130005 +0000" stop="20261223131505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223131505 +0000" stop="20261223133005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223133005 +0000" stop="20261223134505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223134505 +0000" stop="20261223140005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223140005 +0000" stop="20261223141505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223141505 +0000" stop="20261223142005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223142005 +0000" stop="20261223143505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223143505 +0000" stop="20261223145005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223145005 +0000" stop="20261223150000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223151505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223151505 +0000" stop="20261223153005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223153005 +0000" stop="20261223154505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223154505 +0000" stop="20261223160005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223160005 +0000" stop="20261223161505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223161505 +0000" stop="20261223163005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223163005 +0000" stop="20261223164510 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223164510 +0000" stop="20261223170005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223170005 +0000" stop="20261223171505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223171505 +0000" stop="20261223172005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223172005 +0000" stop="20261223173000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223175005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223175005 +0000" stop="20261223181000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223181000 +0000" stop="20261223183000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223185000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223185000 +0000" stop="20261223191000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223191000 +0000" stop="20261223193500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223193500 +0000" stop="20261223200000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223201505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223201505 +0000" stop="20261223203005 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223203005 +0000" stop="20261223204505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223204505 +0000" stop="20261223210000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223211505 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223211505 +0000" stop="20261223212500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223212500 +0000" stop="20261223214000 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223214000 +0000" stop="20261223215500 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223215500 +0000" stop="20261223221105 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223221105 +0000" stop="20261223222100 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223222100 +0000" stop="20261223223600 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223223600 +0000" stop="20261223225100 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223225100 +0000" stop="20261223230605 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223230605 +0000" stop="20261223231600 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223231600 +0000" stop="20261223233100 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223233100 +0000" stop="20261223234600 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223234600 +0000" stop="20261223235900 +0000" channel="drtva.dk">
+    <title>TVA</title>
+    <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
+  </programme>
+  <programme start="20261223235900 +0000" stop="20261224001505 +0000" channel="drtva.dk">
     <title>TVA</title>
     <desc>TV Avisen (TVA) giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier.</desc>
   </programme>
