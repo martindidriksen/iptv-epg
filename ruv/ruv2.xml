@@ -3,22 +3,6 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261218163500 +0000" stop="20261218182000 +0000" channel="ruv2.is">
-    <title>Ungverjaland - Þýskaland</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Ungverjalands og Þýskalands í undanúrslitum á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261218192000 +0000" stop="20261218210500 +0000" channel="ruv2.is">
-    <title>Noregur - Frakkland</title>
-    <desc>Leikir á EM kvenna í handbolta.
-
-Leikur Noregs og Frakklands í undanúrslitum á EM kvenna í handbolta.</desc>
-  </programme>
-  <programme start="20261218210500 +0000" stop="20261218213200 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
   <programme start="20261219155000 +0000" stop="20261219174000 +0000" channel="ruv2.is">
     <title>Afturelding - Haukar</title>
     <desc>Leikir í bikarkeppni karla í handbolta.
@@ -29,14 +13,14 @@ Leikur Aftureldingar og Hauka í 8-liða úrslitum Powerade-bikars karla í hand
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261220173000 +0000" stop="20261220181700 +0000" channel="ruv2.is">
+  <programme start="20261220173000 +0000" stop="20261220182100 +0000" channel="ruv2.is">
     <title>KrakkaRÚV</title>
   </programme>
   <programme start="20261220173100 +0000" stop="20261220175300 +0000" channel="ruv2.is">
     <title>Jóladagatalið: Jól í Snædal</title>
     <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
   </programme>
-  <programme start="20261220175300 +0000" stop="20261220181300 +0000" channel="ruv2.is">
+  <programme start="20261220175300 +0000" stop="20261220181600 +0000" channel="ruv2.is">
     <title>Stundin okkar-Tökum á loft V</title>
     <desc>Elsti sjónvarpsþáttur landsins snýr aftur með ný ævintýri!
 
@@ -67,5 +51,17 @@ Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur
   <programme start="20261224130000 +0000" stop="20261224132700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261225144000 +0000" stop="20261225154300 +0000" channel="ruv2.is">
+    <title>Velkominn Árni (with English subtitles)</title>
+    <desc>A documentary about 73 year-old Árni Jón Árnason who unexpectedly learns about the potential identity of his father. We follow him as he embarks on a journey to find answers about his family and origin. Producers: Allan Sigurðsson, Viktoría Hermannsdóttir and Sólmundur Hólm Sólmundarson.</desc>
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225192000 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261225204000 +0000" stop="20261225215300 +0000" channel="ruv2.is">
+    <title>Tilverur (with English subtitles)</title>
+    <desc>An Icelandic film directed by Ninna Pálmadóttir. Farmer Gunnar is forced to move to the city when the state expropriates his land for a hydropower project. His acquaintance with paperboy Ari transforms both of their lives. Screenplay: Rúnar Rúnarsson. Starring: Þröstur Leó Gunnarsson, Hermann Samúelsson, and Anna Gunndís Guðmundsdóttir.</desc>
   </programme>
 </tv>
