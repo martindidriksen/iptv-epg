@@ -3,29 +3,6 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261220173000 +0000" stop="20261220182100 +0000" channel="ruv2.is">
-    <title>KrakkaRÚV</title>
-  </programme>
-  <programme start="20261220173000 +0000" stop="20261220175200 +0000" channel="ruv2.is">
-    <title>Jóladagatalið: Jól í Snædal</title>
-    <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
-  </programme>
-  <programme start="20261220175200 +0000" stop="20261220181600 +0000" channel="ruv2.is">
-    <title>Stundin okkar-Tökum á loft V</title>
-    <desc>Elsti sjónvarpsþáttur landsins snýr aftur með ný ævintýri!
-
-Áróra heldur áfram að kanna heiminn og takast á við ný verkefni. Þegar Máni og fleiri vinir flytja burt tekur nýr kafli við og Áróra kynnist nýjum krökkum í sumarbúðunum. Með Loft og Sjón sér við hlið uppgötvar hún að  ný ævintýri bíða alltaf handan við hornið.
-
-Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur þegar allt lítur út eins og nótt. Lofti leiðist í myrkrinu og Áróra ráðleggur því að leggja kapal – en Loft tekur það aðeins of bókstaflega!</desc>
-  </programme>
-  <programme start="20261220181600 +0000" stop="20261220182000 +0000" channel="ruv2.is">
-    <title>Undraveröld villtu dýranna</title>
-    <desc>Dýralífsþættir sem gefa okkur dásamlega innsýn inn í undraveröld villtu dýranna.</desc>
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220192000 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
   <programme start="20261221190000 +0000" stop="20261221192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
@@ -61,5 +38,9 @@ Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur
   <programme start="20261226225000 +0000" stop="20261227004600 +0000" channel="ruv2.is">
     <title>Touch (with English subtitles)</title>
     <desc>Kristófer, a seventy-year-old widower in retirement, sets out on a journey across half the globe in the midst of a pandemic, hoping to uncover the truth about the fate of his girlfriend, who disappeared from London fifty years earlier. The film is based on a novel by Ólafur Jóhann Ólafsson. Director: Baltasar Kormákur. Starring: Egill Ólafsson, Kōki, Pálmi Kormákur Baltasarsson, and Masahiro Motoki.</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227192000 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
 </tv>
