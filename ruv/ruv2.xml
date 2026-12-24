@@ -3,10 +3,6 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261223190000 +0000" stop="20261223192700 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
   <programme start="20261224130000 +0000" stop="20261224132700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
@@ -50,5 +46,13 @@
   <programme start="20261229190000 +0000" stop="20261229192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230192700 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261230232000 +0000" stop="20261231005000 +0000" channel="ruv2.is">
+    <title>Dýrið (with English subtitles)</title>
+    <desc>Icelandic, award-winning drama from 2021. Ingvar and María discover a mysterious newborn on their farm in Iceland. The unexpected prospect of family life brings them muhc joy, for a while. Director: Valdimar Jóhannsson. Main cast: Noomi Rapace, Hilmir Snær Guðnason and Björn Hlynur Haraldsson. Not suitable for children under 12 years.</desc>
   </programme>
 </tv>
