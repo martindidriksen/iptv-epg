@@ -3,170 +3,42 @@
   <channel id="ruv.is">
     <display-name>RÚV 1</display-name>
   </channel>
-  <programme start="20261224070000 +0000" stop="20261224100000 +0000" channel="ruv.is">
-    <title>KrakkaRÚV</title>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224070700 +0000" channel="ruv.is">
-    <title>Jóla Smástund</title>
-    <desc>Jólaþáttur af vinsælu Smástund þáttunum sem henta vel fyrir þau allra yngstu. Dagskrárgerð: Agnes Wild. Tónlist: Sigrún Harðardóttir.</desc>
-  </programme>
-  <programme start="20261224070700 +0000" stop="20261224071900 +0000" channel="ruv.is">
-    <title>Jójó &amp; amma</title>
-    <desc>Jojo er alveg að verða fimm ára. Hún er svo heppin að búa í nágrenni við ömmu sína. Saman bralla þær ýmislegt.
-
-</desc>
-  </programme>
-  <programme start="20261224071900 +0000" stop="20261224072200 +0000" channel="ruv.is">
-    <title>Bursti</title>
-    <desc>Bursti er forvitinn og þrjóskur broddgöltur sem býr þar sem litlir hlutir eru stórir.</desc>
-  </programme>
-  <programme start="20261224072200 +0000" stop="20261224072900 +0000" channel="ruv.is">
-    <title>Blæja I</title>
-    <desc>Fyrsta þáttaröðin af hinni vinsælu Blæju. Blæja er sex ára hundur sem er stútfull af óstöðvandi gleði. Allir venjulegir hlutir geta orðið ævintýri hjá Blæju og fjölskyldu hennar.</desc>
-  </programme>
-  <programme start="20261224072900 +0000" stop="20261224073800 +0000" channel="ruv.is">
-    <title>Björgunarhundurinn Bessí</title>
-    <desc>Anne Dorothea á mjög sérstakan besta vin, björgunarhundinn Bessa!</desc>
-  </programme>
-  <programme start="20261224073800 +0000" stop="20261224074900 +0000" channel="ruv.is">
-    <title>Björnis Brunabangsi II</title>
-    <desc>Í þessari seríu fylgjumst við með hetjunni Björnis brunabangsa, sem elskar að keyra slökkviliðsbíl og slökkva elda. Á hverjum einasta degi leysir hann spennandi verkefni með hjálp frá samstarfsfólki sínu.</desc>
-  </programme>
-  <programme start="20261224074900 +0000" stop="20261224081100 +0000" channel="ruv.is">
-    <title>Krílin</title>
-    <desc>Leikföngin í Háaloftsbæ lifna við og breyta hversdagslegum hlutum í stórskemmtilegar uppfinningar. Krílin eru nefnilega snillingar í að nota ímyndunaraflið og um leið hvetja börn til þess að skapa og prófa sig áfram.</desc>
-  </programme>
-  <programme start="20261224081100 +0000" stop="20261224083800 +0000" channel="ruv.is">
-    <title>Sögur Snjómannsins</title>
-    <desc>Snjólfur er í jólaskapi og les söguna um Hnotubrjótinn fyrir mýsnar.</desc>
-  </programme>
-  <programme start="20261224083800 +0000" stop="20261224090700 +0000" channel="ruv.is">
-    <title>Blæja III</title>
-    <desc>Þriðja þáttaröðin um hina vinsælu Blæju og Hælbein fjölskylduna. Daglegt líf fjölskyldunnar gengur sinn vanagang, en hins vegar er enginn dagur eins þegar Blæja og Bára eiga í hlut.
-
-30 mínútna þáttur</desc>
-  </programme>
-  <programme start="20261224090700 +0000" stop="20261224093200 +0000" channel="ruv.is">
-    <title>Snjókarlinn</title>
-    <desc>Gullfalleg teiknimynd án orða um snjókarl sem lifnar við og hrífur vin sinn með sér á vit ævintýra. Saman ferðast þeir til norðurpólsins þar sem þeir hitta fyrir sjálfan jólasveininn.</desc>
-  </programme>
-  <programme start="20261224093200 +0000" stop="20261224095900 +0000" channel="ruv.is">
-    <title>Besti – einmana jólatréð</title>
-    <desc>Gurrý litla gróðursetur furufræ og ræktar sitt eigið jólatré sem hún kallar Besta. En þegar Besti hverfur óvænt af landareign afa hennar hefst sannkallað jólaævintýri! Með hjálp fjölskylduhundsins leggur Besti upp í ævintýralegt ferðalag á meðan Gurrý og afi hennar gera allt sem þau geta til að finna hann og koma honum heim í tæka tíð fyrir jólin. Hlýleg jólasaga um vináttu, von og töfra jólanna.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224105200 +0000" channel="ruv.is">
-    <title>Jólasögur Astrid Lindgren</title>
-    <desc>Talsett teiknimynd frá 2023 þar sem ástsælar sögur Astrid Lindgren öðlast nýtt líf. Jólaævintýri fyrir alla fjölskylduna.</desc>
-  </programme>
-  <programme start="20261224105200 +0000" stop="20261224111700 +0000" channel="ruv.is">
-    <title>Jóladagatalið: Jól í Snædal</title>
-    <desc>Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
-  </programme>
-  <programme start="20261224111800 +0000" stop="20261224121500 +0000" channel="ruv.is">
-    <title>Jólastund snjóbarnanna</title>
-    <desc>Jólastund snjóbarnanna er ekta jólaævintýri með völdum jólasögum eftir nokkra af helstu rithöfundum Norðurlandanna. Astrid Lindgren, Tove Jansson H.C. Andersen og fleiri fara með okkur í ævingtýralegt ferðalag fyrir alla fjölskylduna og auðvitað eru íslensku jólasveinarnir með. Leikstjóri íslensku sögunnar er Gunnar Karlson. Höfundur er Jóhann Ævar Grímsson og framleiðandi er Haukur Sigurjónsson.</desc>
-  </programme>
-  <programme start="20261224121500 +0000" stop="20261224124700 +0000" channel="ruv.is">
-    <title>Tímaflakkið II</title>
-    <sub-title>(24 af 24)</sub-title>
-    <desc>Danskt jóladagatal. Romeo er sannfærður um að dularfullt hvarf föður hans tengist tímaflakki og að afleysingakennarinn Sofie sé þar viðriðin. Til að rannsaka málið fær hann Holly, nýju stelpuna í bekknum, í lið með sér og saman reyna þau að grafa upp sannleikann. Aðalhlutverk: Frederik Thoft, Lærke Krabbe De Waal og Bebiane Ivalo Kreutzmann.</desc>
-  </programme>
-  <programme start="20261224124700 +0000" stop="20261224125300 +0000" channel="ruv.is">
-    <title>Aðstoðarmenn jólasveinanna</title>
-    <desc>Þættir fyrir alla fjölskylduna sem fjalla um fólkið sem hjálpar okkur hinum að komast í jólaskapið. Það eru til dæmis þau sem hlaupa í skarðið fyrir jólasveinana þegar þeir eru vant við látnir, fólkið sem heldur jólaböllin, ber út póstinn og föndrar skrautið, svo fátt eitt sé nefnt.
-
-Velkomin í aðfangadagspartí heim til Bjartmars Guðlaugssonar þar sem aðstoðarmaður Stúfs mætir með harmonikkuna sína. Gleðileg jól.</desc>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224132000 +0000" channel="ruv.is">
-    <title>Fréttir</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261224132000 +0000" stop="20261224132500 +0000" channel="ruv.is">
-    <title>Veður</title>
-    <desc>Veðurfréttir.</desc>
-  </programme>
-  <programme start="20261224132600 +0000" stop="20261224142100 +0000" channel="ruv.is">
-    <title>Klukkur um jól</title>
-    <desc>Leikin jólamynd fyrir alla fjölskylduna. Í myndinni er sögð lítil og hjartnæm jólasaga af íslenskum krökkum í íslenskum samtíma þar sem tekið er á brýnum viðfangsefnum á borð við einelti, fordóma, mikilvægi vinskaparins og hinn eina sanna jólaanda. Handrit:  Guðjón Davíð Karlsson. Leikstjórn og framleiðsla: Bragi Þór Hinriksson.</desc>
-  </programme>
-  <programme start="20261224142100 +0000" stop="20261224150600 +0000" channel="ruv.is">
-    <title>Jólastundin 2025</title>
-    <desc>Leppalúði týnir Jólakettinum enn eitt árið. Yfir sig stressaður yfir viðbrögðum Grýlu fær hann Odd með sér til að hjálpa við leitina. Áróra slæst svo með í för eftir að hafa lent í skrautlegu ævintýri þegar óvæntur glaðlegur gestur birtist í jólaundirbúningnum.
-
-Loft og Sjón fylgjast spennt með í sannkölluðu jólastuði.
-
-Tekst hópnum að finna Jólaköttinn fyrir jólin?</desc>
-  </programme>
-  <programme start="20261224150600 +0000" stop="20261224163600 +0000" channel="ruv.is">
-    <title>Elli litla hreindýrið</title>
-    <desc>Talsett teiknimynd frá 2018. Smáhesturinn Elli fær þrjá daga til að sanna að hann hafi allt sem þarf til að ganga til liðs við hreindýrateymi jólasveinsins þegar eitt af hreindýrunum sest óvænt í helgan stein rétt fyrir jól.</desc>
-  </programme>
-  <programme start="20261224163600 +0000" stop="20261224175100 +0000" channel="ruv.is">
-    <title>Skógarlíf</title>
-    <desc>Talsett teiknimynd frá 1967  um drenginn Móglí sem elst upp meðal úlfa í frumskóginum. Þegar hættulegt tígrisdýr ógnar lífi hans reynir dýrafjölskyldan að sannfæra hann um að yfirgefa skóginn og setjast að meðal manna. Myndin er byggð á sögum Rudyards Kipling.</desc>
-  </programme>
-  <programme start="20261224175500 +0000" stop="20261224185000 +0000" channel="ruv.is">
-    <title>Útvarpsmessa</title>
-    <desc>
-
-</desc>
-  </programme>
-  <programme start="20261224185500 +0000" stop="20261224191000 +0000" channel="ruv.is">
-    <title>Nóttin var sú ágæt ein</title>
-    <desc>Helgi Skúlason les kvæðið og Sigríður Ella Magnúsdóttir syngur ásamt kór Öldutúnsskóla. Upptaka frá 1986.</desc>
-  </programme>
-  <programme start="20261224191000 +0000" stop="20261224205900 +0000" channel="ruv.is">
-    <title>Kraftaverk á 34. stræti</title>
-    <desc>Bandarísk jólamynd fyrir fjölskylduna frá 1994 um Susan, sex ára stúlku sem trúir ekki á jólasveininn. Dag einn hittir hún jólasvein í verslunarmiðstöð sem heldur því fram að hann sé ekta og þá breytist allt. Leikstjóri: Les Mayfield. Aðalhlutverk: Mara Wilson, Richard Attenborough, Elizabeth Perkins og Dylan McDermott.</desc>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220900 +0000" channel="ruv.is">
-    <title>Friður og fjölmenning í Fríkirkjunni í Reykjavík</title>
-    <desc>Hátíðleg stund tileinkuð fjölmenningu á jólum. Tónlist flytja Gunnar Gunnarsson, Jóel Pálsson, Ásgeir Ásgeirsson og Sigríður Thorlacius ásamt hljómsveitinni Möntru, Sönghópnum við Tjörnina og Barnakórnum við Tjörnina. Álfheiður Björgvinsdóttir stjórnar barnakórunum. Séra Hjörtur Magni Jóhannsson, forstöðumaður Fríkirkjunnar í Reykjavík, og séra Dagur Fannar Magnússon leiða hátíðarstundina. Einnig koma fram gestir annarra trúarhefða og flytja kveðjur, hugleiðingar og bænarorð í anda fjölmenningar. Dagskrárgerð: Eggert Gunnarsson. Framleiðsla: Fríkirkjan í Reykjavík.</desc>
-  </programme>
-  <programme start="20261224221000 +0000" stop="20261224230200 +0000" channel="ruv.is">
-    <title>Aftansöngur á aðfangadagskvöld</title>
-    <desc>Guðrún Karls Helgudóttir biskup Íslands prédikar og þjónar fyrir altari  í Kópavogskirkju ásamt sr. Sigurði Arnarsyni sóknarpresti, sr. Grétari Halldóri Gunnarssyni og Ástu Ágústsdóttur djákna Kópavogskirkju. Organisti og kórstjóri er Elísa Elíasdóttir. Stjórn upptöku: Helgi Jóhannesson.</desc>
-  </programme>
-  <programme start="20261224230800 +0000" stop="20261225010900 +0000" channel="ruv.is">
-    <title>Sagan af Pí</title>
-    <desc>Fjórföld Óskarsverðlaunamynd frá 2012 í leikstjórn Ang Lee. Ungur indverskur drengur lifir af sjávarháska og fer í ótrúlegan leiðangur á litum árabát samferða Bengal-tígrisdýri. Aðalhlutverk: Suraj Sharma, Irrfan Khan og Adil Hussain. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
-  </programme>
   <programme start="20261225073000 +0000" stop="20261225100400 +0000" channel="ruv.is">
     <title>KrakkaRÚV</title>
   </programme>
-  <programme start="20261225073100 +0000" stop="20261225075300 +0000" channel="ruv.is">
+  <programme start="20261225073000 +0000" stop="20261225075200 +0000" channel="ruv.is">
     <title>Teitur í jólaskapi</title>
     <desc>Það er aðfangadagur í leikskólanum hjá Teiti en vonskuveður verður til þess að Teitur og vinir hans komast ekki heim.
 
 Hvernig verða þessi jól?</desc>
   </programme>
-  <programme start="20261225075300 +0000" stop="20261225082300 +0000" channel="ruv.is">
+  <programme start="20261225075200 +0000" stop="20261225082200 +0000" channel="ruv.is">
     <title>Hrúturinn Hreinn: Björgun Teits</title>
     <desc>Hreinn og vinir hans leggjast í leiðangur til að útvega sér stærri jólasokka en öll plön fara á hliðina þegar Teitur týnist. Nú reynir á Hrein að bjarga Teiti frá því að verða jólapakki.</desc>
   </programme>
-  <programme start="20261225082300 +0000" stop="20261225082800 +0000" channel="ruv.is">
+  <programme start="20261225082200 +0000" stop="20261225082700 +0000" channel="ruv.is">
     <title>Rán - Rún</title>
     <desc>Rán er ung og hress stelpa sem styttir sér stundir með ímynduðu vinkonu sinni. En hún Rún virðist raunverulegri en flestir.</desc>
   </programme>
-  <programme start="20261225082800 +0000" stop="20261225083100 +0000" channel="ruv.is">
+  <programme start="20261225082700 +0000" stop="20261225083000 +0000" channel="ruv.is">
     <title>Sandkassinn</title>
     <desc>Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
   </programme>
-  <programme start="20261225083100 +0000" stop="20261225083600 +0000" channel="ruv.is">
+  <programme start="20261225083000 +0000" stop="20261225083500 +0000" channel="ruv.is">
     <title>Broddi og Oddlaug</title>
     <desc>Broddi og Oddlaug eru litlir broddgeltir, sem elska að fara út og kanna heiminn. Þau eru yfirleitt bestu vinir og skemmta sér saman í hinum ýmsu leikjum.</desc>
   </programme>
-  <programme start="20261225083600 +0000" stop="20261225084700 +0000" channel="ruv.is">
+  <programme start="20261225083500 +0000" stop="20261225084600 +0000" channel="ruv.is">
     <title>Björnis Brunabangsi II</title>
     <desc>Í þessari seríu fylgjumst við með hetjunni Björnis brunabangsa, sem elskar að keyra slökkviliðsbíl og slökkva elda. Á hverjum einasta degi leysir hann spennandi verkefni með hjálp frá samstarfsfólki sínu.</desc>
   </programme>
-  <programme start="20261225084700 +0000" stop="20261225085500 +0000" channel="ruv.is">
+  <programme start="20261225084600 +0000" stop="20261225085500 +0000" channel="ruv.is">
     <title>Loft og aðventan</title>
     <desc>Þær vinkonurnar Svana og Adda komast í jólaskap með því að útbúa góðgæti fyrir jólin.
 
 Öddu og Svönu leiðist alveg hrikalega, þangað til þær fá þá frábæru hugmynd að baka bollakökur.</desc>
   </programme>
-  <programme start="20261225085600 +0000" stop="20261225091900 +0000" channel="ruv.is">
+  <programme start="20261225085500 +0000" stop="20261225091900 +0000" channel="ruv.is">
     <title>Engin jól án Bassa</title>
     <desc>Íslensk fjölskyldu- og barnamynd í leikstjórn Guðnýjar Halldórsdóttur frá árinu 1998.</desc>
   </programme>
@@ -176,11 +48,11 @@ Hvernig verða þessi jól?</desc>
 
 Jólakötturinn stal öllu jóladótinu. Þorri og Þura eru miður sín og rifja upp hvað það er sem jólin snúast um í raun og veru.</desc>
   </programme>
-  <programme start="20261225093000 +0000" stop="20261225100300 +0000" channel="ruv.is">
+  <programme start="20261225093000 +0000" stop="20261225100400 +0000" channel="ruv.is">
     <title>Tulipop</title>
     <desc>Nýtt og töfrandi íslenskt ævinýri sem byggir á ævintýraheimnum Tulipop. Það eru vetrarsólstöður á Tulipop eyjunni, magnaðasta nótt ársins! Vinirnir Freddi, Gló, Búi og Maddý eru samkvæmt hefðinni búin að óska sér og bíða spennt eftir heimsókn og gjöfum frá Snjóku. En gjafirnar reynast furðulegar og vinirnir halda af stað í spennandi leiðangur til Skýjaborgar til að reyna að bjarga Vetrarhátíðinni!</desc>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225111500 +0000" channel="ruv.is">
+  <programme start="20261225100400 +0000" stop="20261225111900 +0000" channel="ruv.is">
     <title>Skógarlíf</title>
     <desc>Talsett teiknimynd frá 1967  um drenginn Móglí sem elst upp meðal úlfa í frumskóginum. Þegar hættulegt tígrisdýr ógnar lífi hans reynir dýrafjölskyldan að sannfæra hann um að yfirgefa skóginn og setjast að meðal manna. Myndin er byggð á sögum Rudyards Kipling.</desc>
   </programme>
@@ -191,7 +63,7 @@ Jólakötturinn stal öllu jóladótinu. Þorri og Þura eru miður sín og rifj
 
 Keppendur eru Guðrún Karls Helgudóttir, Oddur Bjarni Þorkelsson, Guðmundur Pálsson og Karl Sigurðsson.</desc>
   </programme>
-  <programme start="20261225122500 +0000" stop="20261225130700 +0000" channel="ruv.is">
+  <programme start="20261225122400 +0000" stop="20261225130700 +0000" channel="ruv.is">
     <title>Jól í lífi þjóðar</title>
     <desc>Heimildarmynd um jólahald Íslendinga. Fyrir jólin 2017 bauð RÚV öllum sem vildu að senda inn myndefni af sínum jólum, undirbúningi og hátíðarhöldum. Fjöldi fólks tók þátt og úr varð einlæg svipmynd af jólahaldi þjóðarinnar. Dagskrárgerð: Ásgrímur Sverrisson.</desc>
   </programme>
@@ -199,7 +71,7 @@ Keppendur eru Guðrún Karls Helgudóttir, Oddur Bjarni Þorkelsson, Guðmundur 
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261225133000 +0000" stop="20261225143900 +0000" channel="ruv.is">
+  <programme start="20261225133000 +0000" stop="20261225144000 +0000" channel="ruv.is">
     <title>Friður og fjölmenning í Fríkirkjunni í Reykjavík</title>
     <desc>Hátíðleg stund tileinkuð fjölmenningu á jólum. Tónlist flytja Gunnar Gunnarsson, Jóel Pálsson, Ásgeir Ásgeirsson og Sigríður Thorlacius ásamt hljómsveitinni Möntru, Sönghópnum við Tjörnina og Barnakórnum við Tjörnina. Álfheiður Björgvinsdóttir stjórnar barnakórunum. Séra Hjörtur Magni Jóhannsson, forstöðumaður Fríkirkjunnar í Reykjavík, og séra Dagur Fannar Magnússon leiða hátíðarstundina. Einnig koma fram gestir annarra trúarhefða og flytja kveðjur, hugleiðingar og bænarorð í anda fjölmenningar. Dagskrárgerð: Eggert Gunnarsson. Framleiðsla: Fríkirkjan í Reykjavík.</desc>
   </programme>
@@ -207,23 +79,23 @@ Keppendur eru Guðrún Karls Helgudóttir, Oddur Bjarni Þorkelsson, Guðmundur 
     <title>Velkominn Árni</title>
     <desc>Íslensk heimildarmynd frá 2022. Árni Jón Árnason er á 73. aldursári þegar hann kemst óvænt að því hver faðir hans kann að hafa verið. Við fylgjum Árna eftir í leit að svörum um uppruna sinn og kynnumst þroskasögu manns sem hefur ekki alltaf þorað að fylgja eftir draumum sínum. Myndin hlaut Einarinn, áhorfendaverðlaun Skjaldborgar 2022, hátíð íslenskra heimildakvikmynda. Framleiðsla: Allan Sigurðsson, Viktoría Hermannsdóttir og Sólmundur Hólm Sólmundarson</desc>
   </programme>
-  <programme start="20261225154500 +0000" stop="20261225163900 +0000" channel="ruv.is">
+  <programme start="20261225154500 +0000" stop="20261225164000 +0000" channel="ruv.is">
     <title>Veröld sem var</title>
     <desc>Þáttaröð í sex hlutum þar sem fjallað er um sameiginlegar minningar íslensku þjóðarinnar á léttan og nýstárlegan hátt. Umsjónarmennirnir Margrét Blöndal og Felix Bergsson leggjast í fullkomlega óvísindalega mannfræðirannsókn til að reyna að skilja íslensku þjóðina betur. Að þessu sinni skoða þau ýmsa þætti í íslensku mannlífi sem flestir þekkja. Dagskrárgerð: Ragnheiður Thorsteinsson.
 
 Sérstakur hátíðarþáttur í tilefni jóla þar sem Bergsson og Blöndal fara í minningarferðalag aftur til sjötta, sjöunda og áttunda áratugar síðustu aldar. Stórsveit Reykjavíkur kíkir í heimsókn og góðir gestir stíga á stokk með sveitinni. Umsjón: Felix Bergsson og Margrét Blöndal. Dagskrárgerð: Ragnheiður Thorsteinsson.</desc>
   </programme>
-  <programme start="20261225164000 +0000" stop="20261225164100 +0000" channel="ruv.is">
+  <programme start="20261225164000 +0000" stop="20261225164200 +0000" channel="ruv.is">
     <title>Perlur úr Kvikmyndasafni</title>
     <desc>Myndbrot frá Kvikmyndasafni Íslands.
 
 Myndbrot frá jólunum í kringum 1946-1947 þar sem Auður, dóttir Kjartans Ó. Bjarnasonar, sést opna jólagjafir sínar. Kjartan Ó. Bjarnason var frumkvöðull í íslenskri kvikmyndagerð. Hann starfaði bæði heima og erlendis og var fyrstur Íslendinga til að gera kvikmyndagerð að aðalstarfi. Hann sýndi kvikmyndir sínar á þúsundum sýninga á Norðurlöndum og víðar á ferlinum, sem spannaði þrjá áratugi.</desc>
   </programme>
-  <programme start="20261225164500 +0000" stop="20261225174600 +0000" channel="ruv.is">
+  <programme start="20261225164500 +0000" stop="20261225174700 +0000" channel="ruv.is">
     <title>Dúmbó</title>
     <desc>Talsett teiknimynd frá 1941. Dúmbó er ungur sirkusfíll sem er mikið strítt út af stórum eyrum sínum. Hann sækir styrk í vin sinn, litla mús, sem hjálpar honum að finna hæfileika sína og saman lenda þeir í miklum ævintýrum. Myndin er byggð á samnefndri sögu eftir Helen Aberson-Mayer og Harold Pearl.</desc>
   </programme>
-  <programme start="20261225175000 +0000" stop="20261225184600 +0000" channel="ruv.is">
+  <programme start="20261225174900 +0000" stop="20261225184600 +0000" channel="ruv.is">
     <title>Jólatónleikar Sinfóníuhljómsveitar Íslands</title>
     <desc>Hátíðlegir fjölskyldutónleikar fyrir börn á öllum aldri. Ungir hljóðfæraleikarar, ballettdansarar og kórar koma fram með hljómsveitinni og flytja sígildar jólaperlur ásamt einsöngvurunum Álfheiði Erlu Guðmundsdóttur, Jóhanni Kristinssyni og Kolbrúnu Völkudóttur. Kynnir er trúðurinn Barbara og um tónsprotann heldur Nicholas Swensen. Tónleikarnir eru túlkaðir á táknmál.</desc>
   </programme>
@@ -235,37 +107,37 @@ Myndbrot frá jólunum í kringum 1946-1947 þar sem Auður, dóttir Kjartans Ó
     <title>Fréttir</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261225192000 +0000" stop="20261225192500 +0000" channel="ruv.is">
+  <programme start="20261225192100 +0000" stop="20261225192600 +0000" channel="ruv.is">
     <title>Veður</title>
     <desc>Veðurfréttir.</desc>
   </programme>
-  <programme start="20261225192500 +0000" stop="20261225202000 +0000" channel="ruv.is">
+  <programme start="20261225192700 +0000" stop="20261225202100 +0000" channel="ruv.is">
     <title>Jólastundin okkar í 60 ár</title>
     <desc>Stundin okkar fagnar 60 ára afmæli með jólatónlistarveislu! Allt frá fyrsta þættinum á aðfangadag 1966 hefur Stundin okkar glatt kynslóðir Íslendinga. Þegar Agnes vekur óvænt Baldur, loðið og grænt skrímsli sem hefur sofið í 60 ár, hefst ævintýralegt ferðalag aftur í tímann. Í geymslu RÚV ferðast þau saman í gegnum sextíu ár þar sem gamlar minningar lifna við.</desc>
   </programme>
-  <programme start="20261225202000 +0000" stop="20261225202500 +0000" channel="ruv.is">
+  <programme start="20261225202100 +0000" stop="20261225202600 +0000" channel="ruv.is">
     <title>Ef ég nenni</title>
     <desc>Tónlistaratriði úr Vikunni með Gísla Marteini.
 
 Sigríður Thorlacius</desc>
   </programme>
-  <programme start="20261225202500 +0000" stop="20261225202700 +0000" channel="ruv.is">
+  <programme start="20261225202700 +0000" stop="20261225202900 +0000" channel="ruv.is">
     <title>Ómur jóla</title>
     <desc>Íslensk stuttmynd frá 2024 sem dregur upp svipmyndir úr lífi og samfélagi á Vestfjörðum yfir jólahátíðina. Í forgrunni er tíminn - hvernig hann líður, hvernig hann tengir fólk saman og fegurð augnabliksins í aðdraganda jóla. Leikstjóri: Rúnar Ingi Einarsson. Framleiðsla: Norður.</desc>
   </programme>
-  <programme start="20261225203500 +0000" stop="20261225214800 +0000" channel="ruv.is">
+  <programme start="20261225203500 +0000" stop="20261225214900 +0000" channel="ruv.is">
     <title>Tilverur</title>
     <desc>Íslensk kvikmynd frá 2023 í leikstjórn Ninnu Pálmadóttur. Bóndinn Gunnar er tilneyddur að flytja til borgarinnar þegar ríkið yfirtekur jörð hans til virkjunarframkvæmda. Kynni hans af blaðaburðardrengnum Ara umbreytir lífi þeirra beggja. Handrit: Rúnar Rúnarsson. Aðalhlutverk: Þröstur Leó Gunnarsson, Hermann Samúelsson og Anna Gunndís Guðmundsdóttir.</desc>
   </programme>
-  <programme start="20261225215000 +0000" stop="20261225215400 +0000" channel="ruv.is">
+  <programme start="20261225215000 +0000" stop="20261225215500 +0000" channel="ruv.is">
     <title>JÓL</title>
     <desc>Tónlistarmyndband við lagið JÓL eftir Sverri Guðjónsson með texta Hrafns Gunnlaugssonar og í útsetningu Huga Guðmundssonar.</desc>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261225234900 +0000" channel="ruv.is">
+  <programme start="20261225220100 +0000" stop="20261225235100 +0000" channel="ruv.is">
     <title>Leyndarlíf Walters Mittys</title>
     <desc>Bandarísk kvikmynd frá 2013 í leikstjórn Bens Stiller. Walter er hógvær og kjarklaus maður sem á það til að flýja hversdagsleikann í gegnum líflegt ímyndunarafl sitt. Þegar uppsagnir vofa yfir vinnustað hans neyðist hann til að stíga út fyrir þægindarammann og leggja í ævintýralegt ferðalag um heiminn. Aðalhlutverk: Ben Stiller, Kristen Wiig og Jon Daly. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
   </programme>
-  <programme start="20261225235000 +0000" stop="20261226013900 +0000" channel="ruv.is">
+  <programme start="20261225235200 +0000" stop="20261226014100 +0000" channel="ruv.is">
     <title>Morðið í Austurlandahraðlestinni</title>
     <desc>Bresk sakamálamynd frá 2017 byggð á samnefndri skáldsögu eftir Agöthu Christie. Belgíski rannsóknarlögreglumaðurinn Hercule Poirot er fenginn til að rannsaka dularfullt morð sem er framið um borð í lest og allir farþegar liggja undir grun. Aðalhlutverk: Kenneth Branagh, Penélope Cruz og Willem Dafoe. Leikstjóri: Kenneth Branagh. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
   </programme>
@@ -356,7 +228,7 @@ Eddi Strútapabbi, dulbúinn sem jólasveinn ætlar að færa börnum sínum gja
     <title>Dúmbó</title>
     <desc>Talsett teiknimynd frá 1941. Dúmbó er ungur sirkusfíll sem er mikið strítt út af stórum eyrum sínum. Hann sækir styrk í vin sinn, litla mús, sem hjálpar honum að finna hæfileika sína og saman lenda þeir í miklum ævintýrum. Myndin er byggð á samnefndri sögu eftir Helen Aberson-Mayer og Harold Pearl.</desc>
   </programme>
-  <programme start="20261226110500 +0000" stop="20261226120000 +0000" channel="ruv.is">
+  <programme start="20261226110500 +0000" stop="20261226115900 +0000" channel="ruv.is">
     <title>Jólastundin okkar í 60 ár</title>
     <desc>Stundin okkar fagnar 60 ára afmæli með jólatónlistarveislu! Allt frá fyrsta þættinum á aðfangadag 1966 hefur Stundin okkar glatt kynslóðir Íslendinga. Þegar Agnes vekur óvænt Baldur, loðið og grænt skrímsli sem hefur sofið í 60 ár, hefst ævintýralegt ferðalag aftur í tímann. Í geymslu RÚV ferðast þau saman í gegnum sextíu ár þar sem gamlar minningar lifna við.</desc>
   </programme>
@@ -1139,5 +1011,158 @@ Lag ársins er útnefnt og aðstandendur þess koma í spjall.</desc>
   <programme start="20261230232000 +0000" stop="20261231010100 +0000" channel="ruv.is">
     <title>Dýrið</title>
     <desc>Íslensk verðlaunakvikmynd frá 2021. Sauðfjárbændurnir María og Ingvar búa í fögrum en afskekktum dal og þegar dularfull vera fæðist á bóndabænum ákveða þau að halda henni og ala upp sem sitt eigið afkvæmi. Vonin um nýja fjölskyldu færir þeim mikla hamingju um stund en fljótlega taka óveðursský að hrannast upp yfir bænum. Leikstjóri: Valdimar Jóhannsson. Aðalhlutverk: Noomi Rapace, Hilmir Snær Guðnason og Björn Hlynur Haraldsson. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
+  </programme>
+  <programme start="20261231070000 +0000" stop="20261231100400 +0000" channel="ruv.is">
+    <title>KrakkaRÚV</title>
+  </programme>
+  <programme start="20261231070100 +0000" stop="20261231070400 +0000" channel="ruv.is">
+    <title>Bursti</title>
+    <desc>Bursti er forvitinn og þrjóskur broddgöltur sem býr þar sem litlir hlutir eru stórir.</desc>
+  </programme>
+  <programme start="20261231070400 +0000" stop="20261231072000 +0000" channel="ruv.is">
+    <title>Fílsi og litlu börnin</title>
+    <desc>Ný sería um hin vinsæla Fílsa. Í þessu þáttum fylgjumst við með Fílsa og litlu börnunum kynnast hinum ýmsu dýrum og leika sér saman.
+
+</desc>
+  </programme>
+  <programme start="20261231072100 +0000" stop="20261231073200 +0000" channel="ruv.is">
+    <title>Jójó &amp; amma</title>
+    <desc>Jojo er alveg að verða fimm ára. Hún er svo heppin að búa í nágrenni við ömmu sína. Saman bralla þær ýmislegt.
+
+</desc>
+  </programme>
+  <programme start="20261231073200 +0000" stop="20261231073700 +0000" channel="ruv.is">
+    <title>Rán - Rún</title>
+    <desc>Rán er ung og hress stelpa sem styttir sér stundir með ímynduðu vinkonu sinni. En hún Rún virðist raunverulegri en flestir.</desc>
+  </programme>
+  <programme start="20261231073700 +0000" stop="20261231074000 +0000" channel="ruv.is">
+    <title>Sandkassinn</title>
+    <desc>Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
+  </programme>
+  <programme start="20261231074000 +0000" stop="20261231074500 +0000" channel="ruv.is">
+    <title>Broddi og Oddlaug</title>
+    <desc>Broddi og Oddlaug eru litlir broddgeltir, sem elska að fara út og kanna heiminn. Þau eru yfirleitt bestu vinir og skemmta sér saman í hinum ýmsu leikjum.</desc>
+  </programme>
+  <programme start="20261231074500 +0000" stop="20261231075500 +0000" channel="ruv.is">
+    <title>Björnis Brunabangsi II</title>
+    <desc>Í þessari seríu fylgjumst við með hetjunni Björnis brunabangsa, sem elskar að keyra slökkviliðsbíl og slökkva elda. Á hverjum einasta degi leysir hann spennandi verkefni með hjálp frá samstarfsfólki sínu.
+
+</desc>
+  </programme>
+  <programme start="20261231075500 +0000" stop="20261231075700 +0000" channel="ruv.is">
+    <title>Ofurdýr í náttúrunni</title>
+    <desc>Ofurkraftar náttúrunnar lifna við! Sprenghlægileg og fróðleg þáttaröð fyrir krakka sem sýnir undur dýranna og hvers vegna við ættum að vernda heiminn þeirra.</desc>
+  </programme>
+  <programme start="20261231075800 +0000" stop="20261231080500 +0000" channel="ruv.is">
+    <title>Leynilundur</title>
+    <desc>Flóra er níu ára og finnur gat í limgerðinu úti í garði. Hún skríður í gegn og er skyndilega stödd í skóginum endalausa – galdraheimi þar sem allt getur gerst. Þar ráfa um skrítnar og stórkostlegar verur. Þær lenda í ýmiss konar vandræðum og enginn getur hjálpað þeim – nema kannski Flóra sjálf?</desc>
+  </programme>
+  <programme start="20261231080500 +0000" stop="20261231081600 +0000" channel="ruv.is">
+    <title>Töfratú</title>
+    <desc>Töfratú er fantasíuland dásamlegra álfa og hafmeyja þar sem raunveruleg viðfangsefni á borð við systkinaerjur, sanngirni og sjálfstraust eru könnuð nánar.</desc>
+  </programme>
+  <programme start="20261231081600 +0000" stop="20261231083700 +0000" channel="ruv.is">
+    <title>Sögur úr Andabæ</title>
+    <desc>Teiknimyndaþættir um moldríku öndina Jóakim aðalönd, seinheppna frænda hans, Andrés önd, og félaga þeirra í Andabæ.</desc>
+  </programme>
+  <programme start="20261231083800 +0000" stop="20261231090100 +0000" channel="ruv.is">
+    <title>Kúlugúbbarnir IV</title>
+    <desc>Krúttlegir teiknimyndaþættir um litla hafbúa sem eru saman í bekk og elska að syngja og dansa. Kennarinn þeirra er hress gullfiskur sem kennir þeim ýmislegt um lífið og tilveruna.</desc>
+  </programme>
+  <programme start="20261231090100 +0000" stop="20261231093500 +0000" channel="ruv.is">
+    <title>Birta og Bárður - Jólaævintýri Dickens</title>
+    <desc>Upptaka af Jólastundinni frá árinu 2004 þar sem Birta og Bárður flytja sína eigin útgáfu af hinu sígilda jólaævintýri, Jóladraumur eftir Charles Dickens.</desc>
+  </programme>
+  <programme start="20261231093400 +0000" stop="20261231100000 +0000" channel="ruv.is">
+    <title>Besti – einmana jólatréð</title>
+    <desc>Gurrý litla gróðursetur furufræ og ræktar sitt eigið jólatré sem hún kallar Besta. En þegar Besti hverfur óvænt af landareign afa hennar hefst sannkallað jólaævintýri! Með hjálp fjölskylduhundsins leggur Besti upp í ævintýralegt ferðalag á meðan Gurrý og afi hennar gera allt sem þau geta til að finna hann og koma honum heim í tæka tíð fyrir jólin. Hlýleg jólasaga um vináttu, von og töfra jólanna.</desc>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231111400 +0000" channel="ruv.is">
+    <title>Múmínálfarnir og halastjarnan</title>
+    <desc>Talsett teiknimynd um lífið í Múmíndal. Dag einn uppgötvar Múmínsnáðinn að eitthvað skrýtið hefur gerst í Múmíndal - allt er orðið grátt. Spekingarnir í dalnum fullyrða að halastjarna sé skýringin sem sé í þann mund að rekast á jörðina.</desc>
+  </programme>
+  <programme start="20261231111500 +0000" stop="20261231114000 +0000" channel="ruv.is">
+    <title>Ævar vísindamaður II</title>
+    <desc>Þáttaröð frá 2014 úr smiðju Ævars vísindamanns fyrir krakka á öllum aldri, stútfull af æsispennandi tilraunum og fróðleik.</desc>
+  </programme>
+  <programme start="20261231114000 +0000" stop="20261231115200 +0000" channel="ruv.is">
+    <title>Helga</title>
+    <desc>Íslensk mynd frá 2016 í leikstjórn Tinnu Hrafnsdóttur. Helga er nýfráskilin móðir á fertugsaldri sem neyðist til að horfast í augu við sjálfa sig og það sem mestu máli skiptir í lífinu þegar hún fer að rifja upp æskuminningar. Aðalhlutverk: Guðrún Eva Mínervudóttir, Viðja Dís Ísfeld Rögnvaldsdóttir og Margrét Helga Jóhannsdóttir.</desc>
+  </programme>
+  <programme start="20261231115500 +0000" stop="20261231122200 +0000" channel="ruv.is">
+    <title>Landinn</title>
+    <desc>Þáttur um mannlífið í landinu. Landinn leitar uppi skemmtilegt fólk í bæjum og sveitum og skoðar áhugaverða staði landshorna á milli. Ritstjóri er Gísli Einarsson. Aðrir umsjónarmenn: Edda Sif Pálsdóttir, Hafsteinn Vilhelmsson, Þórdís Claessen og Amanda Guðrún Bjarnadóttir. Dagskrárgerð: Jóhannes Jónsson, Björgvin Kolbeinsson, Benedikt Nikulás Anes Ketilsson, Adelina Antal og Hjalti Stefánsson.</desc>
+  </programme>
+  <programme start="20261231122500 +0000" stop="20261231125300 +0000" channel="ruv.is">
+    <title>Perlur sjónvarpsins</title>
+    <desc>Í safni sjónvarpsins er að finna efni allt frá stofnun þess en sjónvarpið hefur fylgt þjóðinni í sextíu ár. Helga Lára Þorsteinsdóttir og Viktoría Hermannsdóttir demba sér á kaf í safnkostinn og sýna þjóðinni valda gullmola. Áhugaverð, forvitnileg og óvenjuleg brot úr sjónvarpssögunni sem sum hafa nýlega verið gerð aðgengileg. Dagskrárgerð: Ragnheiður Thorsteinsson.
+
+Áramót eru tími uppgjörs og því eru gjarnan gerð skil í sjónvarpinu. Í þessum sérstaka áramótaþætti af Perlum sjónvarpsins skoða Helga Lára Þorsteinsdóttir og Viktoría Hermannsdóttir myndbrot úr safni sjónvarpsins sem tengjast áramótum.</desc>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231132000 +0000" channel="ruv.is">
+    <title>Fréttir</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261231132000 +0000" stop="20261231132500 +0000" channel="ruv.is">
+    <title>Veður</title>
+    <desc>Veðurfréttir.</desc>
+  </programme>
+  <programme start="20261231133000 +0000" stop="20261231141200 +0000" channel="ruv.is">
+    <title>Áramótamót Hljómskálans</title>
+    <desc>Sigtryggur Baldursson og félagar blása til áramótagleði þar sem valinkunnir tónlistarmenn kveðja árið sem er að líða með söng og hljóðfæraslætti. Þáttur frá 2012.</desc>
+  </programme>
+  <programme start="20261231141500 +0000" stop="20261231154500 +0000" channel="ruv.is">
+    <title>Vikan með Gísla Marteini</title>
+    <desc>Gísli Marteinn tekur á móti góðum gestum á föstudagskvöldum í vetur og fer með þeim yfir helstu atburði vikunnar í stjórnmálum, menningu og mannlífi. Persónur og leikendur koma í spjall og brakandi fersk tónlistaratriði koma landsmönnum í helgarstemninguna. Stjórn útsendingar: Ragnar Eyþórsson.</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231172800 +0000" channel="ruv.is">
+    <title>Nellý Rapp - Skrímslaspæjari</title>
+    <desc>Sænsk ævintýramynd frá 2020. Nellý er ung stúlka sem fer í sveitina til Hannibals frænda síns í haustfríinu. Hana fer fljótlega að gruna að frændinn sé ekki allur þar sem hann er séður. Þegar hún kemst að því að hann er skrímslaspæjari flækist hún í alls kyns ævintýri og þarf að glíma við drauga, vampírur og varúlfa. Myndin er talsett á íslensku. Leikstjóri: Amanda Adolfsson. Aðalhlutverk: Matilda Gross, Johan Rheborg og Marianne Mörck.</desc>
+  </programme>
+  <programme start="20261231173000 +0000" stop="20261231184400 +0000" channel="ruv.is">
+    <title>Pétur Pan</title>
+    <desc>Talsett teiknimynd frá 1953. Vanda og bræður hennar fylgja Pétri Pan, stráknum sem neitar að verða fullorðinn, inn í töfraveröld Hvergilands þar sem ógleymanleg ævintýri bíða þeirra.</desc>
+  </programme>
+  <programme start="20261231184500 +0000" stop="20261231191500 +0000" channel="ruv.is">
+    <title>Krakkaskaup 2026</title>
+    <desc>Skemmtiþáttur fyrir alla fjölskylduna þar sem unga kynslóðin gerir upp árið. Leikstjóri: Sturla Holm Skúlason.</desc>
+  </programme>
+  <programme start="20261231191500 +0000" stop="20261231194000 +0000" channel="ruv.is">
+    <title>Krakkafréttaannáll</title>
+    <desc>Fréttamenn KrakkaRÚV fara hér yfir það sem stóð upp úr á þessu eftirminnilega ári.
+
+Umsjónarmenn Krakkafrétta fara yfir fréttir ársins í sérstökum áramótaþætti. Hvað gæti farið úrskeiðis?</desc>
+  </programme>
+  <programme start="20261231194000 +0000" stop="20261231195600 +0000" channel="ruv.is">
+    <title>Miðstöðin - Lög ársins</title>
+    <desc>Lög ársins eru í sérstökum Miðstöðvarbúningi í ár. Siggi Gunnars fer yfir tónlistarárið 2026 ásamt góðum álitsgjöfum, þeim Andra Frey og Lovísu Rut frá Rás 2. Kynnt eru þau 10 lög sem tónlistarráð Rásar 2 telur vera lög ársins en tekið var tillit til fjölda þátta við gerð listans. Stjórn upptöku: Þórunn Guðjónsdóttir.</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231201500 +0000" channel="ruv.is">
+    <title>Ávarp forsætisráðherra</title>
+    <desc>Ávarp forsætisráðherra, Kristrúnar Frostadóttur. Ávarpið er táknmálstúlkað á RÚV 2.</desc>
+  </programme>
+  <programme start="20261231202000 +0000" stop="20261231210700 +0000" channel="ruv.is">
+    <title>Íþróttaannáll</title>
+    <desc>Íþróttafréttamenn RÚV fara yfir það sem bar hæst á íþróttaárinu.</desc>
+  </programme>
+  <programme start="20261231211500 +0000" stop="20261231222000 +0000" channel="ruv.is">
+    <title>Fréttaannáll</title>
+    <desc>Fréttastofa RÚV rifjar upp helstu fréttir ársins sem er að líða af innlendum og erlendum vettvangi. Dagskrárgerð: Birta Björnsdóttir, Hólmfríður Dagný Friðjónsdóttir og Jakob Halldórsson.</desc>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20261231232100 +0000" channel="ruv.is">
+    <title>Áramótaskaup</title>
+    <desc>Ómissandi endapunktur sjónvarpsársins. Einvalalið leikara og skemmtikrafta rýnir í fréttir, viðburði og uppákomur ársins. Handritshöfundar eru Kristín Þóra Haraldsdóttir, Mikael Kaaber, Ólafur Ásgeirsson, Snjólaug Lúðvíksdóttir og Sverrir Þór Sverrisson. Leikstjórn: Allan Sigurðsson og Hannes Þór Arason. Framleiðsla: Atlavík.</desc>
+  </programme>
+  <programme start="20261231233000 +0000" stop="20270101000500 +0000" channel="ruv.is">
+    <title>Kveðja frá Ríkisútvarpinu</title>
+    <desc>Kveðja frá Ríkisútvarpinu.</desc>
+  </programme>
+  <programme start="20270101001000 +0000" stop="20270101010000 +0000" channel="ruv.is">
+    <title>Tónlistarannáll</title>
+    <desc>Samantekt á tónlistarupptökum RÚV frá árinu sem er að líða. Meiri tónlist, minna mas, gleðilegt ár!</desc>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101040000 +0000" channel="ruv.is">
+    <title>Tónaflóð á nýársnótt</title>
+    <desc>Tónlistarþáttur með úrvali af íslenskri tónlist sem RÚV hefur tekið upp og sýnt á undanförnum árum. Sýnd verða meðal annars brot úr Tónaflóði á Menningarnótt og Tónaflóði um landið.</desc>
   </programme>
 </tv>

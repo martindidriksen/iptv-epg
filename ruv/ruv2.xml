@@ -3,14 +3,6 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261224130000 +0000" stop="20261224132700 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261224221000 +0000" stop="20261224230000 +0000" channel="ruv2.is">
-    <title>Aftansöngur á aðfangadagskvöld (með táknmálstúlkun)</title>
-    <desc>Guðrún Karls Helgudóttir biskup Íslands prédikar og þjónar fyrir altari  í Kópavogskirkju ásamt sr. Sigurði Arnarsyni sóknarpresti, sr. Grétari Halldóri Gunnarssyni og Ástu Ágústsdóttur djákna Kópavogskirkju. Organisti og kórstjóri er Elísa Elíasdóttir. Stjórn upptöku: Helgi Jóhannesson.</desc>
-  </programme>
   <programme start="20261225144000 +0000" stop="20261225154200 +0000" channel="ruv2.is">
     <title>Velkominn Árni (with English subtitles)</title>
     <desc>A documentary about 73 year-old Árni Jón Árnason who unexpectedly learns about the potential identity of his father. We follow him as he embarks on a journey to find answers about his family and origin. Producers: Allan Sigurðsson, Viktoría Hermannsdóttir and Sólmundur Hólm Sólmundarson.</desc>
@@ -19,7 +11,7 @@
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261225204000 +0000" stop="20261225215300 +0000" channel="ruv2.is">
+  <programme start="20261225203600 +0000" stop="20261225215000 +0000" channel="ruv2.is">
     <title>Tilverur (with English subtitles)</title>
     <desc>An Icelandic film directed by Ninna Pálmadóttir. Farmer Gunnar is forced to move to the city when the state expropriates his land for a hydropower project. His acquaintance with paperboy Ari transforms both of their lives. Screenplay: Rúnar Rúnarsson. Starring: Þröstur Leó Gunnarsson, Hermann Samúelsson, and Anna Gunndís Guðmundsdóttir.</desc>
   </programme>
@@ -54,5 +46,17 @@
   <programme start="20261230232000 +0000" stop="20261231005000 +0000" channel="ruv2.is">
     <title>Dýrið (with English subtitles)</title>
     <desc>Icelandic, award-winning drama from 2021. Ingvar and María discover a mysterious newborn on their farm in Iceland. The unexpected prospect of family life brings them muhc joy, for a while. Director: Valdimar Jóhannsson. Main cast: Noomi Rapace, Hilmir Snær Guðnason and Björn Hlynur Haraldsson. Not suitable for children under 12 years.</desc>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231132000 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231201500 +0000" channel="ruv2.is">
+    <title>Ávarp forsætisráðherra (með táknmálstúlkun)</title>
+    <desc>Ávarp forsætisráðherra, Kristrúnar Frostadóttur. Ávarpið er táknmálstúlkað á RÚV 2.</desc>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20261231232000 +0000" channel="ruv2.is">
+    <title>Áramótaskaup (with English subtitles)</title>
+    <desc>Iceland's iconic end-of-year comedy show. Some of the country's most talented comedy writers and actors delve into the year's biggest events. This year's writers are: Kristín Þóra Haraldsdóttir, Mikael Kaaber, Ólafur Ásgeirsson, Snjólaug Lúðvíksdóttir and Sverrir Þór Sverrisson. Directors: Allan Sigurðsson and Hannes Þór Arason. Producer: Atlavík. Áramótaskaup is shown in Icelandic on RÚV, and at the same time on RÚV 2 with English subtitles.</desc>
   </programme>
 </tv>
