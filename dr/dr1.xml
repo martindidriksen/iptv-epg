@@ -3,38 +3,4 @@
   <channel id="dr1.dk">
     <display-name>DR1</display-name>
   </channel>
-  <programme start="20261225223000 +0000" stop="20261226001500 +0000" channel="dr1.dk">
-    <title>Marry Me</title>
-    <desc>Amerikansk romantisk komedie fra 2022.
-Sangstjernen Kat er kæreste med successangeren Bastian. Det sexede kendispar skal giftes, og det skal ske foran et publikum bestående af deres fans. Den fraskilte matematiklærer Charlie er blevet slæbt med til koncerten af sin datter. Få minutter før brylluppet opdager Kat, at Bastian har haft en affære. Spontant vælger hun i stedet at gifte sig med Charlie. Hvordan skal det gå det umage par?
-Medvirkende: Jennifer Lopez, Owen Wilson, Maluma m.fl.
-Instruktion: Kat Coiro.</desc>
-  </programme>
-  <programme start="20261226001500 +0000" stop="20261226021000 +0000" channel="dr1.dk">
-    <title>Det' indviklet</title>
-    <desc>Amerikansk romantisk komedie fra 2009.
-(It's Complicated)
-Jane er fraskilt og mor til tre voksne børn. Hun står på god fod med sin eksmand, Jake, men efter et fugtigt møde i en hotelbar bliver deres forhold mere end blot venskabeligt. Pludselig har Jane en affære med sin eksmand. Som nu er gift med en anden kvinde. En kompliceret situation, og den bliver ikke mindre indviklet, da den charmerende arkitekt Adam går hen og falder for Jane.
-Medvirkende: Meryl Streep, Alec Baldwin, Steve Martin m.fl.
-Instruktion: Nancy Meyers.</desc>
-  </programme>
-  <programme start="20261226021000 +0000" stop="20261226034000 +0000" channel="dr1.dk">
-    <title>Kriminalkommissær Barnaby (119)</title>
-    <desc>Engelsk krimiserie fra 2018.
-(Midsomer Murders)
-"Død mands hånd".
-Der er tegneseriefestival, og landsbyen myldrer med udklædte gæster. Ikke alle i den lille by elsker dog tilsyneladende tegneserier. Nogen bryder i hvert fald ind i festivalarrangørens hus og sætter ild til en stak efterspurgte seriehæfter. Det starter som en af Barnabys mere fredelige sager - indtil der også bliver begået et mord.</desc>
-    <episode-num system="xmltv_ns">19.2.0</episode-num>
-  </programme>
-  <programme start="20261226034000 +0000" stop="20261226043000 +0000" channel="dr1.dk">
-    <title>Under sydens sol (3:3)</title>
-    <desc>Fransk naturserie fra 2022.
-(The Peninsula: Iberias Wild Tales)
-Den Iberiske Halvø er omgivet af vand på alle sider undtagen én. Mod øst ligger Middelhavet. Mod vest Atlanterhavet. Derfor er de iberiske farvande fyldt med fantastiske livsformer. Den over 3000 km lange iberiske kystlinje er halvøens mest dynamiske habitat - fra de forrevne klipper til de endeløse strande. Her i Europas sidste landstrækning før det store Atlanterhav udfylder alle en rolle i økosystemet, lige fra de mindste organismer til de største.</desc>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226044000 +0000" channel="dr1.dk">
-    <title>Udsendelsesophør</title>
-    <desc>.</desc>
-  </programme>
 </tv>

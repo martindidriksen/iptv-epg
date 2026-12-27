@@ -3,14 +3,6 @@
   <channel id="ruv2.is">
     <display-name>RÚV 2</display-name>
   </channel>
-  <programme start="20261226190000 +0000" stop="20261226192000 +0000" channel="ruv2.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261226225500 +0000" stop="20261227005100 +0000" channel="ruv2.is">
-    <title>Touch (with English subtitles)</title>
-    <desc>Kristófer, a seventy-year-old widower in retirement, sets out on a journey across half the globe in the midst of a pandemic, hoping to uncover the truth about the fate of his girlfriend, who disappeared from London fifty years earlier. The film is based on a novel by Ólafur Jóhann Ólafsson. Director: Baltasar Kormákur. Starring: Egill Ólafsson, Kōki, Pálmi Kormákur Baltasarsson, and Masahiro Motoki.</desc>
-  </programme>
   <programme start="20261227190000 +0000" stop="20261227192000 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
@@ -94,5 +86,9 @@
   <programme start="20270101210500 +0000" stop="20270101224700 +0000" channel="ruv2.is">
     <title>Eldarnir (with English subtitles)</title>
     <desc>An Icelandic film based on a novel by Sigríður Hagalín Björnsdóttir. Anna Arnardóttir, Iceland's top volcanologist, faces two disasters at once: a volcanic eruption that threatens the safety of the capital city and a love affair that could destroy her marriage. Director: Ugla Hauksdóttir. Starring: Vigdís Hrefna Pálsdóttir, Pilou Asbæk and Jóhann G. Jóhannsson.</desc>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102192000 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
 </tv>
