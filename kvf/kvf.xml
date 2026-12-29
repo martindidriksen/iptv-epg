@@ -3,56 +3,6 @@
   <channel id="kvf.fo">
     <display-name>KVF</display-name>
   </channel>
-  <programme start="20261228170000 " stop="20261228171900 " channel="kvf.fo">
-    <title>Dreymurin um eitt hondbóltslív</title>
-    <sub-title>- føroyskur barnadokumentarur, endurs. frá 2022</sub-title>
-    <desc>Í Føroyum íðka 2.200 fólk hondbólt, og alsamt fleiri spælarar fara uttanlands at royna hondbóltseydnuna. Tveir teirra eru tann 19 ára gamla, Rakul Wardum, og tann 16 ára gamli, Óli Mittún. Rakul fór longu sum 16 ára gomul niður á Skanderborg Elite Håndboldakademi og spælir nú við Ajax í Keypmannahavn, og Óli Mittún skrivaði í mars í ár undir sáttmála við svenska meistaraliðið, Sävehoff. Í sendingini greiða tey frá sínum dreymum um framtíðina og umrøða eisini tann longsul, sum kann gera um seg, tá ungfólk flyta burtur. Uni Arge leggur til rættis og Mathias Dimon Næs setti saman.</desc>
-  </programme>
-  <programme start="20261228171900 " stop="20261228172600 " channel="kvf.fo">
-    <title>Sára og Dunna - jól</title>
-  </programme>
-  <programme start="20261228172600 " stop="20261228173000 " channel="kvf.fo">
-    <title>Grísa Peppa - jól</title>
-    <sub-title>- barnasending við føroyskari talu</sub-title>
-  </programme>
-  <programme start="20261228173000 " stop="20261228180000 " channel="kvf.fo">
-    <title>Emil 5 - jól</title>
-    <sub-title>- svensk barnarøð við føroyskari talu</sub-title>
-    <desc>Heystið er komið og longu um trý tíðina noyðast tey á Kattholti at tendra. Tey vaksnu spinna, karða  og binda, og børnini spæla. Berjameya fortelur søgur um varúlvar og annað óhugnaligt. Morgunin eftir fer Emil at gera eina varúlvagrøv og fær Alfred at hjálpa sær. Brátt líður ímóti jólum, og Emil verður sendur á fátækrahúsið við jólamati. Har ræður Grussan, og hon er ikki tespilig.</desc>
-  </programme>
-  <programme start="20261228180000 " stop="20261228182500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-  </programme>
-  <programme start="20261228182500 " stop="20261228183000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261228183000 " stop="20261228191000 " channel="kvf.fo">
-    <title>Sjáldsamir danir</title>
-    <sub-title>- donsk sendirøð frá 2026 (3)</sub-title>
-    <desc>Mille fyllir 13 ár og gleðir seg at halda dagin. Og Walther hevur eisini nakað at gleða seg til. Upprunaheiti: De sjældne danskere Framl.ár: 2026 Programkategori: Dokumentar</desc>
-  </programme>
-  <programme start="20261228191000 " stop="20261228201000 " channel="kvf.fo">
-    <title>Team Pølsa</title>
-    <sub-title>- norsk sending (1:6)</sub-title>
-    <desc>Liðið hittist og byrjar longu ferðina at gerast skíðskjúttar.  Øystein fær avbjóðingar, sum hann frammanundan ikki hevði ímyndað sær. Sesong 2.</desc>
-  </programme>
-  <programme start="20261228201000 " stop="20261228204000 " channel="kvf.fo">
-    <title>Ongantíð aftur klædnakreppa</title>
-    <sub-title>- klædnakreppa hevur ongan aldur (7:7) donsk røð frá 2025</sub-title>
-    <desc>Skápið er á tremur við klæðum hjá 63-ára gomlu Joan Sund Christensen, og hon elskar at fylla meira inn í skápið, men hon hevur onki at fara í kortini. Sjálvsálitið er minkað við aldrinum, og hon er farin at ivast: Hvat kann man fara í, tá ið man ikki er heilt ung longur? Kunnu serfrøðingarnir Julie Blichfeld og Andrés Artiles Jerrik hjálpa Joan at finna klædnagleðina aftur og ein  nýggjan stíl til hennara.</desc>
-  </programme>
-  <programme start="20261228204000 " stop="20261228213000 " channel="kvf.fo">
-    <title>Jørn Hjorting - seinasta orðið</title>
-    <sub-title>- danskt dokumentar frá 2026</sub-title>
-    <desc>27. november 2026 andaðist útvarps- og sjónvarpsverturin Jørn Hjorting. Hann var serliga kendur og væl dámdur fyri øll árini sum vertur á útvarpssendingini ´De ringer, vi spiller´. Áðrenn hann doyði, tosaði Jørn Hjorting við Mikael Bertelsen um lív sítt. Upprunaheiti: Det sidste ord Framl. ár: 2026 Programkategori: Dokumentar</desc>
-  </programme>
-  <programme start="20261228213000 " stop="20261228215500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-    <sub-title>- við teksti</sub-title>
-  </programme>
-  <programme start="20261228215500 " stop="20261229170500 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
   <programme start="20261229170500 " stop="20261229171500 " channel="kvf.fo">
     <title>Pingu á jólum</title>
   </programme>
@@ -73,16 +23,21 @@
   <programme start="20261229184000 " stop="20261229192000 " channel="kvf.fo">
     <title>Gekkur</title>
   </programme>
-  <programme start="20261229192000 " stop="20261229212000 " channel="kvf.fo">
+  <programme start="20261229192000 " stop="20261229201000 " channel="kvf.fo">
+    <title>Upp á gólv</title>
+    <sub-title>- føroyskur dansur</sub-title>
+    <desc>Annað jólakvøld fara vit upp á gólv við dansifeløgunum í Sandoynni, Leikum Fagurt og Stígum Fast. Kathrina Hansen skipar Lorvíks Páll, Alda Hjørdisardóttir Egholm skipar Herr Sinklar, og Svanna Olsen skipar Ridder herr Trillemand. Upptøkurnar vóru gjørdar í Eiriksgarði í Dali í september 2026.</desc>
+  </programme>
+  <programme start="20261229201000 " stop="20261229221000 " channel="kvf.fo">
     <title>Størstu løturnar</title>
     <sub-title>- árið, ið fór, do. sending</sub-title>
     <desc>Rasmus Tantholdt bjóðar vælkomin til hesa løtuna, har hann saman við øðrum hyggur aftur á eitt hendingarríkt 2026. Sendingin bjóðar, sum altíð, óvæntaðar hendingar, stórar kenslur, tónleik og høvuðspersónar úr árinum, ið fór. Tónleikarar eru: Tobias Rahim, TV-2, Medina, The Minds of 99 og fleiri. Upprunaheiti: De største øjeblikke 2026 Vertur: Rasmus Tantholdt Framleiðsluár: 2026 Framleiðsla: TV 2 DANMARK Sendingakategori: Undirhald</desc>
   </programme>
-  <programme start="20261229212000 " stop="20261229214500 " channel="kvf.fo">
+  <programme start="20261229221000 " stop="20261229223500 " channel="kvf.fo">
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20261229214500 " stop="20261230170500 " channel="kvf.fo">
+  <programme start="20261229223500 " stop="20261230170500 " channel="kvf.fo">
     <title>Veðrið</title>
   </programme>
   <programme start="20261230170500 " stop="20261230173000 " channel="kvf.fo">
@@ -103,12 +58,12 @@
   </programme>
   <programme start="20261230180000 " stop="20261230184000 " channel="kvf.fo">
     <title>Til gaman og álvara</title>
-    <sub-title>- fyrri partur</sub-title>
+    <sub-title>- fyrri partur, endurs. frá 10. des.</sub-title>
     <desc>Sjónleikarhúsið í Havn hevur nú hundrað ár á baki. Húsið hevur eina ríka søgu. Í mong ár var tað landsins fremsti mentanardepil. Her var sjónleikur, dansur og biografur. Í tveimum sendingum fáa vit søguna um fjølbroytta virksemið í Sjónleikarhúsinum seinastu hundrað árini. Suni Merkistein og Hans Petur Hansen leggja til rættis. Tað hava verið framfýsin fólk í Havnar Sjónleikarfelag, sum fyri stívari øld síðan fingu í lag at byggja so stásiligan skála sum Sjónleikarhúsið. Hundrað ára gamla húsið stendur framvegis uppi sum prýðiligur varði yvir býarins mentanarsøgu. Sjónleikurin rúgvar rímiligt væl upp í virkseminum og søguni í húsinum, men so er tað dansurin. Farið hevur verið upp á gólv í Sjónleikarhúsinum longu frá fyrstu árum, og enski dansurin var annar táttur. Í 30-árunum gjørdist Goggan fast húsaorkestur í Sjónleikarhúsinum, og heilt fram í 60-árini gingu fólk í Goggudans. Havnar Sjónleikarfelag var virkið og livandi felag longu frá tí, at húsið var tikið í brúk. Menn sum Kristin í Geil, Wenningsted Jacobsen, Hans Andrias Djurhuus, William Heinesen og Jacob Olsen (Zahle) taldust millum eldsálirnar í felagnum fyrstu árini. Stígur kom í undir krígnum, tí bretar hersettu Sjónleikarhúsið. Uppgongutíðir eru eftir kríggið. Biografur verður nýggj inntøkukelda frá 1948, og leiðslan setur seg fyri stórum og spennandi leikverkum í 50-árunum. Hans Andrias Djurhuus og Jacob Zahle Olsen eru ídnir og framskygdir formenn í meira enn tretivu ár, báðir røkja formanssessin í Havnar Sjónleikarfelag til sín doyggjandi dag. Lagt til rættis: Suni Merkistein og Hans Petur Hansen</desc>
   </programme>
   <programme start="20261230184000 " stop="20261230193000 " channel="kvf.fo">
     <title>Til gaman og álvara</title>
-    <sub-title>- seinni partur</sub-title>
+    <sub-title>- seinni partur, endurs. frá 17. des.</sub-title>
     <desc>Sjónleikarhúsið í Havn hevur nú hundrað ár á baki. Húsið hevur eina ríka søgu. Í mong ár var tað landsins fremsti mentanardepil. Her var sjónleikur, dansur og biografur. Í tveimum sendingum fáa vit søguna um fjølbroytta virksemið í Sjónleikarhúsinum seinastu hundrað árini. Suni Merkistein og Hans Petur Hansen leggja til rættis. 1960- og 70-árini munnu vera tey ríkastu hjá Havnar Sjónleikarfelag. Tá Eyðun Johannessen í 1960 kemur heim sum nýútbúgvin sjónleikari, og fer undir leikaraskeið í Havnar Sjónleikarfelag, hendir stór broyting. Ein riðil av ungum, gávaðum sjónleikarum kemur nú í ljósmála. Havnar Sjónleikarfelag hevur helst ongantíð verið betri fyri við fólki enn hesi árini. Í nýggja loftmiðlinum Útvarpi Føroya koma hesi fólkini út í hvørja stovu í landinum sum tey, ið lesa upp framhaldssøgur, spæla útvarpsleikir, skipa fyri barnasendingum ella undirhalda við skemti og sangi í V4-sendingum. Næstan øll í hesum gávaða hópi hava røtur í Havnar Sjónleikarfelag. Á palli í Sjónleikarhúsinum spæla tey í minsta lagi tveir leikir um árið. Eyðun Johannessen stjórnar øllum leikunum. Hann gongur nýggjar leiðir og syrgir fyri, at føroyingar fáa bæði modernaðan og klassiskan dramatikk á føroyskum hesi árini. Aftrat regluligu leikframførslunum hjá Havnar Sjónleikarfelag eru eisini allar tær hugfloygdu studentakabarettirnar á ólavsøku fastur táttur í húsinum. Og dansurin gongur ikki minni væl enn sjónleikurin. Faroe Boys troka næstan av Gogguna sum best umtókta húsaorkestur í 60-unum. Og so var tað eisini biografurin - Leikhús Bio - sum Pauli Olsen í drúgt áramál stjórnaði, og sum eisini dró fólk at hesum húsunum, sum anda av søgu og mentan. Lagt til rættis: Suni Merkistein og Hans Petur Hansen</desc>
   </programme>
   <programme start="20261230193000 " stop="20261230204000 " channel="kvf.fo">
@@ -240,20 +195,25 @@
     <sub-title>- føroyskt skemt og matgerð - endurs. frá nýggjársaftan</sub-title>
     <desc>Hesa ferð royna teir at friturusteikja lodnu og gera rituwrap. Eitt heilt krov verður útbeinað og sous vitað, og so skulu teir brúka ein tálgasperil til dessertina. Lagt til rættis hava Tróndur Vatnhamar og Kári Sólstein og Jónfinn Stenberg.</desc>
   </programme>
-  <programme start="20270102191500 " stop="20270102201000 " channel="kvf.fo">
+  <programme start="20270102191500 " stop="20270102200000 " channel="kvf.fo">
+    <title>Upp á gólv</title>
+    <sub-title>- føroyskur dansur</sub-title>
+    <desc>Nýggjárskvøld fara vit upp á gólv við dansifeløgunum í Sandoynni, Leikum Fagurt og Stígum Fast. Hendrik Egholm skipar Leivs kvæði, Helga Hilmarsdóttir skipar Santa Jákups ríma, og Tormóð Nielsen skipar Engang det sig nu hændte. Upptøkurnar vóru gjørdar í Eiriksgarði í Dali í september 2026. Vanligt hevur verið at dansað í Dali nýggjársdag og -kvøld.</desc>
+  </programme>
+  <programme start="20270102200000 " stop="20270102210500 " channel="kvf.fo">
+    <title>Bønir &amp; illbønir</title>
+    <sub-title>- dokumentariskur dokumentarfilmur við Silvurdrongi, frá nýggjársd.</sub-title>
+    <desc>Talan er um eina samframleiðslu millum KVF og Silvurdrong, sum hava upptikið og klipt filmin á sumri 2026. Filmurin granskar føroyska mentan gjøgnum eyguni á tveimum ferðandi, sum hava skrivað seg upp til eitt gátuført tiltak í Havn, har tey fáa eina uppliving, ið tey seint gloyma. Søgan verður miðlað við inniligari frásøgurødd, sum tekur støði í tónalagnum hjá Williami Heinesen og spælir við hansara frásagnarstíl í einum samtíðarligum høpi. Trygvi Danielsen er framleiðari, leikstjóri, frásøgurødd, handritshøvundur og ein av høvuðspersónunum í filminum. Símun Waag er høvuðsfotografur, Gorm Just er klippari, Finnur Hansen ljóðblandar tónleikin, Peter Storm Wich ljóðblandar partar av filminum, og Rúni Friis Kjær litviðger myndirnar.</desc>
+  </programme>
+  <programme start="20270102210500 " stop="20270102220500 " channel="kvf.fo">
     <title>Klivin</title>
     <sub-title>- donsk undirhaldsrøð frá 2026 (2)</sub-title>
     <desc>Klivarnir lata upp í Rebild Bakker, har fleiri gulir stólar skapa ruðuleika, og serliga ein luttakari verður vónbrotin. Tey skulu gera sleingibyrsu í liðum, og summi gera alt fyri at vinna. Upprunaheiti: Boksen Framl.ár: 2026 Programkategori: Underholdning</desc>
   </programme>
-  <programme start="20270102201000 " stop="20270102214500 " channel="kvf.fo">
+  <programme start="20270102220500 " stop="20270103070000 " channel="kvf.fo">
     <title>Ezra</title>
     <sub-title>- amr. filmur frá 2023, óhóskandi fyri smábørn</sub-title>
     <desc>Max (Bobby Cannavale), skemtari, fær fólk at flenna, men hevur trupult við at fáa skil á lívi sínum. Hann býr saman við pápa sínum, Stan (Robert De Niro), og stríðist við at finna út av tí við fyrrverandi konuni, Jenna (Rose Byrne), um sonin Ezra (William Fitzgerald), ið er autistur. Tá ið tey skulu taka stórar avgerðir um framtíðina hjá soninum, fer Max við soninum at ferðast tvørtur um USA. Tað ber ikki til at siga nakað um túrin frammanundan, men hann førur teir tættari hvørjum øðrum - og broytir lív teirra. Upprunaheiti: Ezra Framl. ár: 2023 Sendingakategori: Filmur</desc>
-  </programme>
-  <programme start="20270102214500 " stop="20270103070000 " channel="kvf.fo">
-    <title>Bønir &amp; illbønir</title>
-    <sub-title>- dokumentariskur dokumentarfilmur við Silvurdrongi, frá nýggjársd.</sub-title>
-    <desc>Talan er um eina samframleiðslu millum KVF og Silvurdrong, sum hava upptikið og klipt filmin á sumri 2026. Filmurin granskar føroyska mentan gjøgnum eyguni á tveimum ferðandi, sum hava skrivað seg upp til eitt gátuført tiltak í Havn, har tey fáa eina uppliving, ið tey seint gloyma. Søgan verður miðlað við inniligari frásøgurødd, sum tekur støði í tónalagnum hjá Williami Heinesen og spælir við hansara frásagnarstíl í einum samtíðarligum høpi. Trygvi Danielsen er framleiðari, leikstjóri, frásøgurødd, handritshøvundur og ein av høvuðspersónunum í filminum. Símun Waag er høvuðsfotografur, Gorm Just er klippari, Finnur Hansen ljóðblandar tónleikin, Peter Storm Wich ljóðblandar partar av filminum, og Rúni Friis Kjær litviðger myndirnar.</desc>
   </programme>
   <programme start="20270103070000 " stop="20270103070500 " channel="kvf.fo">
     <title>Grísa Peppa - jól</title>
@@ -320,9 +280,51 @@
     <sub-title>- føroyskur dokumentarur, frá 2. jólad.</sub-title>
     <desc>Betesdakórið varð stovnað 1. oktober í 1926, níggju ár eftir at fyrsta Betesda varð bygt, við 23 sangarum. Í oktobur 2026 hevði kórið verið virkið uttan steðg í 100 ár. Tað er elsta kór í Føroyum við áhaldandi virksemi. Í sendingini eru vit til hártíðardagin og fáa søguna um kórið. Lagt til rættis: Kári Sólstein</desc>
   </programme>
-  <programme start="20270103201500 " stop="20270103211500 " channel="kvf.fo">
+  <programme start="20270103201500 " stop="20270104171500 " channel="kvf.fo">
     <title>Syngið við  á Toftum</title>
     <sub-title>- frá gamlaárskv.</sub-title>
     <desc>Væl umtókta og siðbundna sendingin ?Syngið við? verður aftur á skránni í Sjónvarpinum hetta nýggjárið. Vit ferðast kring landið, og hesaferð fara vit at syngja saman við toftafólki. Á skránni eru, sum vanligt, nógvir kendir og væl dámdir felagssangir, og vit fáa eisini nakrar spennandi lokalar søgur frá góðum frásøgufólkum. ?Syngið við á Toftum? verður víst í Sjónvarpinum beint eftir, at klokkan á midnátt hevur ringt nýggja árið inn. Tórður Mikkelsen leggur til rættis.</desc>
+  </programme>
+  <programme start="20270104171500 " stop="20270104173000 " channel="kvf.fo">
+    <title>Les Vimús</title>
+    <sub-title>- eta gras</sub-title>
+    <desc>Inni í holuni hjá Vimúsi eru nógvar bøkur, ja eitt heilt músabókasavn. Vimúsi dámar væl at lesa søgur, siga frá søgum og eisini at lurta eftir søgum. Og tí tímir Vimús væl at fáa vitjan. Ein søguvitjan er altíð góð. Ein søguvitjan er soleiðis, at ein lesur søgu og hin lurtar.</desc>
+  </programme>
+  <programme start="20270104173000 " stop="20270104174700 " channel="kvf.fo">
+    <title>Smábørn</title>
+    <sub-title>- barnasending við føroyskari talu (1:7)</sub-title>
+    <desc>Smábørn er røð við føroyskari talu til tey allar smæstu. Kom við!</desc>
+  </programme>
+  <programme start="20270104174700 " stop="20270104180000 " channel="kvf.fo">
+    <title>Sára og Dunna</title>
+    <sub-title>- barnasending við føroyskari talu (8:40)</sub-title>
+  </programme>
+  <programme start="20270104180000 " stop="20270104182500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+  </programme>
+  <programme start="20270104182500 " stop="20270104183000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20270104183000 " stop="20270104192500 " channel="kvf.fo">
+    <title>Team Pølsa</title>
+    <sub-title>- norsk sending (2:6)</sub-title>
+    <desc>Liðið skal ganga skíðskjóting fyrstu ferð, og avbjóðingarnar eru nógvar. Sesong 2.</desc>
+  </programme>
+  <programme start="20270104192500 " stop="20270104200500 " channel="kvf.fo">
+    <title>Sjáldsamir danir</title>
+    <sub-title>- donsk sendirøð frá 2026 (4)</sub-title>
+    <desc>Emma og Niels eru farin til sveis í vónini um, at ein heilt serlig venjing kann gera undurverk hjá Karl Axel. Uma og familjan hittast í felagsskapi við øðrum við somu sjúku sum Uma, tað heldur Jonas er "Heimsins besti klubbur". Upprunaheiti: De sjældne danskere Framl.ár: 2026 Sendingakategori: Dokumentarur</desc>
+  </programme>
+  <programme start="20270104200500 " stop="20270104210000 " channel="kvf.fo">
+    <title>X Factor</title>
+    <sub-title>- donsk sangkapping frá 2027</sub-title>
+    <desc>Benjamin Hav, Drew Sycamore og Thomas Blachman eru aftur við dómaraborðið, og Maria presenterar eitt nýtt ´twist´, sum ikki hugtekur allar dómararnar. Upprunaheiti: X Factor Framl.ár: 2027 Sendingakategori: Undirhald</desc>
+  </programme>
+  <programme start="20270104210000 " stop="20270104212500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+    <sub-title>- við teksti</sub-title>
+  </programme>
+  <programme start="20270104212500 " stop="20270104222500 " channel="kvf.fo">
+    <title>Veðrið</title>
   </programme>
 </tv>

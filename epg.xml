@@ -21,56 +21,6 @@
   <channel id="drtva.dk">
     <display-name>DR TVA</display-name>
   </channel>
-  <programme start="20261228170000 " stop="20261228171900 " channel="kvf.fo">
-    <title>Dreymurin um eitt hondbóltslív</title>
-    <sub-title>- føroyskur barnadokumentarur, endurs. frá 2022</sub-title>
-    <desc>Í Føroyum íðka 2.200 fólk hondbólt, og alsamt fleiri spælarar fara uttanlands at royna hondbóltseydnuna. Tveir teirra eru tann 19 ára gamla, Rakul Wardum, og tann 16 ára gamli, Óli Mittún. Rakul fór longu sum 16 ára gomul niður á Skanderborg Elite Håndboldakademi og spælir nú við Ajax í Keypmannahavn, og Óli Mittún skrivaði í mars í ár undir sáttmála við svenska meistaraliðið, Sävehoff. Í sendingini greiða tey frá sínum dreymum um framtíðina og umrøða eisini tann longsul, sum kann gera um seg, tá ungfólk flyta burtur. Uni Arge leggur til rættis og Mathias Dimon Næs setti saman.</desc>
-  </programme>
-  <programme start="20261228171900 " stop="20261228172600 " channel="kvf.fo">
-    <title>Sára og Dunna - jól</title>
-  </programme>
-  <programme start="20261228172600 " stop="20261228173000 " channel="kvf.fo">
-    <title>Grísa Peppa - jól</title>
-    <sub-title>- barnasending við føroyskari talu</sub-title>
-  </programme>
-  <programme start="20261228173000 " stop="20261228180000 " channel="kvf.fo">
-    <title>Emil 5 - jól</title>
-    <sub-title>- svensk barnarøð við føroyskari talu</sub-title>
-    <desc>Heystið er komið og longu um trý tíðina noyðast tey á Kattholti at tendra. Tey vaksnu spinna, karða  og binda, og børnini spæla. Berjameya fortelur søgur um varúlvar og annað óhugnaligt. Morgunin eftir fer Emil at gera eina varúlvagrøv og fær Alfred at hjálpa sær. Brátt líður ímóti jólum, og Emil verður sendur á fátækrahúsið við jólamati. Har ræður Grussan, og hon er ikki tespilig.</desc>
-  </programme>
-  <programme start="20261228180000 " stop="20261228182500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-  </programme>
-  <programme start="20261228182500 " stop="20261228183000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261228183000 " stop="20261228191000 " channel="kvf.fo">
-    <title>Sjáldsamir danir</title>
-    <sub-title>- donsk sendirøð frá 2026 (3)</sub-title>
-    <desc>Mille fyllir 13 ár og gleðir seg at halda dagin. Og Walther hevur eisini nakað at gleða seg til. Upprunaheiti: De sjældne danskere Framl.ár: 2026 Programkategori: Dokumentar</desc>
-  </programme>
-  <programme start="20261228191000 " stop="20261228201000 " channel="kvf.fo">
-    <title>Team Pølsa</title>
-    <sub-title>- norsk sending (1:6)</sub-title>
-    <desc>Liðið hittist og byrjar longu ferðina at gerast skíðskjúttar.  Øystein fær avbjóðingar, sum hann frammanundan ikki hevði ímyndað sær. Sesong 2.</desc>
-  </programme>
-  <programme start="20261228201000 " stop="20261228204000 " channel="kvf.fo">
-    <title>Ongantíð aftur klædnakreppa</title>
-    <sub-title>- klædnakreppa hevur ongan aldur (7:7) donsk røð frá 2025</sub-title>
-    <desc>Skápið er á tremur við klæðum hjá 63-ára gomlu Joan Sund Christensen, og hon elskar at fylla meira inn í skápið, men hon hevur onki at fara í kortini. Sjálvsálitið er minkað við aldrinum, og hon er farin at ivast: Hvat kann man fara í, tá ið man ikki er heilt ung longur? Kunnu serfrøðingarnir Julie Blichfeld og Andrés Artiles Jerrik hjálpa Joan at finna klædnagleðina aftur og ein  nýggjan stíl til hennara.</desc>
-  </programme>
-  <programme start="20261228204000 " stop="20261228213000 " channel="kvf.fo">
-    <title>Jørn Hjorting - seinasta orðið</title>
-    <sub-title>- danskt dokumentar frá 2026</sub-title>
-    <desc>27. november 2026 andaðist útvarps- og sjónvarpsverturin Jørn Hjorting. Hann var serliga kendur og væl dámdur fyri øll árini sum vertur á útvarpssendingini ´De ringer, vi spiller´. Áðrenn hann doyði, tosaði Jørn Hjorting við Mikael Bertelsen um lív sítt. Upprunaheiti: Det sidste ord Framl. ár: 2026 Programkategori: Dokumentar</desc>
-  </programme>
-  <programme start="20261228213000 " stop="20261228215500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-    <sub-title>- við teksti</sub-title>
-  </programme>
-  <programme start="20261228215500 " stop="20261229170500 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
   <programme start="20261229170500 " stop="20261229171500 " channel="kvf.fo">
     <title>Pingu á jólum</title>
   </programme>
@@ -91,16 +41,21 @@
   <programme start="20261229184000 " stop="20261229192000 " channel="kvf.fo">
     <title>Gekkur</title>
   </programme>
-  <programme start="20261229192000 " stop="20261229212000 " channel="kvf.fo">
+  <programme start="20261229192000 " stop="20261229201000 " channel="kvf.fo">
+    <title>Upp á gólv</title>
+    <sub-title>- føroyskur dansur</sub-title>
+    <desc>Annað jólakvøld fara vit upp á gólv við dansifeløgunum í Sandoynni, Leikum Fagurt og Stígum Fast. Kathrina Hansen skipar Lorvíks Páll, Alda Hjørdisardóttir Egholm skipar Herr Sinklar, og Svanna Olsen skipar Ridder herr Trillemand. Upptøkurnar vóru gjørdar í Eiriksgarði í Dali í september 2026.</desc>
+  </programme>
+  <programme start="20261229201000 " stop="20261229221000 " channel="kvf.fo">
     <title>Størstu løturnar</title>
     <sub-title>- árið, ið fór, do. sending</sub-title>
     <desc>Rasmus Tantholdt bjóðar vælkomin til hesa løtuna, har hann saman við øðrum hyggur aftur á eitt hendingarríkt 2026. Sendingin bjóðar, sum altíð, óvæntaðar hendingar, stórar kenslur, tónleik og høvuðspersónar úr árinum, ið fór. Tónleikarar eru: Tobias Rahim, TV-2, Medina, The Minds of 99 og fleiri. Upprunaheiti: De største øjeblikke 2026 Vertur: Rasmus Tantholdt Framleiðsluár: 2026 Framleiðsla: TV 2 DANMARK Sendingakategori: Undirhald</desc>
   </programme>
-  <programme start="20261229212000 " stop="20261229214500 " channel="kvf.fo">
+  <programme start="20261229221000 " stop="20261229223500 " channel="kvf.fo">
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20261229214500 " stop="20261230170500 " channel="kvf.fo">
+  <programme start="20261229223500 " stop="20261230170500 " channel="kvf.fo">
     <title>Veðrið</title>
   </programme>
   <programme start="20261230170500 " stop="20261230173000 " channel="kvf.fo">
@@ -121,12 +76,12 @@
   </programme>
   <programme start="20261230180000 " stop="20261230184000 " channel="kvf.fo">
     <title>Til gaman og álvara</title>
-    <sub-title>- fyrri partur</sub-title>
+    <sub-title>- fyrri partur, endurs. frá 10. des.</sub-title>
     <desc>Sjónleikarhúsið í Havn hevur nú hundrað ár á baki. Húsið hevur eina ríka søgu. Í mong ár var tað landsins fremsti mentanardepil. Her var sjónleikur, dansur og biografur. Í tveimum sendingum fáa vit søguna um fjølbroytta virksemið í Sjónleikarhúsinum seinastu hundrað árini. Suni Merkistein og Hans Petur Hansen leggja til rættis. Tað hava verið framfýsin fólk í Havnar Sjónleikarfelag, sum fyri stívari øld síðan fingu í lag at byggja so stásiligan skála sum Sjónleikarhúsið. Hundrað ára gamla húsið stendur framvegis uppi sum prýðiligur varði yvir býarins mentanarsøgu. Sjónleikurin rúgvar rímiligt væl upp í virkseminum og søguni í húsinum, men so er tað dansurin. Farið hevur verið upp á gólv í Sjónleikarhúsinum longu frá fyrstu árum, og enski dansurin var annar táttur. Í 30-árunum gjørdist Goggan fast húsaorkestur í Sjónleikarhúsinum, og heilt fram í 60-árini gingu fólk í Goggudans. Havnar Sjónleikarfelag var virkið og livandi felag longu frá tí, at húsið var tikið í brúk. Menn sum Kristin í Geil, Wenningsted Jacobsen, Hans Andrias Djurhuus, William Heinesen og Jacob Olsen (Zahle) taldust millum eldsálirnar í felagnum fyrstu árini. Stígur kom í undir krígnum, tí bretar hersettu Sjónleikarhúsið. Uppgongutíðir eru eftir kríggið. Biografur verður nýggj inntøkukelda frá 1948, og leiðslan setur seg fyri stórum og spennandi leikverkum í 50-árunum. Hans Andrias Djurhuus og Jacob Zahle Olsen eru ídnir og framskygdir formenn í meira enn tretivu ár, báðir røkja formanssessin í Havnar Sjónleikarfelag til sín doyggjandi dag. Lagt til rættis: Suni Merkistein og Hans Petur Hansen</desc>
   </programme>
   <programme start="20261230184000 " stop="20261230193000 " channel="kvf.fo">
     <title>Til gaman og álvara</title>
-    <sub-title>- seinni partur</sub-title>
+    <sub-title>- seinni partur, endurs. frá 17. des.</sub-title>
     <desc>Sjónleikarhúsið í Havn hevur nú hundrað ár á baki. Húsið hevur eina ríka søgu. Í mong ár var tað landsins fremsti mentanardepil. Her var sjónleikur, dansur og biografur. Í tveimum sendingum fáa vit søguna um fjølbroytta virksemið í Sjónleikarhúsinum seinastu hundrað árini. Suni Merkistein og Hans Petur Hansen leggja til rættis. 1960- og 70-árini munnu vera tey ríkastu hjá Havnar Sjónleikarfelag. Tá Eyðun Johannessen í 1960 kemur heim sum nýútbúgvin sjónleikari, og fer undir leikaraskeið í Havnar Sjónleikarfelag, hendir stór broyting. Ein riðil av ungum, gávaðum sjónleikarum kemur nú í ljósmála. Havnar Sjónleikarfelag hevur helst ongantíð verið betri fyri við fólki enn hesi árini. Í nýggja loftmiðlinum Útvarpi Føroya koma hesi fólkini út í hvørja stovu í landinum sum tey, ið lesa upp framhaldssøgur, spæla útvarpsleikir, skipa fyri barnasendingum ella undirhalda við skemti og sangi í V4-sendingum. Næstan øll í hesum gávaða hópi hava røtur í Havnar Sjónleikarfelag. Á palli í Sjónleikarhúsinum spæla tey í minsta lagi tveir leikir um árið. Eyðun Johannessen stjórnar øllum leikunum. Hann gongur nýggjar leiðir og syrgir fyri, at føroyingar fáa bæði modernaðan og klassiskan dramatikk á føroyskum hesi árini. Aftrat regluligu leikframførslunum hjá Havnar Sjónleikarfelag eru eisini allar tær hugfloygdu studentakabarettirnar á ólavsøku fastur táttur í húsinum. Og dansurin gongur ikki minni væl enn sjónleikurin. Faroe Boys troka næstan av Gogguna sum best umtókta húsaorkestur í 60-unum. Og so var tað eisini biografurin - Leikhús Bio - sum Pauli Olsen í drúgt áramál stjórnaði, og sum eisini dró fólk at hesum húsunum, sum anda av søgu og mentan. Lagt til rættis: Suni Merkistein og Hans Petur Hansen</desc>
   </programme>
   <programme start="20261230193000 " stop="20261230204000 " channel="kvf.fo">
@@ -258,20 +213,25 @@
     <sub-title>- føroyskt skemt og matgerð - endurs. frá nýggjársaftan</sub-title>
     <desc>Hesa ferð royna teir at friturusteikja lodnu og gera rituwrap. Eitt heilt krov verður útbeinað og sous vitað, og so skulu teir brúka ein tálgasperil til dessertina. Lagt til rættis hava Tróndur Vatnhamar og Kári Sólstein og Jónfinn Stenberg.</desc>
   </programme>
-  <programme start="20270102191500 " stop="20270102201000 " channel="kvf.fo">
+  <programme start="20270102191500 " stop="20270102200000 " channel="kvf.fo">
+    <title>Upp á gólv</title>
+    <sub-title>- føroyskur dansur</sub-title>
+    <desc>Nýggjárskvøld fara vit upp á gólv við dansifeløgunum í Sandoynni, Leikum Fagurt og Stígum Fast. Hendrik Egholm skipar Leivs kvæði, Helga Hilmarsdóttir skipar Santa Jákups ríma, og Tormóð Nielsen skipar Engang det sig nu hændte. Upptøkurnar vóru gjørdar í Eiriksgarði í Dali í september 2026. Vanligt hevur verið at dansað í Dali nýggjársdag og -kvøld.</desc>
+  </programme>
+  <programme start="20270102200000 " stop="20270102210500 " channel="kvf.fo">
+    <title>Bønir &amp; illbønir</title>
+    <sub-title>- dokumentariskur dokumentarfilmur við Silvurdrongi, frá nýggjársd.</sub-title>
+    <desc>Talan er um eina samframleiðslu millum KVF og Silvurdrong, sum hava upptikið og klipt filmin á sumri 2026. Filmurin granskar føroyska mentan gjøgnum eyguni á tveimum ferðandi, sum hava skrivað seg upp til eitt gátuført tiltak í Havn, har tey fáa eina uppliving, ið tey seint gloyma. Søgan verður miðlað við inniligari frásøgurødd, sum tekur støði í tónalagnum hjá Williami Heinesen og spælir við hansara frásagnarstíl í einum samtíðarligum høpi. Trygvi Danielsen er framleiðari, leikstjóri, frásøgurødd, handritshøvundur og ein av høvuðspersónunum í filminum. Símun Waag er høvuðsfotografur, Gorm Just er klippari, Finnur Hansen ljóðblandar tónleikin, Peter Storm Wich ljóðblandar partar av filminum, og Rúni Friis Kjær litviðger myndirnar.</desc>
+  </programme>
+  <programme start="20270102210500 " stop="20270102220500 " channel="kvf.fo">
     <title>Klivin</title>
     <sub-title>- donsk undirhaldsrøð frá 2026 (2)</sub-title>
     <desc>Klivarnir lata upp í Rebild Bakker, har fleiri gulir stólar skapa ruðuleika, og serliga ein luttakari verður vónbrotin. Tey skulu gera sleingibyrsu í liðum, og summi gera alt fyri at vinna. Upprunaheiti: Boksen Framl.ár: 2026 Programkategori: Underholdning</desc>
   </programme>
-  <programme start="20270102201000 " stop="20270102214500 " channel="kvf.fo">
+  <programme start="20270102220500 " stop="20270103070000 " channel="kvf.fo">
     <title>Ezra</title>
     <sub-title>- amr. filmur frá 2023, óhóskandi fyri smábørn</sub-title>
     <desc>Max (Bobby Cannavale), skemtari, fær fólk at flenna, men hevur trupult við at fáa skil á lívi sínum. Hann býr saman við pápa sínum, Stan (Robert De Niro), og stríðist við at finna út av tí við fyrrverandi konuni, Jenna (Rose Byrne), um sonin Ezra (William Fitzgerald), ið er autistur. Tá ið tey skulu taka stórar avgerðir um framtíðina hjá soninum, fer Max við soninum at ferðast tvørtur um USA. Tað ber ikki til at siga nakað um túrin frammanundan, men hann førur teir tættari hvørjum øðrum - og broytir lív teirra. Upprunaheiti: Ezra Framl. ár: 2023 Sendingakategori: Filmur</desc>
-  </programme>
-  <programme start="20270102214500 " stop="20270103070000 " channel="kvf.fo">
-    <title>Bønir &amp; illbønir</title>
-    <sub-title>- dokumentariskur dokumentarfilmur við Silvurdrongi, frá nýggjársd.</sub-title>
-    <desc>Talan er um eina samframleiðslu millum KVF og Silvurdrong, sum hava upptikið og klipt filmin á sumri 2026. Filmurin granskar føroyska mentan gjøgnum eyguni á tveimum ferðandi, sum hava skrivað seg upp til eitt gátuført tiltak í Havn, har tey fáa eina uppliving, ið tey seint gloyma. Søgan verður miðlað við inniligari frásøgurødd, sum tekur støði í tónalagnum hjá Williami Heinesen og spælir við hansara frásagnarstíl í einum samtíðarligum høpi. Trygvi Danielsen er framleiðari, leikstjóri, frásøgurødd, handritshøvundur og ein av høvuðspersónunum í filminum. Símun Waag er høvuðsfotografur, Gorm Just er klippari, Finnur Hansen ljóðblandar tónleikin, Peter Storm Wich ljóðblandar partar av filminum, og Rúni Friis Kjær litviðger myndirnar.</desc>
   </programme>
   <programme start="20270103070000 " stop="20270103070500 " channel="kvf.fo">
     <title>Grísa Peppa - jól</title>
@@ -338,13 +298,52 @@
     <sub-title>- føroyskur dokumentarur, frá 2. jólad.</sub-title>
     <desc>Betesdakórið varð stovnað 1. oktober í 1926, níggju ár eftir at fyrsta Betesda varð bygt, við 23 sangarum. Í oktobur 2026 hevði kórið verið virkið uttan steðg í 100 ár. Tað er elsta kór í Føroyum við áhaldandi virksemi. Í sendingini eru vit til hártíðardagin og fáa søguna um kórið. Lagt til rættis: Kári Sólstein</desc>
   </programme>
-  <programme start="20270103201500 " stop="20270103211500 " channel="kvf.fo">
+  <programme start="20270103201500 " stop="20270104171500 " channel="kvf.fo">
     <title>Syngið við  á Toftum</title>
     <sub-title>- frá gamlaárskv.</sub-title>
     <desc>Væl umtókta og siðbundna sendingin ?Syngið við? verður aftur á skránni í Sjónvarpinum hetta nýggjárið. Vit ferðast kring landið, og hesaferð fara vit at syngja saman við toftafólki. Á skránni eru, sum vanligt, nógvir kendir og væl dámdir felagssangir, og vit fáa eisini nakrar spennandi lokalar søgur frá góðum frásøgufólkum. ?Syngið við á Toftum? verður víst í Sjónvarpinum beint eftir, at klokkan á midnátt hevur ringt nýggja árið inn. Tórður Mikkelsen leggur til rættis.</desc>
   </programme>
-  <programme start="20261228000000 +0000" stop="20261229000000 +0000" channel="kvf2.fo">
-    <title>Onki á skrá</title>
+  <programme start="20270104171500 " stop="20270104173000 " channel="kvf.fo">
+    <title>Les Vimús</title>
+    <sub-title>- eta gras</sub-title>
+    <desc>Inni í holuni hjá Vimúsi eru nógvar bøkur, ja eitt heilt músabókasavn. Vimúsi dámar væl at lesa søgur, siga frá søgum og eisini at lurta eftir søgum. Og tí tímir Vimús væl at fáa vitjan. Ein søguvitjan er altíð góð. Ein søguvitjan er soleiðis, at ein lesur søgu og hin lurtar.</desc>
+  </programme>
+  <programme start="20270104173000 " stop="20270104174700 " channel="kvf.fo">
+    <title>Smábørn</title>
+    <sub-title>- barnasending við føroyskari talu (1:7)</sub-title>
+    <desc>Smábørn er røð við føroyskari talu til tey allar smæstu. Kom við!</desc>
+  </programme>
+  <programme start="20270104174700 " stop="20270104180000 " channel="kvf.fo">
+    <title>Sára og Dunna</title>
+    <sub-title>- barnasending við føroyskari talu (8:40)</sub-title>
+  </programme>
+  <programme start="20270104180000 " stop="20270104182500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+  </programme>
+  <programme start="20270104182500 " stop="20270104183000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20270104183000 " stop="20270104192500 " channel="kvf.fo">
+    <title>Team Pølsa</title>
+    <sub-title>- norsk sending (2:6)</sub-title>
+    <desc>Liðið skal ganga skíðskjóting fyrstu ferð, og avbjóðingarnar eru nógvar. Sesong 2.</desc>
+  </programme>
+  <programme start="20270104192500 " stop="20270104200500 " channel="kvf.fo">
+    <title>Sjáldsamir danir</title>
+    <sub-title>- donsk sendirøð frá 2026 (4)</sub-title>
+    <desc>Emma og Niels eru farin til sveis í vónini um, at ein heilt serlig venjing kann gera undurverk hjá Karl Axel. Uma og familjan hittast í felagsskapi við øðrum við somu sjúku sum Uma, tað heldur Jonas er "Heimsins besti klubbur". Upprunaheiti: De sjældne danskere Framl.ár: 2026 Sendingakategori: Dokumentarur</desc>
+  </programme>
+  <programme start="20270104200500 " stop="20270104210000 " channel="kvf.fo">
+    <title>X Factor</title>
+    <sub-title>- donsk sangkapping frá 2027</sub-title>
+    <desc>Benjamin Hav, Drew Sycamore og Thomas Blachman eru aftur við dómaraborðið, og Maria presenterar eitt nýtt ´twist´, sum ikki hugtekur allar dómararnar. Upprunaheiti: X Factor Framl.ár: 2027 Sendingakategori: Undirhald</desc>
+  </programme>
+  <programme start="20270104210000 " stop="20270104212500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+    <sub-title>- við teksti</sub-title>
+  </programme>
+  <programme start="20270104212500 " stop="20270104222500 " channel="kvf.fo">
+    <title>Veðrið</title>
   </programme>
   <programme start="20261229000000 +0000" stop="20261230000000 +0000" channel="kvf2.fo">
     <title>Onki á skrá</title>
@@ -364,225 +363,61 @@
   <programme start="20270103000000 +0000" stop="20270104000000 +0000" channel="kvf2.fo">
     <title>Onki á skrá</title>
   </programme>
-  <programme start="20261228080000 +0000" stop="20261228100100 +0000" channel="ruv.is">
+  <programme start="20270104000000 +0000" stop="20270105000000 +0000" channel="kvf2.fo">
+    <title>Onki á skrá</title>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229095800 +0000" channel="ruv.is">
     <title>KrakkaRÚV</title>
   </programme>
-  <programme start="20261228080000 +0000" stop="20261228081600 +0000" channel="ruv.is">
+  <programme start="20261229080000 +0000" stop="20261229081700 +0000" channel="ruv.is">
     <title>Fílsi og litlu börnin</title>
     <desc>Ný sería um hin vinsæla Fílsa. Í þessu þáttum fylgjumst við með Fílsa og litlu börnunum kynnast hinum ýmsu dýrum og leika sér saman.
 
 </desc>
   </programme>
-  <programme start="20261228081600 +0000" stop="20261228082700 +0000" channel="ruv.is">
-    <title>Jójó &amp; amma</title>
-    <desc>Jojo er alveg að verða fimm ára. Hún er svo heppin að búa í nágrenni við ömmu sína. Saman bralla þær ýmislegt.
+  <programme start="20261229081700 +0000" stop="20261229082900 +0000" channel="ruv.is">
+    <title>Fílsi og tónlistin</title>
+    <desc>Fílsi leggur af stað í tónlistarævintýri á landi og á sjó!
 
-</desc>
+Fílsi leggur af stað í tónlistarævintýri á landi og á sjó!
+
+Börnin hlaupa á milli trjáa og Fílsi hittir klappandi apa!</desc>
   </programme>
-  <programme start="20261228082700 +0000" stop="20261228083200 +0000" channel="ruv.is">
+  <programme start="20261229082900 +0000" stop="20261229083400 +0000" channel="ruv.is">
     <title>Rán - Rún</title>
     <desc>Rán er ung og hress stelpa sem styttir sér stundir með ímynduðu vinkonu sinni. En hún Rún virðist raunverulegri en flestir.</desc>
   </programme>
-  <programme start="20261228083200 +0000" stop="20261228083500 +0000" channel="ruv.is">
+  <programme start="20261229083400 +0000" stop="20261229083700 +0000" channel="ruv.is">
     <title>Sandkassinn</title>
     <desc>Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
   </programme>
-  <programme start="20261228083500 +0000" stop="20261228084100 +0000" channel="ruv.is">
+  <programme start="20261229083700 +0000" stop="20261229084200 +0000" channel="ruv.is">
     <title>Broddi og Oddlaug</title>
     <desc>Broddi og Oddlaug eru litlir broddgeltir, sem elska að fara út og kanna heiminn. Þau eru yfirleitt bestu vinir og skemmta sér saman í hinum ýmsu leikjum.</desc>
   </programme>
-  <programme start="20261228084100 +0000" stop="20261228085100 +0000" channel="ruv.is">
+  <programme start="20261229084200 +0000" stop="20261229085300 +0000" channel="ruv.is">
     <title>Björnis Brunabangsi II</title>
     <desc>Í þessari seríu fylgjumst við með hetjunni Björnis brunabangsa, sem elskar að keyra slökkviliðsbíl og slökkva elda. Á hverjum einasta degi leysir hann spennandi verkefni með hjálp frá samstarfsfólki sínu.</desc>
   </programme>
-  <programme start="20261228085100 +0000" stop="20261228085400 +0000" channel="ruv.is">
+  <programme start="20261229085300 +0000" stop="20261229085600 +0000" channel="ruv.is">
     <title>Ofurdýr í náttúrunni</title>
     <desc>Ofurkraftar náttúrunnar lifna við! Sprenghlægileg og fróðleg þáttaröð fyrir krakka sem sýnir undur dýranna og hvers vegna við ættum að vernda heiminn þeirra.</desc>
   </programme>
-  <programme start="20261228085400 +0000" stop="20261228090100 +0000" channel="ruv.is">
+  <programme start="20261229085600 +0000" stop="20261229090300 +0000" channel="ruv.is">
     <title>Leynilundur</title>
     <desc>Flóra er níu ára og finnur gat í limgerðinu úti í garði. Hún skríður í gegn og er skyndilega stödd í skóginum endalausa – galdraheimi þar sem allt getur gerst. Þar ráfa um skrítnar og stórkostlegar verur. Þær lenda í ýmiss konar vandræðum og enginn getur hjálpað þeim – nema kannski Flóra sjálf?</desc>
   </programme>
-  <programme start="20261228090100 +0000" stop="20261228091300 +0000" channel="ruv.is">
+  <programme start="20261229090300 +0000" stop="20261229091500 +0000" channel="ruv.is">
     <title>Töfratú</title>
     <desc>Töfratú er fantasíuland dásamlegra álfa og hafmeyja þar sem raunveruleg viðfangsefni á borð við systkinaerjur, sanngirni og sjálfstraust eru könnuð nánar.</desc>
   </programme>
-  <programme start="20261228091300 +0000" stop="20261228093500 +0000" channel="ruv.is">
+  <programme start="20261229091500 +0000" stop="20261229093700 +0000" channel="ruv.is">
     <title>Sögur úr Andabæ</title>
     <desc>Teiknimyndaþættir um moldríku öndina Jóakim aðalönd, seinheppna frænda hans, Andrés önd, og félaga þeirra í Andabæ.</desc>
   </programme>
-  <programme start="20261228093500 +0000" stop="20261228100000 +0000" channel="ruv.is">
-    <title>Snjókarlinn</title>
-    <desc>Gullfalleg teiknimynd án orða um snjókarl sem lifnar við og hrífur vin sinn með sér á vit ævintýra. Saman ferðast þeir til norðurpólsins þar sem þeir hitta fyrir sjálfan jólasveininn.</desc>
-  </programme>
-  <programme start="20261228100100 +0000" stop="20261228102600 +0000" channel="ruv.is">
-    <title>Loforð</title>
-    <desc>Íslensk þáttaröð fyrir alla fjölskylduna. Hanna og Baldur eru ósköp venjulegir krakkar í Reykjavík. Lífið tekur stakkaskiptum þegar foreldrar þeirra ákveða að skilja. Leikstjóri: Bragi Þór Hinriksson.Leikarar: Andrea Birna Guðmundsdóttir, Lúkas Emil Johansen, Svandís Dóra Einarsdóttir og Jóhannes Haukur Jóhannesson. Framleiðsla: Hreyfimyndasmiðjan.</desc>
-  </programme>
-  <programme start="20261228102600 +0000" stop="20261228105300 +0000" channel="ruv.is">
-    <title>Loforð</title>
-    <desc>Íslensk þáttaröð fyrir alla fjölskylduna. Hanna og Baldur eru ósköp venjulegir krakkar í Reykjavík. Lífið tekur stakkaskiptum þegar foreldrar þeirra ákveða að skilja. Leikstjóri: Bragi Þór Hinriksson.Leikarar: Andrea Birna Guðmundsdóttir, Lúkas Emil Johansen, Svandís Dóra Einarsdóttir og Jóhannes Haukur Jóhannesson. Framleiðsla: Hreyfimyndasmiðjan.
-
-Mamma og pabbi Baldurs og Hönnu hafa sett húsið á sölu. Þrátt fyrir ráðabrugg systkinanna virðast þau ekki ætla að hætta við að skilja.</desc>
-  </programme>
-  <programme start="20261228105500 +0000" stop="20261228125600 +0000" channel="ruv.is">
-    <title>Söngvaskáldin og Sinfó</title>
-    <desc>Upptaka frá stórtónleikum Sinfóníuhljómsveitar Íslands ásamt söngvurum þar sem flutt eru mörg þekktustu lög íslenskar tónlistarsögu. Tónleikarnir voru haldnir í samvinnu við Félag tónskálda og textahöfunda, FTT, árið 2013 í tilefni 30 ára afmælis félagsins. Flytjendur: Ragnar Bjarnason, Lay Low, Eyþór Ingi, Arnór Dan, Birgitta Haukdal, Jónas Sigurðsson, Sigríður Thorlacius, Páll Óskar, Mugison, Magga Stína, Helgi Björnsson, Egill Ólafsson, Björgvin Halldórsson, Jóhann Helgason, Jón Jónsson, Svavar Knútur, Ellen Kristjánsdóttir, Daníel Ágúst, Björn Jörundur, Andrea Gylfadóttir, Þorvaldur Bjarni Þorvaldsson, Ragnheiður Gröndal, Valdimar Guðmundsson og Dísella Lárusdóttir.</desc>
-  </programme>
-  <programme start="20261228130000 +0000" stop="20261228132100 +0000" channel="ruv.is">
-    <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
-
-Óeirðir í Ísrael</desc>
-  </programme>
-  <programme start="20261228132100 +0000" stop="20261228133100 +0000" channel="ruv.is">
-    <title>Heimaleikfimi</title>
-    <desc>Góð ráð og æfingar sem tilvalið er að gera heima. Íris Rut Garðarsdóttir sjúkraþjálfari hefur umsjón með leikfiminni.
-
-Styrkjandi æfingar fyrir fótleggi. Sitjandi.</desc>
-  </programme>
-  <programme start="20261228133100 +0000" stop="20261228143300 +0000" channel="ruv.is">
-    <title>Hvunndagshetjur</title>
-    <desc>Íslensk heimildarmynd frá 2021 um fjórar konur af erlendum uppruna sem eiga það sameiginlegt að hafa búið á Íslandi í 20 ár. Konurnar eru frá Bosníu, Póllandi, Jamaíku og Tyrklandi og höfðu allar mismunandi ástæður fyrir því að setjast að hér á þessari köldu eyju í norðri. Leikstjóri: Magnea Björk Valdimarsdóttir. Framleiðsla: Kvikmyndafélag Íslands.</desc>
-  </programme>
-  <programme start="20261228143600 +0000" stop="20261228153900 +0000" channel="ruv.is">
-    <title>Saga Borgarættarinnar</title>
-    <sub-title>(2 af 2)</sub-title>
-    <desc>Kvikmynd frá 1920 byggð á samnefndri skáldsögu Gunnars Gunnarssonar í leikstjórn Gunnars Sommerfeldts. Myndin var tekin upp á Íslandi árið 1919 með dönskum og íslenskum leikurum og markar upphaf kvikmyndagerðar hér á landi. Aðalhlutverk: Guðmundur Thorsteinsson.
-
-Seinni hluti myndarinnar fjallar um Gest eineygða og örninn unga. Frumsýning: 22. janúar 1921.</desc>
-  </programme>
-  <programme start="20261228154000 +0000" stop="20261228163500 +0000" channel="ruv.is">
-    <title>Þór Jakobsson - undur að upplifa lífið</title>
-    <desc>Íslensk heimildarmynd frá 2026 um Þór Jakobsson veðurfræðing. Rætt er við Þór um feril hans sem vísindamaður og rannsóknir hans á hafís í kringum Ísland og Grænlandsstrendur. Einnig er fjallað um hann sem sjónvarpsveðurfréttamann og fræðsluefnið sem hann tók þátt í að gera fyrir Stundina okkar. Þá segir samferðafólk Þórs frá kynnum sínum af honum. Þulur: Markús Þ. Þórhallsson. Leikstjóri: Eggert Gunnarsson.</desc>
-  </programme>
-  <programme start="20261228163500 +0000" stop="20261228172800 +0000" channel="ruv.is">
-    <title>Lögin hans Bubba</title>
-    <sub-title>(2 af 3)</sub-title>
-    <desc>Heimildarþættir frá 2026 um Bubba Morthens þar sem farið er yfir 15 vinsælustu lögin hans að mati þjóðarinnar. Rætt er við Bubba auk fjölda samferðamanna hans þar sem lögin og hans helstu tímabil á löngum ferli eru rifjuð upp. Sýnt er áður óséð myndefni og upptökur. Umsjón: Gunnlaugur Jónsson. Leikstjórn: Þór Freysson.
-
-Fimmtán vinsælustu lög Bubba, að mati þjóðarinnar, skoðuð ofan í kjölinn. Hér er farið yfir lögin í 10.–6. sæti og rifjuð upp eftirminnileg augnablik í lífi Bubba.</desc>
-  </programme>
-  <programme start="20261228173000 +0000" stop="20261228182000 +0000" channel="ruv.is">
-    <title>KrakkaRÚV</title>
-  </programme>
-  <programme start="20261228173000 +0000" stop="20261228173300 +0000" channel="ruv.is">
-    <title>Sandkassinn</title>
-    <desc>Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
-  </programme>
-  <programme start="20261228173300 +0000" stop="20261228174100 +0000" channel="ruv.is">
-    <title>Fílsi og vélarnar I</title>
-    <desc>Fjólublái fíllinn Fílsi lærir ýmislegt um allskonar mismunandi vélar.</desc>
-  </programme>
-  <programme start="20261228174100 +0000" stop="20261228174800 +0000" channel="ruv.is">
-    <title>Blæja I</title>
-    <desc>Fyrsta þáttaröðin af hinni vinsælu Blæju. Blæja er sex ára hundur sem er stútfull af óstöðvandi gleði. Allir venjulegir hlutir geta orðið ævintýri hjá Blæju og fjölskyldu hennar.</desc>
-  </programme>
-  <programme start="20261228174800 +0000" stop="20261228180000 +0000" channel="ruv.is">
-    <title>Jójó &amp; amma</title>
-    <desc>Jojo er alveg að verða fimm ára. Hún er svo heppin að búa í nágrenni við ömmu sína. Saman bralla þær ýmislegt.
-
-</desc>
-  </programme>
-  <programme start="20261228180000 +0000" stop="20261228180700 +0000" channel="ruv.is">
-    <title>Lundaklettur</title>
-    <desc>Litlu lundasystkinin Úna og Bubbi búa á eyjunni Lundakletti. Þau lenda sífellt í nýjum ævintýrum með vinum sínum.</desc>
-  </programme>
-  <programme start="20261228180700 +0000" stop="20261228181900 +0000" channel="ruv.is">
-    <title>Andri og Edda I</title>
-    <desc>Andri og Edda eru á sama leikskóla og eru bestu vinir. Bæði eiga þau tuskudýr sem lifna við og eiga samleið líkt og eigendur þeirra.</desc>
-  </programme>
-  <programme start="20261228182000 +0000" stop="20261228184700 +0000" channel="ruv.is">
-    <title>Basl er búskapur</title>
-    <desc>Danskir þættir um ungt par sem vill einfalda líf sitt og hefur búskap.</desc>
-  </programme>
-  <programme start="20261228185000 +0000" stop="20261228185300 +0000" channel="ruv.is">
-    <title>Lag dagsins</title>
-    <desc>Íslensk tónlistarmyndbönd.</desc>
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228192700 +0000" channel="ruv.is">
-    <title>Fréttir</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
-  </programme>
-  <programme start="20261228193000 +0000" stop="20261228193500 +0000" channel="ruv.is">
-    <title>Íþróttir</title>
-    <desc>Helstu íþróttafréttir dagsins af innlendum og erlendum vettvangi.</desc>
-  </programme>
-  <programme start="20261228193500 +0000" stop="20261228194000 +0000" channel="ruv.is">
-    <title>Veður</title>
-    <desc>Veðurfréttir.</desc>
-  </programme>
-  <programme start="20261228194500 +0000" stop="20261228203300 +0000" channel="ruv.is">
-    <title>Kastljós</title>
-    <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
-  </programme>
-  <programme start="20261228204000 +0000" stop="20261228213600 +0000" channel="ruv.is">
-    <title>Örlagastundin</title>
-    <sub-title>(1 af 3)</sub-title>
-    <desc>Breskir sakamálaþættir frá 2025 sem byggðir eru á samnefndri skáldsögu eftir Agöthu Christie. Öldruð ekkja er myrt á sveitasetri sínu þar sem fjölskylda hennar og vinir eru saman komin. Rannsóknarlögreglumaðurinn Leach mætir á svæðið til að rannsaka málið og kemst fljótt að því að allir gestirnir hafa eitthvað að fela. Aðalhlutverk: Anjana Vasan, Clarke Peters og Matthew Rhys.</desc>
-  </programme>
-  <programme start="20261228214000 +0000" stop="20261228232300 +0000" channel="ruv.is">
-    <title>Snjór og Salóme</title>
-    <desc>Íslensk kvikmynd frá 2017 um Salóme sem á í haltu mér, slepptu mér sambandi við meðleigjanda sinn, Hrafn. Líf þeirra umturnast þegar önnur kona verður barnshafandi eftir Hrafn og flytur inn til þeirra. Leikstjóri: Sigurður Anton Friðþjófsson. Aðalhlutverk: Anna Hafþórsdóttir, Telma Huld Jóhannesdóttir, Vigfús Þormar Gunnarsson, Guðmundur Snorri Sigurðarson, Ævar Már Ágústsson og Júlí Heiðar Halldórsson. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
-  </programme>
-  <programme start="20261228232500 +0000" stop="20261228235300 +0000" channel="ruv.is">
-    <title>Að baki hvers manns II</title>
-    <sub-title>(5 af 8)</sub-title>
-    <desc>Önnur þáttaröð dönsku dramaþáttanna um kokkana Michael og Nöju sem ákveða að gefa samstarfinu annað tækifæri og opna nýjan veitingastað saman. Málin flækjast þegar Naja fellur fyrir fjárfestinum þeirra, Cecilie, og vantraust Michaels eykst sífellt. Aðalhlutverk: Jesper Zuschlag og Julie Rudbæk. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
-  </programme>
-  <programme start="20261228235500 +0000" stop="20261229002400 +0000" channel="ruv.is">
-    <title>Horfið frá borði</title>
-    <sub-title>(1 af 8)</sub-title>
-    <desc>Finnsk heimildarþáttaröð þar sem rannsóknarblaðamaðurinn Riku Rantala rannsakar örlög ungra manna sem hurfu um borð í ferju milli Svíþjóðar og Finnlands. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229095900 +0000" channel="ruv.is">
-    <title>KrakkaRÚV</title>
-  </programme>
-  <programme start="20261229080100 +0000" stop="20261229081700 +0000" channel="ruv.is">
-    <title>Fílsi og litlu börnin</title>
-    <desc>Ný sería um hin vinsæla Fílsa. Í þessu þáttum fylgjumst við með Fílsa og litlu börnunum kynnast hinum ýmsu dýrum og leika sér saman.
-
-</desc>
-  </programme>
-  <programme start="20261229081800 +0000" stop="20261229082300 +0000" channel="ruv.is">
-    <title>Rán - Rún</title>
-    <desc>Rán er ung og hress stelpa sem styttir sér stundir með ímynduðu vinkonu sinni. En hún Rún virðist raunverulegri en flestir.</desc>
-  </programme>
-  <programme start="20261229082300 +0000" stop="20261229082600 +0000" channel="ruv.is">
-    <title>Sandkassinn</title>
-    <desc>Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
-  </programme>
-  <programme start="20261229082600 +0000" stop="20261229083100 +0000" channel="ruv.is">
-    <title>Broddi og Oddlaug</title>
-    <desc>Broddi og Oddlaug eru litlir broddgeltir, sem elska að fara út og kanna heiminn. Þau eru yfirleitt bestu vinir og skemmta sér saman í hinum ýmsu leikjum.</desc>
-  </programme>
-  <programme start="20261229083100 +0000" stop="20261229084100 +0000" channel="ruv.is">
-    <title>Björnis Brunabangsi II</title>
-    <desc>Í þessari seríu fylgjumst við með hetjunni Björnis brunabangsa, sem elskar að keyra slökkviliðsbíl og slökkva elda. Á hverjum einasta degi leysir hann spennandi verkefni með hjálp frá samstarfsfólki sínu.</desc>
-  </programme>
-  <programme start="20261229084200 +0000" stop="20261229084500 +0000" channel="ruv.is">
-    <title>Ofurdýr í náttúrunni</title>
-    <desc>Ofurkraftar náttúrunnar lifna við! Sprenghlægileg og fróðleg þáttaröð fyrir krakka sem sýnir undur dýranna og hvers vegna við ættum að vernda heiminn þeirra.</desc>
-  </programme>
-  <programme start="20261229084500 +0000" stop="20261229085200 +0000" channel="ruv.is">
-    <title>Leynilundur</title>
-    <desc>Flóra er níu ára og finnur gat í limgerðinu úti í garði. Hún skríður í gegn og er skyndilega stödd í skóginum endalausa – galdraheimi þar sem allt getur gerst. Þar ráfa um skrítnar og stórkostlegar verur. Þær lenda í ýmiss konar vandræðum og enginn getur hjálpað þeim – nema kannski Flóra sjálf?</desc>
-  </programme>
-  <programme start="20261229085200 +0000" stop="20261229090300 +0000" channel="ruv.is">
-    <title>Töfratú</title>
-    <desc>Töfratú er fantasíuland dásamlegra álfa og hafmeyja þar sem raunveruleg viðfangsefni á borð við systkinaerjur, sanngirni og sjálfstraust eru könnuð nánar.</desc>
-  </programme>
-  <programme start="20261229090400 +0000" stop="20261229092500 +0000" channel="ruv.is">
-    <title>Sögur úr Andabæ</title>
-    <desc>Teiknimyndaþættir um moldríku öndina Jóakim aðalönd, seinheppna frænda hans, Andrés önd, og félaga þeirra í Andabæ.</desc>
-  </programme>
-  <programme start="20261229092600 +0000" stop="20261229100000 +0000" channel="ruv.is">
-    <title>Sögur - Leikrit</title>
-    <desc>Leikrit eftir börn sem unnu handritasamkeppni Sagna árið 2026. Leikritin voru sett upp af Borgarleikhúsinu.
-
-Höfundar: Axel Freyr Garðarsson, Hilmar Birkisson, Hreinn Atli Gunnarsson, Sævar Hrafn Garðarsson
-
-Leikarar og meðhöfundar: Birgir Logi Barkarson, Bjarni Gunnar Jensson, Elena Bilic, Elvar Bjarki Eggertsson, Eva Björk Austmann Heiðarsdóttir, Eva Margrét Franzdóttir, Helgi Daníel Hannesson, Hrafnhildur Ásta Gísladóttir, Kai Ólafs, Karítas Líf Bjartsdóttir Linnet, Katrín Rós Harðardóttir, Lára Kristín Agnarsdóttir, Lilja Björk Aðalbjörnsdóttir, Magnús Leví Árnason, Marinó Geir Möller Gunnlaugsson, Úlfhildur Andradóttir.</desc>
+  <programme start="20261229093700 +0000" stop="20261229095700 +0000" channel="ruv.is">
+    <title>Gamla brúðan</title>
+    <desc>Leikin barnamynd frá 1992, gerð eftir sögu Herdísar Egilsdóttur. Myndin segir frá Rósu sem er fjögurra ára. Stuttu fyrir jól kemst hún að því að amma hennar ætlar að gefa henni nýja og glæsilega brúðu í jólagjöf og tekur í kjölfarið ákvörðun sem ásækir hana. Leikstjóri: Ari Kristinsson. Leikarar: Bergþóra Aradóttir, Elva Ósk Ólafsdóttir og Sigríður Hagalín.</desc>
   </programme>
   <programme start="20261229100000 +0000" stop="20261229102600 +0000" channel="ruv.is">
     <title>Loforð</title>
@@ -590,17 +425,17 @@ Leikarar og meðhöfundar: Birgir Logi Barkarson, Bjarni Gunnar Jensson, Elena B
 
 Baldur gerist sífellt einrænni og Hönnu líður æ verr tilfinningalega. Hanna kemst að því að Kristín vinkona hennar hefur lengi vitað af fyrirhuguðum skilnaði foreldra hennar.</desc>
   </programme>
-  <programme start="20261229102500 +0000" stop="20261229110400 +0000" channel="ruv.is">
+  <programme start="20261229102600 +0000" stop="20261229110500 +0000" channel="ruv.is">
     <title>Loforð</title>
     <desc>Íslensk þáttaröð fyrir alla fjölskylduna. Hanna og Baldur eru ósköp venjulegir krakkar í Reykjavík. Lífið tekur stakkaskiptum þegar foreldrar þeirra ákveða að skilja. Leikstjóri: Bragi Þór Hinriksson.Leikarar: Andrea Birna Guðmundsdóttir, Lúkas Emil Johansen, Svandís Dóra Einarsdóttir og Jóhannes Haukur Jóhannesson. Framleiðsla: Hreyfimyndasmiðjan.
 
 Mamma og pabbi átta sig á að hlúa þarf betur að Hönnu og Baldri og að öll fjölskyldan þarf að sætta sig við að sumu verður ekki breytt.</desc>
   </programme>
-  <programme start="20261229110500 +0000" stop="20261229113400 +0000" channel="ruv.is">
+  <programme start="20261229110600 +0000" stop="20261229113500 +0000" channel="ruv.is">
     <title>Andri á Færeyjaflandri</title>
     <desc>Edduverðlaunahafinn Andri Freyr siglir til Færeyja og kynnist náfrændum okkar og vinum, lífsháttum þeirra viðhorfum, siðum og venjum. Umsjón: Andri Freyr Viðarsson.</desc>
   </programme>
-  <programme start="20261229113500 +0000" stop="20261229120200 +0000" channel="ruv.is">
+  <programme start="20261229113500 +0000" stop="20261229120300 +0000" channel="ruv.is">
     <title>Merkisdagar</title>
     <desc>Danskir þættir þar sem við skoðum merkisdaga í lífi okkar. Í þremur þáttum segja þrjár ólíkar kynslóðir frá brúðkaupinu sínu, fermingunni og skírninni.</desc>
   </programme>
@@ -608,21 +443,23 @@ Mamma og pabbi átta sig á að hlúa þarf betur að Hönnu og Baldri og að ö
     <title>Verksummerki - Steinunn Sigurðardóttir</title>
     <desc>Heimildarmynd um rithöfundinn og hugsjónakonuna Steinunni Sigurðardóttur sem átti 50 ára rithöfundarafmæli á árinu 2019. Í myndinni er fjallað um verk hennar í gegnum tíðina, gildi skáldskaparins og mikilvægi baráttunnar fyrir því að vernda náttúruna í sinni stærstu og smæstu mynd. Dagskrárgerð: Jón Egill Bergþórsson og Arthúr Björgvin Bollason. Framleiðandi: Ljóney ehf.</desc>
   </programme>
-  <programme start="20261229130000 +0000" stop="20261229132700 +0000" channel="ruv.is">
+  <programme start="20261229130000 +0000" stop="20261229132800 +0000" channel="ruv.is">
     <title>Fréttir (með táknmálstúlkun)</title>
-    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
+
+Segjast hafa gert árás fyrir þjóðaröryggi</desc>
   </programme>
-  <programme start="20261229132500 +0000" stop="20261229133300 +0000" channel="ruv.is">
+  <programme start="20261229132800 +0000" stop="20261229133700 +0000" channel="ruv.is">
     <title>Heimaleikfimi</title>
     <desc>Góð ráð og æfingar sem tilvalið er að gera heima. Íris Rut Garðarsdóttir sjúkraþjálfari hefur umsjón með leikfiminni.
 
 Almennar æfingar. Bæði sitjandi og standandi.</desc>
   </programme>
-  <programme start="20261229133500 +0000" stop="20261229142300 +0000" channel="ruv.is">
+  <programme start="20261229133700 +0000" stop="20261229142500 +0000" channel="ruv.is">
     <title>Kastljós</title>
     <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
   </programme>
-  <programme start="20261229142500 +0000" stop="20261229145400 +0000" channel="ruv.is">
+  <programme start="20261229142500 +0000" stop="20261229145500 +0000" channel="ruv.is">
     <title>Jan Johansson - lítil mynd um mikinn listamann</title>
     <desc>Heimildarþáttur um sænska djasspíanóleikarann Jan Johansson sem lést árið 1968 aðeins 37 ára að aldri. Jan var áhrifamikill tónlistarmaður í heimalandi sínu og platan hans Jazz på svenska er mest selda djassplata allra tíma í Svíþjóð.</desc>
   </programme>
@@ -640,33 +477,33 @@ Fimmtán vinsælustu lög Bubba, að mati þjóðarinnar, skoðuð ofan í kjöl
   <programme start="20261229173000 +0000" stop="20261229182400 +0000" channel="ruv.is">
     <title>KrakkaRÚV</title>
   </programme>
-  <programme start="20261229173100 +0000" stop="20261229173400 +0000" channel="ruv.is">
+  <programme start="20261229173000 +0000" stop="20261229173400 +0000" channel="ruv.is">
     <title>Hundurinn Ibbi</title>
     <desc>Ibbi er sjálfsöruggur, forvitinn og hefur ótrúlegan áhuga flest öllu því sem fyrirfinnst í daglegu lífi. Hann er mjög hjálpsamur og hleypur iðulega undir bagga með öllum þeim sem þurfa á aðstoð að halda.</desc>
   </programme>
-  <programme start="20261229173500 +0000" stop="20261229175700 +0000" channel="ruv.is">
+  <programme start="20261229173400 +0000" stop="20261229175600 +0000" channel="ruv.is">
     <title>Múmínálfarnir II</title>
     <desc>Ástsælu Múmínálfar Tove Jansson snúa aftur og lenda í alls kyns skemmtilegum ævintýrum.</desc>
   </programme>
-  <programme start="20261229175800 +0000" stop="20261229180500 +0000" channel="ruv.is">
+  <programme start="20261229175600 +0000" stop="20261229180300 +0000" channel="ruv.is">
     <title>Blæja III</title>
     <desc>Þriðja þáttaröðin um hina vinsælu Blæju og Hælbein fjölskylduna. Daglegt líf fjölskyldunnar gengur sinn vanagang, en hins vegar er enginn dagur eins þegar Blæja og Bára eiga í hlut.
 
 </desc>
   </programme>
-  <programme start="20261229180500 +0000" stop="20261229181600 +0000" channel="ruv.is">
+  <programme start="20261229180300 +0000" stop="20261229181500 +0000" channel="ruv.is">
     <title>Strumparnir II</title>
     <desc>Þættir um óteljandi ævintýri Strumpanna og Kjartans galdrakarls sem fara hér á kostum í Strumpabæ.</desc>
   </programme>
-  <programme start="20261229181600 +0000" stop="20261229182100 +0000" channel="ruv.is">
+  <programme start="20261229181500 +0000" stop="20261229182000 +0000" channel="ruv.is">
     <title>Rán - Rún</title>
     <desc>Rán er ung og hress stelpa sem styttir sér stundir með ímynduðu vinkonu sinni. En hún Rún virðist raunverulegri en flestir.</desc>
   </programme>
-  <programme start="20261229182100 +0000" stop="20261229182400 +0000" channel="ruv.is">
+  <programme start="20261229182000 +0000" stop="20261229182300 +0000" channel="ruv.is">
     <title>Bursti</title>
     <desc>Bursti er forvitinn og þrjóskur broddgöltur sem býr þar sem litlir hlutir eru stórir.</desc>
   </programme>
-  <programme start="20261229182500 +0000" stop="20261229185500 +0000" channel="ruv.is">
+  <programme start="20261229182500 +0000" stop="20261229185600 +0000" channel="ruv.is">
     <title>Með okkar augum 6</title>
     <sub-title>(4 af 6)</sub-title>
     <desc>Sjötta þáttaröðin af þessum sívinsælu þáttum þar sem dagskrárgerðarfólk með þroskahömlun varpar ljósi á hina ýmsu þætti samfélagsins á skemmtilegan og einstakan hátt. Þættirnir hafa hlotið fjölda verðlauna og tilnefninga. Dagskrárgerð: Elín Sveinsdóttir.</desc>
@@ -1497,13 +1334,125 @@ Heimsmeistaramótið árið 1995 er haldið á Íslandi. Spennan er mikil en fj�
     <title>Eldvagninn</title>
     <desc>Sannsöguleg Óskarsverðlaunamynd frá 1981 í leikstjórn Hughs Hudson. Tveir breskir afreksíþróttamenn, annar gyðingur og hinn kristinn, keppa á Ólympíuleikunum 1924. Aðalhlutverk: Ben Cross, Ian Charleson og Nicholas Farrell.</desc>
   </programme>
-  <programme start="20261228133100 +0000" stop="20261228143300 +0000" channel="ruv2.is">
-    <title>Hvunndagshetjur (with English subtitles)</title>
-    <desc>Íslensk heimildarmynd frá 2021 um fjórar konur af erlendum uppruna sem eiga það sameiginlegt að hafa búið á Íslandi í 20 ár. Konurnar eru frá Bosníu, Póllandi, Jamaíku og Tyrklandi og höfðu allar mismunandi ástæður fyrir því að setjast að hér á þessari köldu eyju í norðri. Leikstjóri: Magnea Björk Valdimarsdóttir. Framleiðsla: Kvikmyndafélag Íslands.</desc>
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228192700 +0000" channel="ruv2.is">
+  <programme start="20270104130000 +0000" stop="20270104132000 +0000" channel="ruv.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20270104132000 +0000" stop="20270104133000 +0000" channel="ruv.is">
+    <title>Heimaleikfimi</title>
+    <desc>Góð ráð og æfingar sem tilvalið er að gera heima. Íris Rut Garðarsdóttir sjúkraþjálfari hefur umsjón með leikfiminni.
+
+Æfingar fyrir háls og herðar. Sitjandi.</desc>
+  </programme>
+  <programme start="20270104133000 +0000" stop="20270104142600 +0000" channel="ruv.is">
+    <title>Gettu betur 2004</title>
+    <desc>Spyrill er Logi Bergmann Eiðsson, dómari og spurningahöfundur er Stefán Pálsson og stigavörður er Steinunn Vala Sigfúsdóttir. Dagskrárgerð: Andrés Indriðason.
+
+Fyrir Menntaskólann Hraðbraut kepptu Davíð Geir Jónasson, Sigurður Pálmi Sigurbjörnsson og Egill Axfjörð Friðgeirsson
+
+
+
+Fyrir Fjölbrautaskólann í Garðabæ kepptu Hulda Guðjónsdóttir, Kári Eyvindur Þórðarson og Jóhann Grétar Kröyer Gizurarson</desc>
+  </programme>
+  <programme start="20270104143000 +0000" stop="20270104151100 +0000" channel="ruv.is">
+    <title>Af fingrum fram IV</title>
+    <desc>Þáttaröð frá 2003-2004 þar sem Jón Ólafsson ræðir við þekkta tónlistarmenn. Dagskrárgerð: Jón Egill Bergþórsson.</desc>
+  </programme>
+  <programme start="20270104151000 +0000" stop="20270104154300 +0000" channel="ruv.is">
+    <title>Strákarnir okkar</title>
+    <sub-title>(1 af 6)</sub-title>
+    <desc>Heimildarþáttaröð frá 2026 um íslenska karlalandsliðið í handbolta. Liðið hefur skipað stóran sess í þjóðarsálinni og hafa Íslendingar fylgst með sigrum og ósigrum þess í tæp 70 ár. Nú segja leikmenn og þjálfarar sögu liðsins. Framleiðsla: Atlavík.
+
+Tveir menntaskólakennarar færa þjóðinni nýja íþrótt, handknattleik. Það líður ekki á löngu þar til hún er orðin þjóðaríþrótt og Íslendingar fara á Ólympíuleikanna 1972 og 1984.</desc>
+  </programme>
+  <programme start="20270104154500 +0000" stop="20270104162800 +0000" channel="ruv.is">
+    <title>Tobias og sætabrauðið</title>
+    <desc>Danskir ferða- og matreiðsluþættir. Sætabrauðsdrengurinn og ferðalangurinn Tobias Hamann-Pedersen leggur land undir fót og kynnist bakstri og lífi víða um heim.</desc>
+  </programme>
+  <programme start="20270104163000 +0000" stop="20270104165800 +0000" channel="ruv.is">
+    <title>Keramik af kærleika</title>
+    <desc>Sænskir þættir um keramikgerð þar sem Ika Johannesson ræðir við fólk sem hefur lagt fyrir sig keramiklist og kynnist ýmsum aðferðum við að búa til muni úr leir.</desc>
+  </programme>
+  <programme start="20270104170000 +0000" stop="20270104172800 +0000" channel="ruv.is">
+    <title>Heilabrot</title>
+    <desc>Heilinn er undarlegt fyrirbæri. Hægt er að hafa áhrif á hann og hegðun fólks með mismunandi hætti. Sjónhverfingarmanninum og dáleiðandanum Jan Hellesøe er fylgt eftir í þessum fróðlegu dönsku þáttum.</desc>
+  </programme>
+  <programme start="20270104173000 +0000" stop="20270104182500 +0000" channel="ruv.is">
+    <title>KrakkaRÚV</title>
+  </programme>
+  <programme start="20270104173100 +0000" stop="20270104173400 +0000" channel="ruv.is">
+    <title>Sandkassinn</title>
+    <desc>Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
+  </programme>
+  <programme start="20270104173400 +0000" stop="20270104174000 +0000" channel="ruv.is">
+    <title>Fílsi og vélarnar I</title>
+    <desc>Fjólublái fíllinn Fílsi lærir ýmislegt um allskonar mismunandi vélar.</desc>
+  </programme>
+  <programme start="20270104174100 +0000" stop="20270104174800 +0000" channel="ruv.is">
+    <title>Blæja I</title>
+    <desc>Fyrsta þáttaröðin af hinni vinsælu Blæju. Blæja er sex ára hundur sem er stútfull af óstöðvandi gleði. Allir venjulegir hlutir geta orðið ævintýri hjá Blæju og fjölskyldu hennar.</desc>
+  </programme>
+  <programme start="20270104174800 +0000" stop="20270104175900 +0000" channel="ruv.is">
+    <title>Jójó &amp; amma</title>
+    <desc>Jojo er alveg að verða fimm ára. Hún er svo heppin að búa í nágrenni við ömmu sína. Saman bralla þær ýmislegt.
+
+</desc>
+  </programme>
+  <programme start="20270104175900 +0000" stop="20270104181300 +0000" channel="ruv.is">
+    <title>Andri og Edda I</title>
+    <desc>Andri og Edda eru á sama leikskóla og eru bestu vinir. Bæði eiga þau tuskudýr sem lifna við og eiga samleið líkt og eigendur þeirra.</desc>
+  </programme>
+  <programme start="20270104181300 +0000" stop="20270104182000 +0000" channel="ruv.is">
+    <title>Lundaklettur</title>
+    <desc>Litlu lundasystkinin Úna og Bubbi búa á eyjunni Lundakletti. Þau lenda sífellt í nýjum ævintýrum með vinum sínum.</desc>
+  </programme>
+  <programme start="20270104182000 +0000" stop="20270104182500 +0000" channel="ruv.is">
+    <title>Molang VI</title>
+    <desc>Krúttlegir og vinalegir þættir fyrir þau allra yngstu. Molang er búttaður lítill „kanínugrís“. Hún er sérvitur, glaðvær og áhugasöm. Besti vinur hennar er litli hænuunginn Piu Piu. Molang er kóresk teiknimyndapersóna og afskaplega vinsæl í heimalandinu.</desc>
+  </programme>
+  <programme start="20270104182500 +0000" stop="20270104185200 +0000" channel="ruv.is">
+    <title>Basl er búskapur</title>
+    <desc>Danskir þættir um ungt par sem vill einfalda líf sitt og hefur búskap.</desc>
+  </programme>
+  <programme start="20270104190000 +0000" stop="20270104192700 +0000" channel="ruv.is">
+    <title>Fréttir</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20270104193000 +0000" stop="20270104193500 +0000" channel="ruv.is">
+    <title>Íþróttir</title>
+    <desc>Helstu íþróttafréttir dagsins af innlendum og erlendum vettvangi.</desc>
+  </programme>
+  <programme start="20270104193500 +0000" stop="20270104194000 +0000" channel="ruv.is">
+    <title>Veður</title>
+    <desc>Veðurfréttir.</desc>
+  </programme>
+  <programme start="20270104194500 +0000" stop="20270104201000 +0000" channel="ruv.is">
+    <title>Kastljós</title>
+    <desc>Lifandi og fjölbreyttur þáttur um fréttir, menningu og dægurmál. Helstu fréttir dagsins eru krufðar og ljósi varpað á litríkt mannlíf um land allt. Umsjón: Bergsteinn Sigurðsson, Guðrún Sóley Gestsdóttir, Margrét Helga Erlingsdóttir og Kristján Kristjánsson. Ritstjóri: Sigríður Halldórsdóttir.</desc>
+  </programme>
+  <programme start="20270104201500 +0000" stop="20270104210000 +0000" channel="ruv.is">
+    <title>Silfrið</title>
+    <desc>Sigríður Hagalín Björnsdóttir og Bergsteinn Sigurðsson fá til sín gesti til að kryfja með sér atburði liðinnar viku og pólitískt landslag hverju sinni.</desc>
+  </programme>
+  <programme start="20270104210500 +0000" stop="20270104215300 +0000" channel="ruv.is">
+    <title>Elixír</title>
+    <sub-title>(3 af 8)</sub-title>
+    <desc>Hollensk leikin þáttaröð frá 2025. Isabelle tekur óvænt við sem forstjóri í lyfjafyrirtæki fjölskyldu sinnar og uppgötvar fljótlega alvarleg afglöp föður síns og bróður. Á hún að fylgja eigin samvisku eða vernda hagsmuni valdamikillar fjölskyldu sinnar? Aðalhlutverk: Hanna Verboom, Wim Opbrouck og Jacob Derwig. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
+  </programme>
+  <programme start="20270104215500 +0000" stop="20270104225300 +0000" channel="ruv.is">
+    <title>Bláa línan IV</title>
+    <sub-title>(1 af 4)</sub-title>
+    <desc>Sænskir þættir um daglegt líf og hættulegt starf lögregluþjóna í Malmö. Dularfullar bilanir víðs vegar um borgina hafa víðtæk áhrif á líf borgarbúa. Lögreglan rannsakar hvort um skipulagðar netárásir sé að ræða þegar greiðslukerfi lamast, farsímasamband rofnar og lestar stöðvast. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
+  </programme>
+  <programme start="20270104225500 +0000" stop="20270104232100 +0000" channel="ruv.is">
+    <title>Að baki hvers manns II</title>
+    <sub-title>(6 af 8)</sub-title>
+    <desc>Önnur þáttaröð dönsku dramaþáttanna um kokkana Michael og Nöju sem ákveða að gefa samstarfinu annað tækifæri og opna nýjan veitingastað saman. Málin flækjast þegar Naja fellur fyrir fjárfestinum þeirra, Cecilie, og vantraust Michaels eykst sífellt. Aðalhlutverk: Jesper Zuschlag og Julie Rudbæk. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
+  </programme>
+  <programme start="20270104232500 +0000" stop="20270104235300 +0000" channel="ruv.is">
+    <title>Horfið frá borði</title>
+    <sub-title>(2 af 8)</sub-title>
+    <desc>Finnsk heimildarþáttaröð þar sem rannsóknarblaðamaðurinn Riku Rantala rannsakar örlög ungra manna sem hurfu um borð í ferju milli Svíþjóðar og Finnlands. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
   </programme>
   <programme start="20261229190000 +0000" stop="20261229192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
@@ -1513,7 +1462,7 @@ Heimsmeistaramótið árið 1995 er haldið á Íslandi. Spennan er mikil en fj�
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
-  <programme start="20261230232000 +0000" stop="20261231005000 +0000" channel="ruv2.is">
+  <programme start="20261230232000 +0000" stop="20261231010100 +0000" channel="ruv2.is">
     <title>Dýrið (with English subtitles)</title>
     <desc>Icelandic, award-winning drama from 2021. Ingvar and María discover a mysterious newborn on their farm in Iceland. The unexpected prospect of family life brings them muhc joy, for a while. Director: Valdimar Jóhannsson. Main cast: Noomi Rapace, Hilmir Snær Guðnason and Björn Hlynur Haraldsson. Not suitable for children under 12 years.</desc>
   </programme>
@@ -1582,6 +1531,10 @@ Heimsmeistaramótið árið 1995 er haldið á Íslandi. Spennan er mikil en fj�
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
   <programme start="20270103190000 +0000" stop="20270103192000 +0000" channel="ruv2.is">
+    <title>Fréttir (með táknmálstúlkun)</title>
+    <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
+  </programme>
+  <programme start="20270104190000 +0000" stop="20270104192700 +0000" channel="ruv2.is">
     <title>Fréttir (með táknmálstúlkun)</title>
     <desc>Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.</desc>
   </programme>
