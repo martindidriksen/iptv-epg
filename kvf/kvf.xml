@@ -3,43 +3,6 @@
   <channel id="kvf.fo">
     <display-name>KVF</display-name>
   </channel>
-  <programme start="20261229170500 " stop="20261229171500 " channel="kvf.fo">
-    <title>Pingu á jólum</title>
-  </programme>
-  <programme start="20261229171500 " stop="20261229173000 " channel="kvf.fo">
-    <title>Pettson &amp; Findus - á jólum</title>
-    <sub-title>- svensk barnarøð við føroyskari talu</sub-title>
-  </programme>
-  <programme start="20261229173000 " stop="20261229180000 " channel="kvf.fo">
-    <title>Børnini í Dundurdali 5:7 - jólaaftan</title>
-    <sub-title>- svensk barnarøð við føroyskari talu</sub-title>
-  </programme>
-  <programme start="20261229180000 " stop="20261229182500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-  </programme>
-  <programme start="20261229182500 " stop="20261229184000 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
-  <programme start="20261229184000 " stop="20261229192000 " channel="kvf.fo">
-    <title>Gekkur</title>
-  </programme>
-  <programme start="20261229192000 " stop="20261229201000 " channel="kvf.fo">
-    <title>Upp á gólv</title>
-    <sub-title>- føroyskur dansur</sub-title>
-    <desc>Annað jólakvøld fara vit upp á gólv við dansifeløgunum í Sandoynni, Leikum Fagurt og Stígum Fast. Kathrina Hansen skipar Lorvíks Páll, Alda Hjørdisardóttir Egholm skipar Herr Sinklar, og Svanna Olsen skipar Ridder herr Trillemand. Upptøkurnar vóru gjørdar í Eiriksgarði í Dali í september 2026.</desc>
-  </programme>
-  <programme start="20261229201000 " stop="20261229221000 " channel="kvf.fo">
-    <title>Størstu løturnar</title>
-    <sub-title>- árið, ið fór, do. sending</sub-title>
-    <desc>Rasmus Tantholdt bjóðar vælkomin til hesa løtuna, har hann saman við øðrum hyggur aftur á eitt hendingarríkt 2026. Sendingin bjóðar, sum altíð, óvæntaðar hendingar, stórar kenslur, tónleik og høvuðspersónar úr árinum, ið fór. Tónleikarar eru: Tobias Rahim, TV-2, Medina, The Minds of 99 og fleiri. Upprunaheiti: De største øjeblikke 2026 Vertur: Rasmus Tantholdt Framleiðsluár: 2026 Framleiðsla: TV 2 DANMARK Sendingakategori: Undirhald</desc>
-  </programme>
-  <programme start="20261229221000 " stop="20261229223500 " channel="kvf.fo">
-    <title>Dagur og vika</title>
-    <sub-title>- við teksti</sub-title>
-  </programme>
-  <programme start="20261229223500 " stop="20261230170500 " channel="kvf.fo">
-    <title>Veðrið</title>
-  </programme>
   <programme start="20261230170500 " stop="20261230173000 " channel="kvf.fo">
     <title>Labbaliðið jól</title>
     <sub-title>- hvølparnir bjarga jólunum</sub-title>
@@ -324,7 +287,48 @@
     <title>Dagur og vika</title>
     <sub-title>- við teksti</sub-title>
   </programme>
-  <programme start="20270104212500 " stop="20270104222500 " channel="kvf.fo">
+  <programme start="20270104212500 " stop="20270105170500 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20270105170500 " stop="20270105172200 " channel="kvf.fo">
+    <title>Smábørn</title>
+    <sub-title>- barnasending við føroyskari talu (1:7)</sub-title>
+    <desc>Smábørn er røð við føroyskari talu til tey allar smæstu. Kom við!</desc>
+  </programme>
+  <programme start="20270105172200 " stop="20270105173000 " channel="kvf.fo">
+    <title>Sára og Dunna</title>
+    <sub-title>- barnasending við føroyskari talu (8:40)</sub-title>
+  </programme>
+  <programme start="20270105173000 " stop="20270105180000 " channel="kvf.fo">
+    <title>Alt um djór</title>
+    <sub-title>- barnarøð frá BBC við føroyskari talu</sub-title>
+  </programme>
+  <programme start="20270105180000 " stop="20270105182500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+  </programme>
+  <programme start="20270105182500 " stop="20270105183000 " channel="kvf.fo">
+    <title>Veðrið</title>
+  </programme>
+  <programme start="20270105183000 " stop="20270105184500 " channel="kvf.fo">
+    <title>Vísindavøka 2026</title>
+    <sub-title>- Magni Laksáfoss</sub-title>
+    <desc>Magni Laksáfoss hevur ph.d. í búskaparfrøði og starvast sum búskapargreinari á Sjókovanum. Framløgan hjá Magna Laksáfoss snýr seg um, hvussu vit minka oljunýtsluna í fiskiskapinum.</desc>
+  </programme>
+  <programme start="20270105184500 " stop="20270105201000 " channel="kvf.fo">
+    <title>ELDUR VATN JØRÐ LUFT</title>
+    <sub-title>- norðurlendskur dokumentarfilmur, endurs.frá nýggjársd.</sub-title>
+    <desc>ELDUR VATN JØRÐ LUFT er ein poetiskur, bergtakandi dokumentarfilmur, sum vísir á veðurlagsbroytingar í heimligum umhvørvi - vísir ráan vakurleika og gerandisrealitetir í norðurlendskum øki. Meðan skógareldarnir herja, høvini bróta fyri sær, stormarnir gerast fleiri og ógvisligari, og landsløg broytast, noyðast fólk í nógvum londum at laga seg til umstøðurnar. ELDUR, VATN, JØRD, LUFT fylgir fýra norðurlendskum samfeløgum í Svøríki, Danmark, Norra og Føroyum. Filmurin er samtundis ein samframleiðsla millum somu lond og var frumsýndur á CPH:DOX í mars 2026. Leikstjórar eru: Rógvi Rasmussen, Ewa Cederstam, Janne Lindgren og Phie Ambo.</desc>
+  </programme>
+  <programme start="20270105201000 " stop="20270105211000 " channel="kvf.fo">
+    <title>Vit kanna málið: Ráðgevingarokningin</title>
+    <sub-title>- svensk sending frá 2026</sub-title>
+    <desc>Nógv fer fram í Sigtuna. Starvsfólk eru bangin fyri at tosa, fólk sum hava spurt atfinningarsamar spurningar, eru steðgað, og ráðgevar hava fingið lyklastørv í kommunuhúsinum. Men fyri hvønn prís? Tá "Uppdrag gransking" avdúkaði mutur í kommununi í 2017, varð broyting lovað. Nú er tíð at vitja Sigtuna aftur.</desc>
+  </programme>
+  <programme start="20270105211000 " stop="20270105213500 " channel="kvf.fo">
+    <title>Dagur og vika</title>
+    <sub-title>- við teksti</sub-title>
+  </programme>
+  <programme start="20270105213500 " stop="20270105223500 " channel="kvf.fo">
     <title>Veðrið</title>
   </programme>
 </tv>
